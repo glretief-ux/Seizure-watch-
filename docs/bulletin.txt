@@ -1,33 +1,33 @@
-SEIZURE WATCH - weekly bulletin, 24 Nov - 30 Nov 2026
+SEIZURE WATCH - weekly bulletin, 26 Nov - 02 Dec 2026
 
-1817 seizure reports this week (previous week 1720); 120 high risk; 604.4 t reported.
-Main drugs: Cannabis (436), Cocaine (361), NSA (196)
-Main countries: India (226), Brazil (205), Turkey (165), United States (143)
+1543 seizure reports this week (previous week 1753); 90 high risk; 474.1 t reported.
+Main drugs: Cannabis (374), Cocaine (312), NSA (167)
+Main countries: India (210), Brazil (186), Turkey (122), United States (121)
 
 NEW AND SURGING CORRIDORS
-- Mexico -> United States: SURGING (24 this period, 10 before; mainly Methamphetamine)
+- Mexico -> United States: SURGING (23 this period, 9 before; mainly Methamphetamine)
+- United States -> Mexico: SURGING (10 this period, 5 before; mainly NSA)
 - Lebanon -> Syria: SURGING (10 this period, 5 before; mainly NSA)
 - Thailand -> Philippines: SURGING (7 this period, 3 before; mainly Cannabis)
 - Colombia -> United States: SURGING (6 this period, 2 before; mainly Cocaine)
-- Syria -> Lebanon: SURGING (6 this period, 3 before; mainly Explosives/grenades)
-- Ghana -> Belgium: SURGING (5 this period, 0 before; mainly Cocaine)
+- Morocco -> Algeria: SURGING (6 this period, 2 before; mainly Cannabis)
 
 UNUSUAL EVENTS (highest risk first)
-- [High 100] 24 Nov | Pangolin | 13.3 t | Vietnam | Indonesia -> Vietnam | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel; Vehicle compartment | cargo: timber
-  https://mg.co.za/the-green-guardian/2026-11-24-how-investigators-dismantled-a-major-africa-asia-wildlife-trafficking-network/
 - [High 100] 27 Nov | Cocaine | 7.2 t | Kingston | Jamaica -> Spain | Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel; Vehicle compartment; Vessel hull / underwater
   https://www.eurasiareview.com/28112026-jamaica-and-the-shifting-geography-of-caribbean-cocaine-trafficking-analysis/
-- [High 95] 25 Nov | Methamphetamine | 3.3 t | New Zealand | United States -> Australia | Legitimate cargo (industrial/goods); Vessel hull / underwater | vessel: Raider
-  https://www.suaralandak.co.id/en/french-forces-meth-seizure-pacific
-- [High 95] 25 Nov | Methamphetamine | 1.5 t | Enugu | Mexico -> Colombia -> France -> Nigeria | Impregnation / liquid / disguised; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel | cargo: aluminium
-  https://ndlea.gov.ng/blog/ndlea-dismantles-another-industrial-meth-lab-in-enugu-arrests-drug-baron-5-mexicans
 - [High 90] 28 Nov | Cocaine | 2.7 t | Warsaw | Spain -> United Kingdom | Container structure / false compartment; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel | cargo: tiles & ceramics; sugar | vessel: Polish
   https://tvpworld.com/96771930/warsaw-seven-arrested-after-polish-police-bust-european-drug-ring
-- [High 85] 25 Nov | Methamphetamine | 3.0 t | France | Postal / parcel; Vessel hull / underwater | vessel: Data Portuaria
-  https://www.abc.net.au/news/2026-11-26/3-tonnes-of-methamphetamine-seized-french-armed-forces-pacific/107430324
+- [High 85] 29 Nov | Cocaine | 2.8 t | Accra | Container structure / false compartment; Hidden compartment (unspecified); Impregnation / liquid / disguised; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: timber; flour
+  https://www.modernghana.com/news/1549166/cocaine-in-ghana-again-the-tema-seizure-is-a.html
+- [High 85] 30 Nov | Cocaine | 340 kg | Florida | Colombia -> Dominican Republic | Legitimate cargo (industrial/goods); Postal / parcel; Vessel hull / underwater | cargo: furniture; electronics
+  https://nypost.com/2026/11/30/world-news/how-cocaine-gets-from-colombia-to-us-frat-houses-using-submarines-speedboats-and-even-usps/
+- [High 80] 26 Nov | Methamphetamine | 18.3 t | Mexico | Vessel hull / underwater
+  https://news.ssbcrack.com/french-forces-seize-3-3-tonnes-of-methamphetamine-in-pacific-taking-yearly-haul-past-15-tonnes/
+- [High 78] 01 Dec | Cannabis | 513 kg | Busan | Thailand -> Malaysia -> China | Impregnation / liquid / disguised
+  https://news.sbs.co.kr/english/article.do?news_id=N1008871746
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (380), Legitimate cargo (food/produce) (138), Postal / parcel (85)
-Cover cargo named: cocoa (17), fruit (16), fish (7), furniture (7), timber (7)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (320), Legitimate cargo (food/produce) (108), Luggage / passenger goods (77)
+Cover cargo named: fruit (15), cocoa (11), sugar (6), timber (6), fertiliser (6)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
