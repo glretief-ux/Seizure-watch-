@@ -112,8 +112,6 @@ details.lk .lks{display:block;margin:3px 0 0 20px;font-size:12px;color:#5b6b7f}
 .lkchip{display:inline-block;margin:4px 6px 0 0;padding:2px 9px;border-radius:999px;background:#eaf0f7;color:#12355b;font-size:12px;cursor:pointer}
 #cardBar{margin:4px 0 8px}
 header .hl a{color:#cfe0f5;text-decoration:underline}
-#cmap{height:400px;border-radius:8px;border:1px solid var(--line);background:#e9eef3}
-@media(max-width:700px){#cmap{height:300px}}
 table.mini{border-collapse:collapse;font-size:13px;margin-top:6px}table.mini td{padding:3px 14px 3px 0}
 .plist{max-height:210px;overflow:auto;margin-top:6px;-webkit-overflow-scrolling:touch}
 .pi{padding:5px 0;border-top:1px solid #e3e8ef;font-size:12px;line-height:1.35}
@@ -178,15 +176,10 @@ table.mini{border-collapse:collapse;font-size:13px;margin-top:6px}table.mini td{
 </div>
 
 <div class="card"><h2>Coverage: where the tool may be blind <span class="small" id="covNote"></span></h2>
-  <div id="cmap"></div>
-  <div class="legend">
-    <span><b style="background:#2e8b57"></b>reports found (bigger = more)</span><span><b style="background:#e0a800"></b>quiet: no reports, but its language is searched</span>
-    <span><b style="background:#c0392b"></b>blind: none of its main languages is searched</span><span><b style="background:#fff;border:3px solid #12355b"></b>official website searched</span>
-  </div>
-  <details class="lk" open><summary><b>How to read this map</b></summary><div class="lkb small" style="line-height:1.5">
-    <p style="margin:0 0 6px">This map checks the tool itself, not the drug trade. The dashboard only knows about seizures that appear in the news it searches, so it shows where that search is working and where it may be missing things.</p>
-    <p style="margin:0 0 6px"><b style="color:#2e8b57">Green</b>: seizure reports were found for this country (bigger circle = more reports). <b style="color:#b8860b">Yellow</b>: nothing found, although the country's language is searched. Either nothing was reported or the news was not picked up. <b style="color:#c0392b">Red</b>: none of the country's main languages is searched, so nothing can appear from there. <b style="color:#12355b">Dark ring</b>: an official customs or police website is searched as well.</p>
-    <p style="margin:0">Use it to judge gaps. Few or no reports from a country does not mean little smuggling; a yellow or red dot may only mean the tool cannot see it. Adding a language or an official website for those countries is the way to close the gap.</p>
+  <details class="lk" open><summary><b>How to read this section</b></summary><div class="lkb small" style="line-height:1.5">
+    <p style="margin:0 0 6px">This section checks the tool itself, not the drug trade. The dashboard only knows about seizures that appear in the news it searches, so it shows where that search is working and where it may be missing things.</p>
+    <p style="margin:0 0 6px"><b style="color:#2e8b57">With reports</b>: seizure reports were found for the country. <b style="color:#b8860b">Quiet</b>: nothing found, although the country's language is searched. Either nothing was reported or the news was not picked up. <b style="color:#c0392b">Blind</b>: none of the country's main languages is searched, so nothing can appear from there.</p>
+    <p style="margin:0">Use it to judge gaps. Few or no reports from a country does not mean little smuggling; a quiet or blind country may only mean the tool cannot see it. Adding a language or an official website for those countries is the way to close the gap.</p>
   </div></details>
   <div class="small" id="covText" style="margin-top:8px;line-height:1.45"></div>
   <details class="lk"><summary><b>Countries with no main language searched</b><span class="cnt" id="blindN"></span></summary><div class="lkb small" id="blindList"></div></details>
@@ -956,11 +949,10 @@ function drawMap(v) {
     (noPlace ? '; ' + noPlace + (noPlace === 1 ? ' seizure has' : ' seizures have') + ' no place named and ' + (noPlace === 1 ? 'is' : 'are') + ' listed in the table only' : '') + ')';
   setTimeout(() => { map.invalidateSize(); if (bounds.length) map.fitBounds(bounds, {padding: [30, 30], maxZoom: 5}); else map.setView([20, 10], 2); }, 50);
 }
-// ---- coverage map: where the tool can and cannot see
-let cmap = null;
+// ---- coverage: where the tool can and cannot see
 function drawCoverage() {
   const cov = D.coverage;
-  if (!cov) { $('cmap').style.display = 'none'; return; }
+  if (!cov) return;
   const searched = new Set(cov.searched), name = c => cov.names[c] || c;
   const counts = {}; D.events.forEach(e => { if (e.country) counts[e.country] = (counts[e.country] || 0) + 1; });
   const rows = Object.keys(cov.countries).map(c => {
@@ -975,19 +967,6 @@ function drawCoverage() {
   const byLang = {}; D.events.forEach(e => { const k = e.lang || 'unknown'; byLang[k] = (byLang[k] || 0) + 1; });
   $('langList').innerHTML = '<table class="mini">' + Object.keys(byLang).sort((a, b) => byLang[b] - byLang[a]).map(k => '<tr><td>' + esc(name(k)) + '</td><td><b>' + byLang[k] + '</b></td></tr>').join('') + '</table>' +
     '<div class="small">Languages searched with no reports so far: ' + (cov.searched.filter(l => !byLang[l]).map(name).join(', ') || 'none') + '</div>';
-  if (typeof L === 'undefined') { $('cmap').innerHTML = '<div class="small" style="padding:20px">The map library could not load (no internet?).</div>'; return; }
-  if (!cmap) {
-    cmap = L.map('cmap', {worldCopyJump: true, minZoom: 1, scrollWheelZoom: false}).setView([25, 15], 2);
-    addBase(cmap);
-  }
-  const col = {found: '#2e8b57', quiet: '#e0a800', blind: '#c0392b'};
-  rows.forEach(r => {
-    const c = GEO.c[r.c]; if (!c) return;
-    L.circleMarker(c, {radius: r.status === 'found' ? Math.min(18, 6 + 3 * Math.log2(1 + r.n)) : 6, color: r.official ? '#12355b' : '#fff', weight: r.official ? 3 : 1,
-      fillColor: col[r.status], fillOpacity: 0.85})
-      .bindTooltip(esc(r.c) + ': ' + (r.status === 'found' ? r.n + ' report' + (r.n > 1 ? 's' : '') : r.status === 'quiet' ? 'no reports' : 'blind') + '<br>main languages: ' + esc(r.langs.map(name).join(', ')) + (r.official ? '<br>official website searched' : '')).addTo(cmap);
-  });
-  setTimeout(() => cmap.invalidateSize(), 50);
 }
 // ---- "What to look for" cards
 var cardFilter = null, cardName = '';

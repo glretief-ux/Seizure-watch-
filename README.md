@@ -32,7 +32,7 @@ High-risk events (0-100 score), insider signals, new and surging corridors, and 
 - Live collection was not tested in the build sandbox (no internet access to news sites); run the backfill once and check the counts.
 
 ## Languages, coverage and detail
-- The dashboard's **Coverage** map shows where the tool may be blind: countries whose main language is not searched (red), quiet ones (yellow) and those with reports (green).
+- The dashboard's **Coverage** section shows where the tool may be blind: how many countries have reports, are quiet or have no main language searched (the map itself has been removed).
 - Each report can carry the ports/airports, vessel name, shipping line, container number (check-digit validated) and the cover cargo, when the article names them.
 
 ### Austria, Nordic and Baltic countries, Slovakia, Ethiopia and Mongolia
