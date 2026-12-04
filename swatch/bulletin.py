@@ -315,7 +315,7 @@ def render_html(c):
     if c.get("url"):
         web = f'<div class="web">Charts show best in a browser: <a href="{esc(c["url"])}bulletin.html">open the online version</a>.</div>'
     logo = _logo_uri()
-    logo_html = f'<div class="lg0"><img src="{logo}" alt="AIRCOP - Container Control Programme"></div>' if logo else ""
+    logo_html = f'<div class="lg0"><img src="{logo}" alt="Retief Sentinel - Gert Retief Consultancy"></div>' if logo else ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seizure Watch weekly bulletin {esc(c['period'])}</title>
 <style>

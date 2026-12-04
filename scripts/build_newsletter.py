@@ -308,7 +308,7 @@ def main():
     filling = early and dc[days[-1].isoformat()] < 0.5 * early   # newest days still being collected
     fill_note = " The latest days are still filling in, so totals will rise." if filling else ""
     body = f"""<div class="wrap">
-{f'<img class="banner" src="{logo}" alt="AIRCOP and Container Control Programme">' if logo else ''}
+{f'<img class="banner" src="{logo}" alt="Retief Sentinel - Gert Retief Consultancy">' if logo else ''}
 <div class="mast"><div class="l"><div class="kick">The weekly newsletter</div><h1>Seizure Watch</h1></div>
 <div class="r"><div class="wk">Week</div><div class="no">{end.isocalendar()[1]}</div><div class="dt">{fmt(start)} &ndash; {fmt(end)} {end.year}</div></div></div>
 <div class="stripe"><i style="background:{BLUE}"></i><i style="background:{TEAL}"></i><i style="background:{ORANGE}"></i><i style="background:{RED}"></i></div>
