@@ -4,58 +4,39 @@
    RSS UK Border Force: 20 items
    ! https://ndlea.gov.ng/feed/... HTTPError
    RSS NDLEA Nigeria: 0 items
-   Official websites (52 searched): 1838 headlines
-   ! https://news.google.com/rss/search?q=hazardous%20chemicals%20seized%20customs%20when%3A2d&... HTTPError
-   ! https://news.google.com/rss/search?q=drugs%20seized%20container%20port%20when%3A2d&hl=en-G... HTTPError
-   ! https://news.google.com/rss/search?q=clandestine%20drug%20lab%20chemicals%20seized%20when%... HTTPError
-   ! https://news.google.com/rss/search?q=archaeological%20artifacts%20smuggling%20seized%20whe... HTTPError
-   ! https://news.google.com/rss/search?q=cocaine%20seized%20when%3A2d&hl=en-NG&gl=NG&ceid=NG:e... HTTPError
-   ! https://news.google.com/rss/search?q=fentanyl%20seized%20when%3A2d&hl=en-NG&gl=NG&ceid=NG:... HTTPError
-   ! https://news.google.com/rss/search?q=MDMA%20ecstasy%20seized%20when%3A2d&hl=en-NG&gl=NG&ce... HTTPError
-   ! https://news.google.com/rss/search?q=precursor%20chemicals%20seized%20when%3A2d&hl=en-NG&g... HTTPError
-   ! https://news.google.com/rss/search?q=toxic%20chemicals%20smuggling%20seized%20when%3A2d&hl... HTTPError
-   ! https://news.google.com/rss/search?q=counterfeit%20pesticides%20seized%20when%3A2d&hl=en-N... HTTPError
-   ! https://news.google.com/rss/search?q=stolen%20cars%20seized%20border%20when%3A2d&hl=en-NG&... HTTPError
-   ! https://news.google.com/rss/search?q=rosewood%20seized%20trafficking%20when%3A2d&hl=en-NG&... HTTPError
-   ! https://news.google.com/rss/search?q=red%20sanders%20seized%20smuggling%20when%3A2d&hl=en-... HTTPError
-   ! https://news.google.com/rss/search?q=mukula%20logs%20seized%20when%3A2d&hl=en-NG&gl=NG&cei... HTTPError
-   ! https://news.google.com/rss/search?q=CITES%20timber%20seized%20port%20when%3A2d&hl=en-NG&g... HTTPError
-   ! https://news.google.com/rss/search?q=elephant%20ivory%20seized%20when%3A2d&hl=en-NG&gl=NG&... HTTPError
-   ! https://news.google.com/rss/search?q=rhino%20horn%20seized%20when%3A2d&hl=en-NG&gl=NG&ceid... HTTPError
-   ! https://news.google.com/rss/search?q=live%20reptiles%20smuggling%20seized%20when%3A2d&hl=e... HTTPError
-   ! https://news.google.com/rss/search?q=weapons%20cache%20seized%20when%3A2d&hl=en-NG&gl=NG&c... HTTPError
-      edition MX/es: 95 headlines
-      edition ES/es: 82 headlines
-      edition CO/es: 77 headlines
-   ! https://news.google.com/rss/search?q=trafic%20d%27armes%20saisi%20when%3A2d&hl=fr&gl=FR&ce... HTTPError
-      edition FR/fr: 67 headlines
-      edition BR/pt: 230 headlines
-      edition PT/pt: 173 headlines
-      edition SA/ar: 260 headlines
-      edition EG/ar: 303 headlines
-      edition AE/ar: 212 headlines
-   ! https://news.google.com/rss/search?q=kokain%20ele%20ge%C3%A7irildi%20when%3A2d&hl=tr&gl=TR... HTTPError
-      edition TR/tr: 237 headlines
-      edition RU/ru: 275 headlines
-      edition UA/ru: 212 headlines
+   ! https://news.google.com/rss/search?q=site%3Aice.gov%20%28seized%20OR%20seizure%20OR%20seiz... HTTPError
+   Official websites (52 searched): 1487 headlines
+   ! https://news.google.com/rss/search?q=drugs%20seized%20container%20port%20when%3A2d&hl=en-I... HTTPError
+   ! https://news.google.com/rss/search?q=drug%20seizure%20when%3A2d&hl=en-ZA&gl=ZA&ceid=ZA:en... HTTPError
+      edition MX/es: 84 headlines
+      edition ES/es: 94 headlines
+      edition CO/es: 76 headlines
+      edition FR/fr: 90 headlines
+      edition BR/pt: 210 headlines
+      edition PT/pt: 212 headlines
+      edition SA/ar: 244 headlines
+      edition EG/ar: 283 headlines
+      edition AE/ar: 246 headlines
+      edition TR/tr: 359 headlines
+      edition RU/ru: 204 headlines
+      edition UA/ru: 207 headlines
       edition CN/zh: 30 headlines
-   ! https://news.google.com/rss/search?q=%E8%B5%B0%E7%A7%81%20%E5%88%B6%E5%86%B7%E5%89%82%20wh... HTTPError
       edition HK/zh: 20 headlines
-      edition TW/zh: 21 headlines
-      edition IN/hi: 184 headlines
-      edition VN/vi: 219 headlines
-      edition NL/nl: 121 headlines
-      edition BE/nl: 123 headlines
-      edition AT/de: 38 headlines
-      edition DK/da: 3 headlines
+      edition TW/zh: 20 headlines
+      edition IN/hi: 240 headlines
+      edition VN/vi: 212 headlines
+      edition NL/nl: 130 headlines
+      edition BE/nl: 112 headlines
+      edition AT/de: 64 headlines
+      edition DK/da: 6 headlines
       edition EE/et: 0 headlines
       edition ET/am: 0 headlines
       edition IS/is: 0 headlines
       edition MN/mn: 0 headlines
       edition NO/no: 4 headlines
-      edition SK/sk: 8 headlines
-      edition SE/sv: 6 headlines
-   Google News: 6107 headlines
+      edition SK/sk: 4 headlines
+      edition SE/sv: 8 headlines
+   Google News: 6912 headlines
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28cocaine%20OR%20heroin%20OR%20metha... ReadTimeout
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28precursor%20chemicals%20OR%20cland... ReadTimeout
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28%22hazardous%20chemicals%22%20OR%2... ReadTimeout
@@ -81,31 +62,31 @@
       GDELT sk: 0 headlines
       GDELT sv: 0 headlines
    GDELT: 0 headlines
-      1289 candidate headlines, 872 new
+      1419 candidate headlines, 1080 new
 [2/4] Reading articles...
-      link resolving stopped at its time limit after 324 of 864; the rest are read from headline + snippet
-      links resolved: 324 of 864
-   ! 1 links failed: Failed to fetch data attributes from Google News.
-      read in full: 285; headline + snippet only: 587
-      download problems: HTTPError x35, ConnectionError x1, ReadTimeout x1
+      link resolving stopped at its time limit after 252 of 1077; the rest are read from headline + snippet
+      links resolved: 252 of 1077
+   ! 48 links failed: Failed to fetch data attributes from Google News.
+      read in full: 204; headline + snippet only: 876
+      download problems: HTTPError x39, SSLError x1, ReadTimeout x1
 [3/4] Extracting facts and storing...
-      NER supplemented 148 article(s) (unrecognised place names logged to ner_places for review)
-      stored 871, of which 556 are seizure reports
+      NER supplemented 156 article(s) (unrecognised place names logged to ner_places for review)
+      stored 1078, of which 628 are seizure reports
 [4/4] Analysing and building report...
-      attempted 150 older headline(s) that predate this feature (188 translated, 8 failed and kept as-is; last error: _via_google: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-      links resolved: 53 of 53
-      read in full: 48; headline + snippet only: 12
-      download problems: HTTPError x9, ConnectionError x1
-      re-read 48 of 60 earlier headline-only report(s) in full
-Done. 18312 events in report, 337 alerts.
+      attempted 150 older headline(s) that predate this feature (192 translated, 8 failed and kept as-is; last error: _via_google: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
+      links resolved: 51 of 51
+      read in full: 40; headline + snippet only: 20
+      download problems: HTTPError x17, SSLError x1
+      re-read 40 of 60 earlier headline-only report(s) in full
+Done. 18664 events in report, 324 alerts.
 Weekly bulletin written (/home/runner/work/Seizure-watch-/Seizure-watch-/docs/bulletin.html).
 Open: /home/runner/work/Seizure-watch-/Seizure-watch-/docs/index.html
-  [High  ] HIGH-RISK EVENT: Cannabis - Busan (score 78)
-  [High  ] HIGH-RISK EVENT: Cocaine - Montenegro (score 75)
-  [High  ] HIGH-RISK EVENT: Methamphetamine - Tamil Nadu (score 75)
+  [High  ] HIGH-RISK EVENT: Cocaine - Auckland (score 80)
+  [High  ] HIGH-RISK EVENT: Cannabis - India (score 78)
   [High  ] HIGH-RISK EVENT: Cocaine - Victoria (AU) (score 73)
+  [High  ] HIGH-RISK EVENT: Cannabis - Delhi (score 73)
   [High  ] HIGH-RISK EVENT: NSA - Queensland (score 70)
-  [High  ] HIGH-RISK EVENT: NSA - Arkansas (score 70)
+  [High  ] HIGH-RISK EVENT: Cannabis - Delhi (score 68)
+  [High  ] HIGH-RISK EVENT: Cocaine - Ceara (score 65)
   [High  ] HIGH-RISK EVENT: Cocaine - Hong Kong (score 65)
-  [High  ] HIGH-RISK EVENT: NSA - California (score 65)
 run_daily.py exit code: 0
