@@ -167,6 +167,8 @@ table.mini{border-collapse:collapse;font-size:13px;margin-top:6px}table.mini td{
 
 <div class="kpis" id="kpis"></div>
 
+<div id="sw3d" aria-label="3D map"></div>
+
 <div class="card"><h2>Route map <span class="small" id="mapNote"></span></h2>
   <div id="map"></div>
   <div class="legend">
@@ -731,6 +733,7 @@ function render() {
   hbar('cConc', topN(by(v.flatMap(e => e.conceal ? e.conceal.split('; ') : []), x => x), 10), '#2a6f97');
   hbar('cCorr', topN(by(v, e => e.corridor), 10), '#12355b');
   mode(v); matrix(v); coverLoad(v); coverAnalysis(v); evTable(v); drawMap(v); inferences(v); routeInferences(v);
+  window.dispatchEvent(new CustomEvent('sw:view', {detail: v}));    // the 3D map follows the filters
 }
 
 // ---- "What this data suggests": a plain-language reading of the events in view, with a pie and a column chart
@@ -1223,6 +1226,8 @@ linksPanel(); chainPanel();
 riskBox();
 $('foot').innerHTML = 'Open-source news only. Facts are extracted automatically from headlines and articles and can be wrong - always verify through the link. Risk scores rank reports for analyst attention; they are indicators, not findings. Only extracted facts and links are stored, not article text.';
 </script>
+<script>window.SWBridge = {D, GEO, $, view, render, fillTypes, openEvent};</script>
+<script src="assets/command3d.js?v=20261204" defer></script>
 <!-- GoatCounter: privacy-friendly view counter (no cookies, no personal data) -->
 <script data-goatcounter="https://gertberi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
