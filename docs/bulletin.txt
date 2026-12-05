@@ -1,20 +1,18 @@
-SEIZURE WATCH - weekly bulletin, 28 Nov - 04 Dec 2026
+SEIZURE WATCH - weekly bulletin, 29 Nov - 05 Dec 2026
 
-1594 seizure reports this week (previous week 1857); 94 high risk; 441.2 t reported.
-Main drugs: Cannabis (382), Cocaine (315), NSA (180)
-Main countries: India (230), Brazil (211), United States (147), Turkey (133)
+1659 seizure reports this week (previous week 1866); 91 high risk; 421.2 t reported.
+Main drugs: Cannabis (394), Cocaine (323), NSA (200)
+Main countries: India (245), Brazil (221), United States (174), Turkey (131)
 
 NEW AND SURGING CORRIDORS
 - Mexico -> United States: SURGING (22 this period, 10 before; mainly Methamphetamine)
 - Lebanon -> Syria: SURGING (11 this period, 5 before; mainly NSA)
-- United States -> Mexico: SURGING (10 this period, 5 before; mainly NSA)
+- Nepal -> India: SURGING (8 this period, 4 before; mainly Cannabis)
 - Thailand -> Philippines: SURGING (7 this period, 3 before; mainly Cannabis)
-- Morocco -> Algeria: SURGING (6 this period, 2 before; mainly Cannabis)
+- Syria -> Lebanon: SURGING (7 this period, 3 before; mainly Explosives/grenades)
 - Brazil -> Turkey: SURGING (6 this period, 0 before; mainly Cocaine)
 
 UNUSUAL EVENTS (highest risk first)
-- [High 90] 28 Nov | Cocaine | 2.7 t | Warsaw | Spain -> United Kingdom | Container structure / false compartment; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel | cargo: tiles & ceramics; sugar | vessel: Polish
-  https://tvpworld.com/96771930/warsaw-seven-arrested-after-polish-police-bust-european-drug-ring
 - [High 85] 29 Nov | Cocaine | 2.8 t | Accra | Container structure / false compartment; Hidden compartment (unspecified); Impregnation / liquid / disguised; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: timber; flour
   https://www.modernghana.com/news/1549166/cocaine-in-ghana-again-the-tema-seizure-is-a.html
 - [High 85] 30 Nov | Cocaine | 340 kg | Florida | Colombia -> Dominican Republic | Legitimate cargo (industrial/goods); Postal / parcel; Vessel hull / underwater | cargo: furniture; electronics
@@ -23,11 +21,13 @@ UNUSUAL EVENTS (highest risk first)
   https://pmn.co.nz/read/summer/cocaine-warning-grows-as-new-zealand-drug-networks-face-major-seizures-by-police
 - [High 78] 04 Dec | Cannabis | 9.6 t | India | Thailand -> India | Legitimate cargo (industrial/goods); Luggage / passenger goods | cargo: electronics
   https://money.rediff.com/news/market/dri-seizes-9-247-kg-drugs-316-kg-gold-in-fy26-targets-syndicates/59326720261204
+- [High 78] 05 Dec | Cannabis | 7.3 t | India | Thailand -> India | Legitimate cargo (industrial/goods); Luggage / passenger goods | cargo: electronics
+  https://www.livemint.com/news/india/marijuana-meth-heroin-and-more-drugs-worth-2-976-crore-seized-in-2025-26-here-s-how-dri-cracks-them-down-11796452236922.html
 - [High 78] 01 Dec | Cannabis | 513 kg | Busan | Thailand -> Malaysia -> China | Impregnation / liquid / disguised
   https://news.sbs.co.kr/english/article.do?news_id=N1008871746
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (319), Legitimate cargo (food/produce) (111), Postal / parcel (67)
-Cover cargo named: fruit (14), electronics (7), machinery (6), chemicals (6), cocoa (5)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (328), Legitimate cargo (food/produce) (117), Postal / parcel (65)
+Cover cargo named: fruit (14), electronics (9), cocoa (7), chemicals (7), sugar (5)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
