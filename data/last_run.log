@@ -4,47 +4,60 @@
    RSS UK Border Force: 20 items
    ! https://ndlea.gov.ng/feed/... HTTPError
    RSS NDLEA Nigeria: 0 items
-   Official websites (52 searched): 2148 headlines
-      edition MX/es: 83 headlines
-      edition ES/es: 82 headlines
-      edition CO/es: 82 headlines
-   ! https://news.google.com/rss/search?q=saisie%20coca%C3%AFne%20when%3A2d&hl=fr&gl=FR&ceid=FR... HTTPError
-   ! https://news.google.com/rss/search?q=saisie%20cannabis%20douane%20when%3A2d&hl=fr&gl=FR&ce... HTTPError
+   Official websites (52 searched): 2142 headlines
+   ! https://news.google.com/rss/search?q=pangolin%20scales%20seized%20when%3A2d&hl=en-AU&gl=AU... HTTPError
+   ! https://news.google.com/rss/search?q=wildlife%20trafficking%20seized%20when%3A2d&hl=en-AU&... HTTPError
+   ! https://news.google.com/rss/search?q=weapons%20cache%20seized%20when%3A2d&hl=en-AU&gl=AU&c... HTTPError
+      edition MX/es: 97 headlines
+   ! https://news.google.com/rss/search?q=tr%C3%A1fico%20de%20fauna%20silvestre%20incautan%20wh... HTTPError
+   ! https://news.google.com/rss/search?q=incautan%20arsenal%20when%3A2d&hl=es&gl=ES&ceid=ES:es... HTTPError
+      edition ES/es: 91 headlines
+   ! https://news.google.com/rss/search?q=madera%20protegida%20CITES%20incautada%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=incautan%20armas%20de%20fuego%20when%3A2d&hl=es-419&g... HTTPError
+   ! https://news.google.com/rss/search?q=tr%C3%A1fico%20de%20bienes%20culturales%20incautan%20... HTTPError
+      edition CO/es: 87 headlines
+   ! https://news.google.com/rss/search?q=saisie%20drogue%20port%20conteneur%20when%3A2d&hl=fr&... HTTPError
    ! https://news.google.com/rss/search?q=saisie%20pr%C3%A9curseurs%20chimiques%20when%3A2d&hl=... HTTPError
+   ! https://news.google.com/rss/search?q=saisie%20produits%20chimiques%20dangereux%20when%3A2d... HTTPError
    ! https://news.google.com/rss/search?q=saisie%20pesticides%20ill%C3%A9gaux%20when%3A2d&hl=fr... HTTPError
-   ! https://news.google.com/rss/search?q=saisie%20bois%20de%20rose%20when%3A2d&hl=fr&gl=FR&cei... HTTPError
-   ! https://news.google.com/rss/search?q=saisie%20ivoire%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr... HTTPError
-   ! https://news.google.com/rss/search?q=trafic%20faune%20sauvage%20saisie%20when%3A2d&hl=fr&g... HTTPError
-      edition FR/fr: 69 headlines
-   ! https://news.google.com/rss/search?q=apreens%C3%A3o%20de%20qu%C3%ADmicos%20precursores%20w... HTTPError
+   ! https://news.google.com/rss/search?q=saisie%20bois%20de%20v%C3%A8ne%20kosso%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=saisie%20biens%20culturels%20when%3A2d&hl=fr&gl=FR&ce... HTTPError
+      edition FR/fr: 88 headlines
+   ! https://news.google.com/rss/search?q=apreendem%20maconha%20when%3A2d&hl=pt-BR&gl=BR&ceid=B... HTTPError
    ! https://news.google.com/rss/search?q=apreens%C3%A3o%20madeira%20protegida%20CITES%20when%3... HTTPError
-   ! https://news.google.com/rss/search?q=apreens%C3%A3o%20de%20armas%20de%20fogo%20when%3A2d&h... HTTPError
-      edition BR/pt: 176 headlines
-      edition PT/pt: 201 headlines
-      edition SA/ar: 337 headlines
-      edition EG/ar: 334 headlines
-      edition AE/ar: 336 headlines
-      edition TR/tr: 358 headlines
-      edition RU/ru: 241 headlines
-      edition UA/ru: 242 headlines
-      edition CN/zh: 38 headlines
-      edition HK/zh: 17 headlines
-      edition TW/zh: 17 headlines
-      edition IN/hi: 287 headlines
-      edition VN/vi: 249 headlines
-      edition NL/nl: 121 headlines
-      edition BE/nl: 119 headlines
-      edition AT/de: 58 headlines
-      edition DK/da: 4 headlines
+   ! https://news.google.com/rss/search?q=tr%C3%A1fico%20de%20animais%20silvestres%20apreens%C3... HTTPError
+   ! https://news.google.com/rss/search?q=tr%C3%A1fico%20de%20bens%20culturais%20apreens%C3%A3o... HTTPError
+      edition BR/pt: 131 headlines
+   ! https://news.google.com/rss/search?q=apreens%C3%A3o%20de%20produtos%20qu%C3%ADmicos%20when... HTTPError
+      edition PT/pt: 161 headlines
+   ! https://news.google.com/rss/search?q=%D8%B6%D8%A8%D8%B7%20%D9%83%D9%88%D9%83%D8%A7%D9%8A%D... HTTPError
+   ! https://news.google.com/rss/search?q=%D8%B6%D8%A8%D8%B7%20%D9%87%D9%8A%D8%B1%D9%88%D9%8A%D... HTTPError
+   ! https://news.google.com/rss/search?q=%D8%B6%D8%A8%D8%B7%20%D9%85%D9%88%D8%A7%D8%AF%20%D9%8... HTTPError
+      edition SA/ar: 296 headlines
+      edition EG/ar: 386 headlines
+      edition AE/ar: 386 headlines
+      edition TR/tr: 370 headlines
+      edition RU/ru: 184 headlines
+      edition UA/ru: 183 headlines
+      edition CN/zh: 32 headlines
+      edition HK/zh: 21 headlines
+      edition TW/zh: 22 headlines
+      edition IN/hi: 277 headlines
+      edition VN/vi: 250 headlines
+      edition NL/nl: 83 headlines
+   ! https://news.google.com/rss/search?q=sigaretten%20in%20beslag%20genomen%20douane%20when%3A... HTTPError
+      edition BE/nl: 81 headlines
+   ! https://news.google.com/rss/search?q=Kokain%20sichergestellt%20when%3A2d&hl=de&gl=AT&ceid=... HTTPError
+      edition AT/de: 13 headlines
+      edition DK/da: 1 headlines
       edition EE/et: 0 headlines
-   ! https://news.google.com/rss/search?q=%E1%88%85%E1%8C%88%20%E1%8B%88%E1%8C%A5%20%E1%8B%A8%E... HTTPError
       edition ET/am: 0 headlines
       edition IS/is: 0 headlines
       edition MN/mn: 0 headlines
-      edition NO/no: 3 headlines
-      edition SK/sk: 1 headlines
-      edition SE/sv: 4 headlines
-   Google News: 7354 headlines
+      edition NO/no: 0 headlines
+      edition SK/sk: 0 headlines
+      edition SE/sv: 2 headlines
+   Google News: 6348 headlines
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28cocaine%20OR%20heroin%20OR%20metha... ReadTimeout
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28precursor%20chemicals%20OR%20cland... ReadTimeout
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28%22hazardous%20chemicals%22%20OR%2... ReadTimeout
@@ -70,31 +83,30 @@
       GDELT sk: 0 headlines
       GDELT sv: 0 headlines
    GDELT: 0 headlines
-      1368 candidate headlines, 728 new
+      1252 candidate headlines, 648 new
 [2/4] Reading articles...
-      link resolving stopped at its time limit after 318 of 726; the rest are read from headline + snippet
-      links resolved: 318 of 726
-   ! 7 links failed: Failed to fetch data attributes from Google News.
-      read in full: 253; headline + snippet only: 475
-      download problems: HTTPError x52, ConnectionError x2, ReadTimeout x1
+      link resolving stopped at its time limit after 325 of 647; the rest are read from headline + snippet
+      links resolved: 325 of 647
+      read in full: 262; headline + snippet only: 386
+      download problems: HTTPError x41, ConnectTimeout x2, ConnectionError x1
 [3/4] Extracting facts and storing...
-      NER supplemented 127 article(s) (unrecognised place names logged to ner_places for review)
-      stored 726, of which 450 are seizure reports
+      NER supplemented 78 article(s) (unrecognised place names logged to ner_places for review)
+      stored 643, of which 435 are seizure reports
 [4/4] Analysing and building report...
-      attempted 150 older headline(s) that predate this feature (194 translated, 8 failed and kept as-is; last error: _via_google: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-      links resolved: 42 of 42
-      read in full: 28; headline + snippet only: 32
-      download problems: HTTPError x29, skipped (site kept failing) x1
-      re-read 28 of 60 earlier headline-only report(s) in full
-Done. 18916 events in report, 318 alerts.
+      attempted 150 older headline(s) that predate this feature (0 translated, 8 failed and kept as-is; last error: _via_google: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
+      links resolved: 45 of 45
+      read in full: 38; headline + snippet only: 22
+      download problems: HTTPError x12, ConnectTimeout x1, ConnectionError x1, ReadTimeout x1
+      re-read 38 of 60 earlier headline-only report(s) in full
+Done. 19151 events in report, 300 alerts.
 Weekly bulletin written (/home/runner/work/Seizure-watch-/Seizure-watch-/docs/bulletin.html).
 Open: /home/runner/work/Seizure-watch-/Seizure-watch-/docs/index.html
-  [High  ] HIGH-RISK EVENT: Cocaine - Auckland (score 80)
+  [High  ] HIGH-RISK EVENT: Cocaine - Cartagena (score 88)
+  [High  ] HIGH-RISK EVENT: Heroin/Opium - Mizoram (score 80)
   [High  ] HIGH-RISK EVENT: Cannabis - India (score 78)
   [High  ] HIGH-RISK EVENT: Cannabis - Delhi (score 73)
-  [High  ] HIGH-RISK EVENT: Cocaine - Victoria (AU) (score 73)
-  [High  ] HIGH-RISK EVENT: NSA - Queensland (score 70)
+  [High  ] HIGH-RISK EVENT: Cocaine - Barcelona (score 70)
+  [High  ] HIGH-RISK EVENT: Cocaine - Valencia (score 70)
   [High  ] HIGH-RISK EVENT: Cannabis - Delhi (score 68)
-  [High  ] HIGH-RISK EVENT: Unspecified - India (score 63)
-  [High  ] HIGH-RISK EVENT: NSA - Tacoma (score 60)
+  [High  ] HIGH-RISK EVENT: Methamphetamine - Mizoram (score 65)
 run_daily.py exit code: 0
