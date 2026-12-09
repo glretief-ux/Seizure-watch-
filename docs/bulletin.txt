@@ -1,33 +1,33 @@
-SEIZURE WATCH - weekly bulletin, 02 Dec - 08 Dec 2026
+SEIZURE WATCH - weekly bulletin, 03 Dec - 09 Dec 2026
 
-1731 seizure reports this week (previous week 1833); 112 high risk; 464.7 t reported.
-Main drugs: Cannabis (386), Cocaine (363), NSA (208)
-Main countries: India (267), Brazil (227), United States (192), Turkey (127)
+1769 seizure reports this week (previous week 1809); 126 high risk; 615.7 t reported.
+Main drugs: Cannabis (392), Cocaine (380), NSA (201)
+Main countries: India (274), Brazil (228), United States (217), Turkey (127)
 
 NEW AND SURGING CORRIDORS
 - Lebanon -> Syria: SURGING (13 this period, 5 before; mainly NSA)
-- Nepal -> India: SURGING (8 this period, 4 before; mainly Cannabis)
+- China -> United States: SURGING (9 this period, 3 before; mainly Methamphetamine)
 - Mexico -> Hong Kong: NEW (7 this period, 0 before; mainly Reptiles and turtles)
 - Thailand -> Philippines: SURGING (7 this period, 3 before; mainly Cannabis)
 - Syria -> Lebanon: SURGING (7 this period, 3 before; mainly Explosives/grenades)
 - Brazil -> South Africa: SURGING (6 this period, 3 before; mainly Cocaine)
 
 UNUSUAL EVENTS (highest risk first)
+- [High 95] 06 Dec | NSA | 14 kg | Yangon | Bangladesh -> India | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel | cargo: vehicle parts
+  https://www.gnlm.com.mm/undeniable-drug-network-of-the-terrorist-group-arakan-army-aa/
 - [High 88] 05 Dec | Cocaine | 885 kg | Cartagena | Peru -> Spain | Legitimate cargo (industrial/goods) | cargo: marble & granite
   https://caracol.com.co/2026/12/05/incautaron-885-kilos-de-cocaina-en-el-puerto-de-cartagena-con-destino-a-espana/
+- [High 85] 07 Dec | Cocaine | 6.0 t | Putumayo | Hidden compartment (unspecified) | vessel: Rin Tin Tin II
+  https://zonacero.com/judiciales/incautan-seis-toneladas-de-drogas-de-los-comandos-de-frontera-en-putumayo
+- [High 85] 07 Dec | NSA | 517 kg | Delhi | India -> New Zealand | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel | cargo: vehicle parts; chemicals
+  https://www.thehindu.com/news/cities/Delhi/delhi-police-claims-indias-biggest-mdma-seizure-this-year-busts-drug-lab-with-517-kg-contraband/article71790695.ece
 - [High 80] 07 Dec | Cocaine | 7.5 t | Guayas | Colombia -> Ecuador | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: banana; fruit
   https://www.latintimes.com/ecuador-operation-apocalipsis-cocaine-seizure-arrests-602324
 - [High 80] 05 Dec | Cocaine | 4.1 t | Cartagena | Colombia -> Belgium | Container structure / false compartment; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: marble & granite
   https://www.lafm.com.co/politica/nuevo-golpe-narcotrafico-de-la-espriella-incautacion-4-toneladas-cocaina-espana-estados-unidos-419376
-- [High 80] 03 Dec | Cocaine | 1.4 t | Auckland | Ecuador -> New Zealand | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: fish
-  https://pmn.co.nz/read/summer/cocaine-warning-grows-as-new-zealand-drug-networks-face-major-seizures-by-police
-- [High 80] 06 Dec | Heroin/Opium | 67 kg | Mizoram | Myanmar -> India | Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel; Vehicle compartment
-  https://assamtribune.com/north-east/golden-triangle-fuels-drug-trafficking-through-northeast-dri-flags-border-routes-1623649
-- [High 78] 04 Dec | Cannabis | 9.6 t | India | Thailand -> India | Legitimate cargo (industrial/goods); Luggage / passenger goods | cargo: electronics
-  https://money.rediff.com/news/market/dri-seizes-9-247-kg-drugs-316-kg-gold-in-fy26-targets-syndicates/59326720261204
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (350), Legitimate cargo (food/produce) (120), Postal / parcel (76)
-Cover cargo named: chemicals (12), cocoa (11), electronics (10), banana (9), fruit (7)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (371), Legitimate cargo (food/produce) (124), Postal / parcel (76)
+Cover cargo named: chemicals (16), cocoa (12), electronics (10), sugar (8), banana (8)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
