@@ -1,20 +1,20 @@
-SEIZURE WATCH - weekly bulletin, 06 Dec - 12 Dec 2026
+SEIZURE WATCH - weekly bulletin, 07 Dec - 13 Dec 2026
 
-1847 seizure reports this week (previous week 1761); 166 high risk; 845.0 t reported.
-Main drugs: Cocaine (461), Cannabis (371), NSA (220)
-Main countries: India (268), Brazil (230), United States (219), Turkey (118)
+1873 seizure reports this week (previous week 1758); 163 high risk; 807.1 t reported.
+Main drugs: Cocaine (469), Cannabis (405), NSA (219)
+Main countries: India (275), Brazil (241), United States (230), Turkey (108)
 
 NEW AND SURGING CORRIDORS
 - Lebanon -> Syria: SURGING (13 this period, 5 before; mainly NSA)
 - China -> United States: SURGING (10 this period, 3 before; mainly Methamphetamine)
 - China -> Mexico: NEW (8 this period, 0 before; mainly Methamphetamine)
-- Nepal -> India: SURGING (8 this period, 4 before; mainly Cannabis)
 - Brazil -> South Africa: SURGING (7 this period, 3 before; mainly Cocaine)
 - Mexico -> Hong Kong: NEW (7 this period, 0 before; mainly Reptiles and turtles)
+- Syria -> Lebanon: SURGING (7 this period, 2 before; mainly Explosives/grenades)
 
 UNUSUAL EVENTS (highest risk first)
-- [High 100] 06 Dec | NSA | 14 kg | Yangon | Bangladesh -> India | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel | cargo: vehicle parts; machinery
-  https://www.gnlm.com.mm/undeniable-drug-network-of-the-terrorist-group-arakan-army-aa/
+- [High 85] 11 Dec | Cocaine | 7.5 t | Washington | Ecuador -> Belgium | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: banana
+  https://orinocotribune.com/the-cocaine-leaves-in-banana-containers-the-missiles-fall-on-fishermen/
 - [High 85] 07 Dec | Cocaine | 6.0 t | Putumayo | Hidden compartment (unspecified) | vessel: Rin Tin Tin II
   https://zonacero.com/judiciales/incautan-seis-toneladas-de-drogas-de-los-comandos-de-frontera-en-putumayo
 - [High 85] 07 Dec | NSA | 517 kg | Delhi | India -> New Zealand | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel | cargo: vehicle parts; machinery; chemicals
@@ -23,11 +23,11 @@ UNUSUAL EVENTS (highest risk first)
   https://news.sbs.co.kr/english/article.do?news_id=N1008885697
 - [High 80] 07 Dec | Cocaine | 7.5 t | Guayas | Colombia -> Ecuador | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: banana; fruit
   https://www.latintimes.com/ecuador-operation-apocalipsis-cocaine-seizure-arrests-602324
-- [High 80] 08 Dec | NSA | 105 kg | Maharashtra | Nigeria -> India | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel | cargo: sugar; chemicals; vehicle parts
-  https://www.rediff.com/news/report/international-drug-syndicate-busted-rs-109-crore-narcotics-seized/20261210.htm
+- [High 80] 07 Dec | Methamphetamine | 475 kg | Baja California | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel; Vehicle compartment | cargo: fruit
+  https://mexiconewsdaily.com/news/meth-lab-tijuana-central-wholesale-market/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (382), Legitimate cargo (food/produce) (133), Postal / parcel (87)
-Cover cargo named: chemicals (18), cocoa (14), banana (11), sugar (10), coffee (9)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (403), Legitimate cargo (food/produce) (141), Luggage / passenger goods (85)
+Cover cargo named: chemicals (19), cocoa (15), banana (11), sugar (10), coffee (10)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
