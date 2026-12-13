@@ -1,16 +1,16 @@
 SEIZURE WATCH - weekly bulletin, 06 Dec - 12 Dec 2026
 
-1653 seizure reports this week (previous week 1760); 144 high risk; 720.4 t reported.
-Main drugs: Cocaine (408), Cannabis (326), NSA (195)
-Main countries: India (235), United States (197), Brazil (195), Turkey (111)
+1847 seizure reports this week (previous week 1761); 166 high risk; 845.0 t reported.
+Main drugs: Cocaine (461), Cannabis (371), NSA (220)
+Main countries: India (268), Brazil (230), United States (219), Turkey (118)
 
 NEW AND SURGING CORRIDORS
 - Lebanon -> Syria: SURGING (13 this period, 5 before; mainly NSA)
 - China -> United States: SURGING (10 this period, 3 before; mainly Methamphetamine)
 - China -> Mexico: NEW (8 this period, 0 before; mainly Methamphetamine)
+- Nepal -> India: SURGING (8 this period, 4 before; mainly Cannabis)
 - Brazil -> South Africa: SURGING (7 this period, 3 before; mainly Cocaine)
 - Mexico -> Hong Kong: NEW (7 this period, 0 before; mainly Reptiles and turtles)
-- Syria -> Lebanon: SURGING (7 this period, 2 before; mainly Explosives/grenades)
 
 UNUSUAL EVENTS (highest risk first)
 - [High 100] 06 Dec | NSA | 14 kg | Yangon | Bangladesh -> India | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel | cargo: vehicle parts; machinery
@@ -26,8 +26,8 @@ UNUSUAL EVENTS (highest risk first)
 - [High 80] 08 Dec | NSA | 105 kg | Maharashtra | Nigeria -> India | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel | cargo: sugar; chemicals; vehicle parts
   https://www.rediff.com/news/report/international-drug-syndicate-busted-rs-109-crore-narcotics-seized/20261210.htm
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (323), Legitimate cargo (food/produce) (114), Postal / parcel (77)
-Cover cargo named: chemicals (18), cocoa (12), banana (10), sugar (8), vehicle parts (7)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (382), Legitimate cargo (food/produce) (133), Postal / parcel (87)
+Cover cargo named: chemicals (18), cocoa (14), banana (11), sugar (10), coffee (9)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
