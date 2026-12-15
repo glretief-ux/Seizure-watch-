@@ -68,6 +68,19 @@
 <div class='sw-head'><div><h3>Events in view</h3><p class='sw-note'><span data-draw='evcount'>—</span> Click a column to sort; click a country or drug to filter by it. Headlines link to the original report.</p></div><input class='sw-search' type='search' placeholder='Search headlines, places, drugs' aria-label='Search events'></div>
 <div class='sw-scroll'><table class='sw-t'><thead><tr><th data-field='id'>Event</th><th data-field='d'>Date</th><th data-field='k'>Country</th><th data-field='g'>Drug</th><th data-field='s'>Score</th><th data-field='q'>Kg</th><th data-field='h'>Headline</th></tr></thead><tbody data-draw='events'></tbody></table></div>
 </section>
+<details id='scoring'><summary>How the risk score works</summary>
+<p>Each event gets 0 to 100 points from five dimensions. Every dimension has its own cap, so no single factor can decide the result, and seizure weight is worth at most 10 points. The score comes from phrases in the reports. It is a lead for a closer look, not proof, and it never rates a person or a nationality.</p>
+<div class='sw-scroll'><table class='sw-t sw-sc'><thead><tr><th>Dimension (cap)</th><th>What adds points</th></tr></thead><tbody>
+<tr><td>Method (30)</td><td>Advanced concealment such as false compartments or impregnation 15 · hidden in legitimate cargo or a cover load 10 · false declaration or no permit 8 · shipping container 5</td></tr>
+<tr><td>Network (30)</td><td>Insider at a port, airport or customs 15 · organised network 10 · same vessel or container in another seizure 10 · front or new company 8 · more than one drug 5 · intelligence-led find 5</td></tr>
+<tr><td>Route (20)</td><td>Three or more countries, or a named transit country 15 · emerging corridor 5 · transhipment or free zone 5 · route change or diversion 5</td></tr>
+<tr><td>Scale (10)</td><td>Very large for its type, using a per-commodity weight threshold (for example cocaine 500 kg) 10</td></tr>
+<tr><td>Commodity (10)</td><td>Highest-harm goods such as cocaine, heroin, methamphetamine, firearms, ivory 10 · most other goods 5 · cigarettes 0</td></tr>
+</tbody></table></div>
+<p><b>Bands.</b> High is 50 or more, Medium is 25 or more, Low is below 25. Scale and commodity can never lift an event on their own: High also needs signs in at least two of method, network and route, and Medium needs at least one. Otherwise the event drops one band.</p>
+<p><b>Watchlist.</b> A vessel, container or term on the watchlist in <code>config.yaml</code> forces an event to High whatever its score.</p>
+<p><b>Repeat vessel or container.</b> This flag only fires when a vessel name or container number is actually recorded and appears in two or more events. Most reports name neither, so it is rare (36 events at the last check).</p>
+<p><b>Missing data.</b> Gaps such as unknown origin, destination or quantity are listed in the event data and are never scored as risk. Most events have no origin or destination, so route points are under-counted and a Low score can mean &ldquo;not enough reported&rdquo;.</p></details>
 <details><summary>Definitions and limits</summary>
 <p><b>Event.</b> One seizure, with the news and official reports about it merged. <b>Risk score.</b> 0–100, built from five dimensions: concealment and method, insiders and organised crime, route, scale and commodity. Seizure weight is capped at 10 points. <b>Bands.</b> High, Medium and Low as assigned by Seizure Watch.</p>
 <p><b>Filters.</b> Each chart ignores its own selection so you can compare alternatives, and respects every other one. Selecting several items in one chart shows events matching any of them.</p>

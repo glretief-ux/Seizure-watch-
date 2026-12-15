@@ -168,11 +168,11 @@ def score_events(ev, cfg, asof):
     seen = {}
     for r in ev.itertuples():
         for name in ([str(r.vessel).strip().lower()] if isinstance(r.vessel, str) and r.vessel else []) + \
-                    [c.strip() for c in str(r.container_numbers or "").split(";") if c.strip()]:
+                    [c.strip() for c in (r.container_numbers if isinstance(r.container_numbers, str) else "").split(";") if c.strip()]:
             seen.setdefault(name, set()).add(r.event_id)
     f["repeat_entity"] = [any(len(seen.get(n, ())) >= 2 for n in
                               ([str(r.vessel).strip().lower()] if isinstance(r.vessel, str) and r.vessel else []) +
-                              [c.strip() for c in str(r.container_numbers or "").split(";") if c.strip()])
+                              [c.strip() for c in (r.container_numbers if isinstance(r.container_numbers, str) else "").split(";") if c.strip()])
                           for r in ev.itertuples()]
     f["repeat_entity"] = pd.Series(f["repeat_entity"], index=ev.index)
 
@@ -216,7 +216,7 @@ def score_events(ev, cfg, asof):
     def _wl(r):
         if isinstance(r.vessel, str) and r.vessel.strip().lower() in wv:
             return True
-        if wc and any(c.strip().upper().replace(" ", "") in wc for c in str(r.container_numbers or "").split(";") if c.strip()):
+        if wc and any(c.strip().upper().replace(" ", "") in wc for c in (r.container_numbers if isinstance(r.container_numbers, str) else "").split(";") if c.strip()):
             return True
         hay = " ".join(str(x) for x in (r.title, getattr(r, "title_en", ""), r.cover_cargo) if isinstance(x, str)).lower()
         return bool(wt) and any(t_ in hay for t_ in wt)
