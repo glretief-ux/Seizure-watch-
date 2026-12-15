@@ -113,3 +113,5 @@ a.sw-link:hover{border-color:var(--color-fg-muted)}
 .sw-li.sw-f{cursor:pointer}
 
 .sw-sc td:first-child{white-space:nowrap;font-weight:600;vertical-align:top}.sw-sc td{line-height:1.45}
+
+.sw-rep{font:inherit;font-size:1rem;cursor:pointer;color:var(--color-bg);background:var(--color-fg);border:1px solid var(--color-fg);border-radius:99px;padding:.45rem 1.1rem}.sw-rep:disabled{background:none;color:var(--color-fg-muted);border-color:var(--color-border-line);cursor:default}
