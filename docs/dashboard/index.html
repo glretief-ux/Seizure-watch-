@@ -29,6 +29,10 @@
 <div class='sw-kpi' style='--a:var(--sw-c3)'><div class='sw-kpi-l'>Arrests reported</div><div class='sw-kpi-v' data-draw='kpi' data-metric='arrests'>—</div><div class='sw-kpi-n'>Where the report gives a number</div></div>
 <div class='sw-kpi' style='--a:var(--sw-c4)'><div class='sw-kpi-l'>Reported quantity</div><div class='sw-kpi-v'><span data-draw='kpi' data-metric='kg'>—</span> kg</div><div class='sw-kpi-n'>Events that state a weight</div></div>
 </section>
+<h2 class='sw-sec' id='priority'>Priority now</h2>
+<section class='sw-card'><h3>Highest-risk events, last 7 days</h3><p class='sw-note'>Ranked by risk score, then weight. Respects the filters above. Tap a place to filter to its country. The dots show how many of six details the report gives (place, route, quantity, concealment, transport, source link). Fewer dots means a weaker lead. All items are unverified news reports.</p><div class='sw-box' data-draw='priority' data-source='events'></div></section>
+<h2 class='sw-sec' id='profile'>Country profile</h2>
+<section class='sw-card'><h3>What is happening in one country</h3><p class='sw-note'>Pick a country to see the last 7 days against the 7 before, what is seized, how it is hidden, the ports involved and the routes in and out. Tap an item to filter the whole page to it.</p><div class='sw-box' data-draw='profile' data-source='events'></div></section>
 <h2 class='sw-sec' id='where'>Where it is happening</h2>
 <section class='sw-card' id='map-card'>
 <div class='sw-head'><div><h3>Seizures and corridors</h3><p class='sw-note'>Bubble size is events; the red core is the share scored high risk. Curves are the most frequent origin to destination corridors. Countries are shaded by events. Click a country, bubble or curve to filter. Zoom in for more country names. Drag to pan; Ctrl or ⌘ and scroll to zoom.</p></div>
@@ -37,7 +41,7 @@
 </section>
 <div class='sw-g3'>
 <section class='sw-card'><h3>Top seizure countries</h3><p class='sw-note'>Events; red share is high risk</p><div class='sw-box sw-chart' data-draw='countries'></div></section>
-<section class='sw-card'><h3>Top corridors</h3><p class='sw-note'>Origin to destination, where both are known</p><div class='sw-box sw-chart' data-draw='corridors'></div></section>
+<section class='sw-card'><h3>Top corridors</h3><p class='sw-note' data-draw='corrnote' data-source='events'>Origin to destination, where both are known</p><div class='sw-box sw-chart' data-draw='corridors'></div></section>
 <section class='sw-card'><h3>Seizure hotspots</h3><p class='sw-note'>Towns, ports and regions with the most events</p><div class='sw-box sw-chart' data-draw='hotspots'></div></section>
 </div>
 <h2 class='sw-sec' id='what'>What is being seized</h2>
