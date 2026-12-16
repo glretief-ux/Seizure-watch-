@@ -1,8 +1,8 @@
 SEIZURE WATCH - weekly bulletin, 10 Dec - 16 Dec 2026
 
-1601 seizure reports this week (previous week 1813); 64 high risk; 760.5 t reported.
-Main drugs: Cocaine (404), Cannabis (333), NSA (190)
-Main countries: India (227), Brazil (206), United States (196), Turkey (95)
+1817 seizure reports this week (previous week 1813); 75 high risk; 866.5 t reported.
+Main drugs: Cocaine (462), Cannabis (374), NSA (220)
+Main countries: India (252), Brazil (235), United States (219), Turkey (110)
 
 NEW AND SURGING CORRIDORS
 - United States -> Mexico: SURGING (11 this period, 5 before; mainly NSA)
@@ -17,17 +17,17 @@ UNUSUAL EVENTS (highest risk first)
   https://orinocotribune.com/the-cocaine-leaves-in-banana-containers-the-missiles-fall-on-fishermen/
 - [High 73] 14 Dec | Methamphetamine | 15.0 t | Manzanillo | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Luggage / passenger goods | cargo: marble & granite
   https://www.zocalo.com.mx/decomisan-15-toneladas-de-metanfetamina-en-contenedor-con-marmol-en-aduana-de-manzanillo/
+- [High 70] 16 Dec | Cigarettes | 10.0 t | Hong Kong | Container structure / false compartment; Legitimate cargo (industrial/goods); Postal / parcel | cargo: furniture | vessel: Examination Unit
+  https://www.info.gov.hk/gia/general/202612/16/P2026121600495.htm
+- [High 70] 12 Dec | Cocaine | 3.4 t | Colombia | Legitimate cargo (industrial/goods); Vessel hull / underwater | cargo: machinery
+  https://www.hindustantimes.com/videos/news/colombian-navy-seizes-3-4-tonnes-of-cocaine-from-semi-submersible-in-pacific-101797401757767.html
 - [High 70] 13 Dec | Cocaine | 200 kg | Barcelona | Legitimate cargo (food/produce)
   https://www.theolivepress.es/spain-news/2026/12/13/barcelona-port-cocaine-bust-52-arrested/
 - [High 70] 12 Dec | Methamphetamine | 10 kg | Chiang Mai | Impregnation / liquid / disguised; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel; Vehicle compartment | cargo: furniture
   https://www.chiangraitimes.com/chiang-mai/police-chiang-mai-meth-seized/
-- [High 70] 14 Dec | Cocaine | 3 kg | Kathmandu | Peru -> Spain -> Nepal | Hidden compartment (unspecified); Legitimate cargo (industrial/goods); Luggage / passenger goods
-  https://www.hindustantimes.com/cities/mumbai-news/srpf-man-held-in-kathmandu-drug-seizure-suspended-from-service-101797271697239.html
-- [High 70] 11 Dec | Cannabis | Piraeus | Spain -> Greece -> Italy -> Turkey -> Greece | Container structure / false compartment; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: banana
-  https://www.tovima.com/society/greece-emerges-as-key-entry-point-for-drugs-into-europe/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (307), Legitimate cargo (food/produce) (104), Postal / parcel (81)
-Cover cargo named: fruit (9), cocoa (9), machinery (9), banana (8), chemicals (7)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (356), Legitimate cargo (food/produce) (125), Postal / parcel (95)
+Cover cargo named: chemicals (11), fruit (10), cocoa (10), machinery (10), banana (8)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
