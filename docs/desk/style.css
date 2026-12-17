@@ -109,3 +109,7 @@ html.light .rk:nth-of-type(-n+3)>.no{color:var(--ink)}
 html.light .zbtns button{background:#fffffff0}
 html.light #mapwrap.full{background:var(--bg)}
 .brand{flex:1 1 0;min-width:0}.brand i{flex:none}header nav{flex-basis:100%;margin-left:0}
+#zm{display:flex;gap:6px}#zm button{min-width:46px;padding:8px 12px;border-radius:999px;border:1px solid var(--acc);background:var(--card);font-weight:700;text-align:center;touch-action:manipulation}#zm button:disabled{opacity:.4}
+#view:not(:has(#mapwrap,.three)),#drawer .dc{zoom:var(--z,1)}
+main{overflow-x:auto}
+@media(max-width:600px){.brand{flex-basis:100%}#theme{margin-left:auto}}
