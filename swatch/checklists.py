@@ -93,6 +93,31 @@ TRANSPORT = {
 }
 
 CATEGORY = {
+    "Counterfeit goods and medicines": [
+        "Ask the rights holder to verify samples. Compare the consignee, declared value and packaging with genuine trade.",
+        "Treat suspect medicines as a health risk: keep storage conditions, and send samples to the medicines regulator.",
+    ],
+    "Cash and gold": [
+        "Check the cash declaration and ask for documents showing the source and intended use. Refer to the financial intelligence unit.",
+        "For gold, check the origin certificate, assay and export licence, and whether the carrier's travel pattern fits the story.",
+    ],
+    "Waste trafficking": [
+        "Open and check the load against the declaration (waste is often declared as recyclable material or used goods).",
+        "Check Basel Convention consent with the competent authority. Do not handle hazardous material without protection.",
+    ],
+    "Alcohol and fuel": [
+        "Check excise status, licences and the delivery route. Sample the product for laboratory testing.",
+    ],
+    "Wildlife and fisheries": [
+        "Check catch documents, permits and weight against the declaration. Involve the fisheries authority and keep the product cold.",
+    ],
+    "Refrigerant gases": [
+        "Check the import licence and quota with the ozone office. Test cylinders with a gas identifier, since labels are often false.",
+    ],
+    "Migrant smuggling and stowaways": [
+        "Protect life first: check for people in distress and call medical help. Treat those found as people at risk, not as cargo.",
+        "Secure the vehicle or container and its documents, and hand over to the competent immigration and police units.",
+    ],
     "Arms and ammunition": [
         "Check export and end-user certificates and licence numbers with the issuing authority. Look for serial numbers that have been removed or altered.",
         "Compare the declared goods with the packing, since components are often shipped as ordinary parts or spares.",

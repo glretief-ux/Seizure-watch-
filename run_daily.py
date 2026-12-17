@@ -20,6 +20,7 @@ sys.path.insert(0, HERE)
 
 from swatch.lexicon import LANG_COUNTRY  # noqa: E402
 from swatch import lexicon as L  # noqa: E402
+from swatch import newcats  # noqa: E402
 from swatch import db, collect, extract, analyze, report, translate, ner, verify  # noqa: E402
 
 
@@ -224,6 +225,40 @@ def recheck_insiders(conn, cfg, limit=80):
     return back, len(items)
 
 
+def search_topics(conn, cfg, days, taken):
+    """Search for the seven further categories and store what is found from the headline alone. The first time
+    this runs it looks back backfill_days, taking the categories in turn so one busy topic cannot crowd out the rest."""
+    spec = cfg["sources"].get("topic_search") or {}
+    if not spec.get("enabled"):
+        return 0
+    first = not db.get_meta(conn, "topic_backfill")
+    if first:
+        days = max(days, spec.get("backfill_days", 30))
+    cutoff = (dt.date.today() - dt.timedelta(days=days + 1)).isoformat()
+    items = collect.prefilter(collect.collect_topics(cfg, days), cutoff)
+    seen_urls, seen_titles = db.known_urls(conn) | taken, db.known_title_keys(conn, days)
+    by_cat = {}
+    for i in items:
+        topic = newcats.classify(L.norm(i["title"]))
+        if topic and i["url"] not in seen_urls and db.title_key(i["title"], i.get("source")) not in seen_titles:
+            i["text"], i["text_mode"] = i.get("snippet", ""), "snippet"
+            by_cat.setdefault(topic[1], []).append(i)
+    cap = 420 if first else 140
+    picked = []
+    queues = list(by_cat.values())
+    while queues and len(picked) < cap:
+        for queue in list(queues):
+            picked.append(queue.pop(0))
+            if not queue:
+                queues.remove(queue)
+    stored, rel = ingest(conn, picked[:cap])
+    log(f"      further categories: stored {stored}, of which {rel} are reports"
+        + (" (first run: looked back " + str(days) + " days)" if first else ""))
+    if items:                       # an empty search (refused or offline) is tried again next time
+        db.set_meta(conn, "topic_backfill", "1")
+    return rel
+
+
 def fetch_child(argv):
     import json
     fin, fout, budget, resolve = argv
@@ -269,6 +304,11 @@ def main():
         new = [i for i in items if i["url"] not in seen_urls and db.title_key(i["title"], i.get("source")) not in seen_titles]
         new = new[: cfg["run"]["max_articles_per_run"]]
         log(f"      {len(items)} candidate headlines, {len(new)} new")
+        try:
+            added = search_topics(conn, cfg, days, {i["url"] for i in new})
+        except Exception as exc:  # an extra: never stop the run
+            added = 0
+            log(f"      further-category search skipped ({type(exc).__name__}: {exc})")
         log("[2/4] Reading articles...")
         if cfg["run"]["fetch_full_text"]:
             new = fetch_isolated(new, cfg["run"]["resolve_google_links"], fetch_budget_min(cap=14))
@@ -305,6 +345,9 @@ def main():
         log(f"      insider re-check skipped ({type(exc).__name__}: {exc})")
     db.backfill_drug_types(conn, extract._nsa_type)
     db.recategorise_tobacco(conn)
+    n_tc = db.add_topic_categories(conn, extract.extract, L.norm, newcats.classify)
+    if n_tc:
+        log(f"      moved {n_tc} stored report(s) into the further categories")
     n_loc = db.backfill_locations(conn, extract.locate)
     if n_loc:
         log(f"      found a country for {n_loc} earlier report(s) that had none")

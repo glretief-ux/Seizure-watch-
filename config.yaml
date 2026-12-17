@@ -152,6 +152,28 @@ sources:
            "heroin beslag", "narkotikafynd hamn Göteborg", "narkotikalaboratorium avslöjat", "kemikalier beslag tullen",
            "cigaretter beslag tullen", "elfenben beslag", "vapen beslag smuggling", "stulna bilar beslag"]
 
+  topic_search:                # counterfeit, cash/gold, waste, alcohol/fuel, fisheries, refrigerants, migrants
+    enabled: true
+    editions_per_language: 2
+    backfill_days: 30          # searched once, the first time this runs
+    queries:
+      en: ["counterfeit goods seized customs", "fake medicines seized", "counterfeit currency seized",
+           "gold smuggling seized airport", "undeclared cash seized customs", "e-waste containers seized customs",
+           "illegal plastic waste shipment returned", "waste trafficking seized port", "illicit alcohol seized customs",
+           "fuel smuggling seized", "abalone seized", "sea cucumbers seized smuggling", "totoaba fish maw seized",
+           "refrigerant gas smuggling seized", "stowaways found container ship", "migrants found in lorry border",
+           "people smuggling intercepted border"]
+      es: ["decomisan mercancia falsificada", "incautan medicamentos falsificados", "contrabando de oro incautado",
+           "decomisan combustible de contrabando", "incautan licor de contrabando", "trafico de migrantes camion rescatados"]
+      fr: ["saisie contrefaçons douane", "faux médicaments saisis", "contrebande d'or saisie", "trafic de déchets douane",
+           "trafic de migrants camion interpellés"]
+      pt: ["apreensão produtos falsificados alfândega", "apreensão medicamentos falsificados", "contrabando de ouro apreendido",
+           "apreensão bebidas falsificadas", "apreensão combustível contrabando"]
+      ar: ["ضبط أدوية مغشوشة", "ضبط سلع مقلدة جمارك", "تهريب الذهب ضبط", "ضبط تهريب الوقود", "ضبط نفايات خطرة ميناء"]
+      zh: ["海关 查获 假冒商品", "走私黄金 查获", "洋垃圾 走私 查获", "走私成品油 查获", "海参 走私 查获"]
+      ru: ["таможня изъяла контрафакт", "контрабанда золота таможня", "контрабанда топлива пресекли"]
+      tr: ["kaçak altın ele geçirildi", "sahte ilaç ele geçirildi", "kaçak akaryakıt ele geçirildi", "düzensiz göçmen kaçakçılığı operasyonu"]
+      de: ["Zoll beschlagnahmt Plagiate", "Goldschmuggel Zoll", "Schleuser Lkw entdeckt"]
   gdelt:                       # global news index; free, no key. Set enabled: false to skip.
     enabled: true
     queries:

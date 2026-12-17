@@ -7,6 +7,7 @@ keeps its link for analyst verification.
 """
 import re
 from . import lexicon as L
+from . import newcats
 
 NUMW = (r"(\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|dos|tres|cuatro|cinco|seis|siete|"
         r"ocho|nueve|diez|deux|trois|quatre|cinq|sept|huit|neuf|dix|"
@@ -153,6 +154,22 @@ UNSPECIFIED_LABEL = {
 }
 
 
+_NOUN = r"(?:vehicles?|cars?\b|trucks?|lorry|lorries|bakkies?|vans?\b|suvs?\b|motorcycles?|motorbikes?|scooters?|tractors?|trailers?|land\s*cruisers?|vehiculos?|vehicules?|veiculos?|autos?\b|coches?|voitures?|carros?|motos?\b|camion\w*)"
+_BETWEEN = r"(?:(?!(?:in|on|from|with|by|inside|aboard|and)\b)[\w'-]+\s+){0,3}?"
+_STOLEN_NEAR = re.compile(
+    r"\b(?:stolen|hijacked|carjacked|cloned)\s+" + _BETWEEN + _NOUN
+    + r"|" + _NOUN + r"\s+(?:(?:was|were|has|have|had|been|reported|believed|suspected|to|be)\s+){0,4}(?:stolen|hijacked)"
+    + r"|\b(?:theft|hijacking)\s+of\s+" + _BETWEEN + _NOUN + r"|" + _NOUN + r"[- ](?:theft|hijack\w*|trafficking)"
+    + r"|" + _NOUN + r"\s+(?:\w+\s+)?(?:robad|roubad|voles?\b)")
+
+
+def _stolen_vehicle(blob):
+    """True when the theft wording belongs to a vehicle. Text without Latin letters is left to the older rule."""
+    if not re.search(r"[a-z]{3}", blob):
+        return True
+    return bool(_STOLEN_NEAR.search(blob) or L.GENERIC_STOLEN_VEHICLE.search(blob))
+
+
 def _classify(title_n, text_n):
     """Generalised version of _drugs(): a *named* drug always wins first
     (unchanged behaviour/priority, so existing drug extraction never
@@ -166,6 +183,10 @@ def _classify(title_n, text_n):
     from its real category. Returns (primary_item, items_list, category)
     or (None, [], None) if nothing matches."""
     blob = title_n + " " + text_n
+
+    topic = newcats.classify(title_n)
+    if topic:
+        return topic[0], [topic[0]], topic[1]
 
     def _scores(patterns):
         counts = {}
@@ -219,6 +240,10 @@ def _classify(title_n, text_n):
     chem_sc, arms_sc = _scores(L.CHEMICAL_PATTERNS), _scores(L.ARMS_PATTERNS)
     if chem_sc and (not arms_sc or max(chem_sc.values()) > max(arms_sc.values())):
         ordered = sorted(chem_sc, key=chem_sc.get, reverse=True)
+        if ordered[0] == "Ozone-depleting refrigerants":
+            return ordered[0], ordered, newcats.REFRIG
+        if ordered[0] == "Hazardous/toxic waste":
+            return "Hazardous waste", ["Hazardous waste"], newcats.WASTE
         return ordered[0], ordered, "Hazardous chemical"
     if arms_sc:
         arms_ordered = sorted(arms_sc, key=arms_sc.get, reverse=True)
@@ -227,7 +252,8 @@ def _classify(title_n, text_n):
     # Stolen vehicles: a vehicle noun alone is far too common in news text,
     # so this category additionally requires a theft/recovery cue word
     # somewhere in the article before it is considered at all.
-    has_theft_cue = bool(L.VEHICLE_THEFT_CUE.search(blob))
+    # ... and the cue has to belong to the vehicle ("stolen chips found on a truck" is not a stolen truck)
+    has_theft_cue = bool(L.VEHICLE_THEFT_CUE.search(blob)) and _stolen_vehicle(blob[:900])
     if has_theft_cue:
         vehicle_ordered = _rank(L.STOLEN_VEHICLE_PATTERNS)
         if vehicle_ordered:
@@ -693,11 +719,16 @@ def extract(title, text="", source_country=None):
     t = (title_n + ". " + text_n).strip()
     primary, drugs, category = _classify(title_n, text_n)
     rec = {"relevant": 0}
-    if not primary or not L.SEIZURE.search(t) or L.EXCLUDE.search(title_n):
+    topic = category in newcats.CATEGORIES
+    if not primary or not (topic or L.SEIZURE.search(t)) or L.EXCLUDE.search(title_n):
         return rec
     unspecified = UNSPECIFIED_LABEL.get(category)
     kg, units, unit_type = _quantities(t, primary, len(title_n) + 2, _english(t), category=category,
                                         skip_precursor_filter=(category not in ("Drug", "Tobacco")))
+    if topic:
+        units = unit_type = None          # the unit words belong to other categories
+        if category in (newcats.MIGRANT, newcats.CASH, newcats.COUNTERFEIT, newcats.ALCFUEL) and primary != "Gold":
+            kg = None
     in_container = 1 if L.CONTAINER.search(NON_SHIP_CONTAINER.sub(" ", t)) else 0
     cats, detail = _concealment(t, in_container)
     route = _route(t, source_country)
@@ -709,6 +740,8 @@ def extract(title, text="", source_country=None):
     valued = bool(re.search(r"\b(?:worth|valued|value of)\b", title_n))
     has_substance = bool(kg or units or arrests or cats or route["seizure_country"]
                          or (seized_in_title and primary != unspecified) or (seized_in_title and valued))
+    if topic and newcats.classify(title_n):
+        has_substance = True              # the headline itself was already checked
     if not has_substance or (primary == unspecified and not (kg or units or (seized_in_title and valued))):
         return rec
     transport = _transport(t, cats, in_container)

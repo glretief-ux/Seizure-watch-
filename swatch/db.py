@@ -250,6 +250,53 @@ def backfill_drug_types(conn, type_fn, days=7):
     return n
 
 
+# Headlines checked by hand on 2026-12-16 that the old stolen-vehicle rule took for vehicle cases.
+NOT_VEHICLES = ["Stolen Nvidia chips", "drug-resistant epilepsy", "Drugs seized in Stony Mountain",
+                "four kilos of alleged drug seized", "stolen cattle found", "recover stolen goods in Ballymena",
+                "suspected stolen goods from car boot sale"]
+
+
+def add_topic_categories(conn, extract_fn, norm, classify):
+    """Run once: move stored reports into the seven further categories and drop the hand-checked
+    false 'stolen vehicle' ones. Nothing is deleted; the article rows stay."""
+    if get_meta(conn, "topic_categories"):
+        return 0
+    n = 0
+    n += conn.execute("UPDATE articles SET category='Refrigerant gases' WHERE primary_drug='Ozone-depleting refrigerants' "
+                      "AND category='Hazardous chemical'").rowcount
+    n += conn.execute("UPDATE articles SET category='Waste trafficking', primary_drug='Hazardous waste', drugs='Hazardous waste' "
+                      "WHERE primary_drug='Hazardous/toxic waste' AND category='Hazardous chemical'").rowcount
+    for t in NOT_VEHICLES:
+        n += conn.execute("UPDATE articles SET relevant=0, event_id=NULL WHERE category='Stolen vehicle' AND (title LIKE ? OR title_en LIKE ?)",
+                          (f"%{t}%", f"%{t}%")).rowcount
+    cols = {c[1] for c in conn.execute("PRAGMA table_info(articles)")}
+    keep = {"id", "url", "title", "title_key", "source", "published", "fetched", "lang", "source_country", "text_mode",
+            "is_demo", "event_id", "title_en", "ner_places"}
+    rows = conn.execute("SELECT id, title, title_en, source_country, relevant, category, primary_drug FROM articles "
+                        "WHERE COALESCE(category,'') <> 'Tobacco'").fetchall()
+    for r in rows:
+        head = next((h for h in (r["title"], r["title_en"]) if h and classify(norm(h))), None)
+        if not head:
+            continue
+        # an existing report is only moved when the old rules had no specific item for it
+        if r["relevant"] and not (str(r["primary_drug"] or "").startswith("Unspecified")
+                                  or r["primary_drug"] == "Industrial/toxic chemicals"):
+            continue
+        rec = extract_fn(head, "", r["source_country"])
+        if not rec.get("relevant"):
+            continue
+        sets = {k: v for k, v in rec.items() if k in cols and k not in keep}
+        if r["relevant"]:                      # keep what was read from the full article; change what it is
+            sets = {k: sets[k] for k in ("category", "primary_drug", "drugs") if k in sets}
+        sets["event_id"] = None
+        conn.execute("UPDATE articles SET " + ", ".join(f"{k}=?" for k in sets) + " WHERE id=?", [*sets.values(), r["id"]])
+        assign_event(conn, r["id"])
+        n += 1
+    set_meta(conn, "topic_categories", "1")
+    conn.commit()
+    return n
+
+
 def recategorise_tobacco(conn):
     """Cigarettes are their own category (Tobacco), not a drug: move articles stored under Drug."""
     n = conn.execute("UPDATE articles SET category='Tobacco' WHERE primary_drug='Cigarettes' "

@@ -22,6 +22,7 @@ from urllib.parse import quote, urlsplit, urlunsplit, parse_qsl, urlencode
 import requests
 
 from . import lexicon as L
+from . import newcats
 
 UA = "Mozilla/5.0 (compatible; SeizureWatch/1.0; open-source news monitor)"
 HDRS = {"User-Agent": UA, "Accept-Language": "en,es;q=0.8,fr;q=0.6,pt;q=0.6,nl;q=0.6,de;q=0.5,sv;q=0.4,da;q=0.4,no;q=0.4"}
@@ -307,6 +308,26 @@ def collect(cfg, days):
     return official + items
 
 
+def collect_topics(cfg, days):
+    """Searches for the seven further categories (config.yaml: sources.topic_search): one Google News
+    edition per language, so the extra run time stays small."""
+    s = cfg["sources"]
+    spec = s.get("topic_search") or {}
+    if not spec.get("enabled", False):
+        return []
+    editions = {}
+    for ed in s.get("google_news", {}).get("editions", []):
+        editions.setdefault(ed["lang"], []).append(ed)
+    items = []
+    for lang, queries in spec.get("queries", {}).items():
+        for ed in editions.get(lang, [])[: spec.get("editions_per_language", 1)]:
+            for q in queries:
+                items += google_news(q, ed, days)
+                time.sleep(s.get("google_news", {}).get("delay_seconds", 1.0))
+    log(f"   Further categories: {len(items)} headlines")
+    return items
+
+
 def prefilter(items, cutoff_date):
     """Cheap headline check so we only download articles that look like
     seizure stories - drugs, precursor chemicals, CITES-protected timber,
@@ -322,7 +343,7 @@ def prefilter(items, cutoff_date):
         is_contraband = L.ANY_CONTRABAND.search(blob)
         is_vehicle = L.VEHICLE_THEFT_CUE.search(blob) and (
             L.ANY_STOLEN_VEHICLE.search(blob) or L.VEHICLE_WORDS.search(blob))
-        if not (is_contraband or is_vehicle):
+        if not (is_contraband or is_vehicle or newcats.classify(L.norm(it["title"]))):
             continue
         if L.EXCLUDE.search(blob):
             continue

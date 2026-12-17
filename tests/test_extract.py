@@ -276,9 +276,9 @@ def test_weight_alone_never_makes_an_event_high():
 
 
 # ---- Hazardous chemicals (non-precursor chemicals)
-def test_refrigerant_gas_is_hazardous_chemical():
+def test_refrigerant_gas_has_its_own_category():
     r = extract("Customs seize 12 tonnes of HFC refrigerant gas smuggled in containers at Rotterdam", "")
-    assert r["category"] == "Hazardous chemical"
+    assert r["category"] == "Refrigerant gases"
     assert r["primary_drug"] == "Ozone-depleting refrigerants"
 
 
