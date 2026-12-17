@@ -5,9 +5,11 @@
 <title>Seizure Watch Risk Desk</title>
 <meta name="claude:search" content="A dashboard for law enforcement risk profiling built on open-source seizure news. Officers filter events, open any figure for detail, use a risk matrix, a world globe and a consignment check. Dark, colourful, with expandable cards.">
 <link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>
 </head><body>
 <header>
  <div class="brand"><i></i><div><h1>Seizure Watch <em>Risk Desk</em></h1><small id="span">Loading…</small></div></div>
+ <button id="theme" type="button"></button>
  <nav id="nav"></nav>
 </header>
 <div id="filters"></div>
@@ -19,5 +21,8 @@
 <script src="timber.js"></script>
 <script src="app.js"></script>
 <script src="views.js"></script>
+<script>(()=>{const b=document.getElementById('theme'),r=document.documentElement,
+ label=()=>b.textContent=r.classList.contains('light')?'🌙 Dark':'☀️ Light';
+ b.onclick=()=>{r.classList.toggle('light');try{localStorage.setItem('theme',r.classList.contains('light')?'light':'dark')}catch(e){}label()};label()})()</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "536b5e22b0c24575857beca2af18240a"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
