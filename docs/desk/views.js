@@ -69,7 +69,7 @@ brief(){
  <h2>What is rising <small>share of events, last 30 days against the 30 before (ignores date and band filters)</small></h2>
  <div class="grid">${signalCard('#38d9c5','⇄','Corridors','corr')}${signalCard('#a98bff','▣','Cover cargo','cover')}${signalCard('#ffb340','◆','Commodities','drug')}</div>
  <h2>Where the risk sits</h2><div class="grid">${panel('#38d9c5','⇄','Top corridors','Origin → destination or seizure country',bars(F,'corr'))}${panel('#ff5d7a','!','Risk indicators','What keeps showing up',bars(F,'flag'))}${panel('#ffb340','◆','Commodities','Most reported goods',bars(F,'drug'))}</div>
- <h2>Trend</h2><div class="card">${trend(F)}</div>
+ <h2>High-risk reports per week</h2><div class="card">${trend(F)}</div>
  ${watch.length?`<h2>Your watchlist <small>saved on this device only</small></h2><div class="card">${watch.map((w,i)=>`<button class="chip" ${act(()=>{const s=new Set(w.ids);show(w.t,EV.filter(e=>s.has(TXkey(e))),'Saved snapshot')})}>${esc(w.t)}</button><button class="chip" aria-label="Remove ${esc(w.t)}" ${act(()=>{watch.splice(i,1);store.set('watch',watch);render()})}>✕</button> `).join('')}</div>`:''}
  <p class="warn">Open-source, unverified news. It shows where to look, not who is guilty. Never act against a person or nationality on this data.</p>`},
 

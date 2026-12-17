@@ -92,11 +92,17 @@ function bars(list,dim,base,{top=8,color='#4f8cff',more=true}={}){
 const OVERVIEW=/\?|\b(what is|emerg(es|ing)|role of|how |why |understanding|investigation says|linked to|key entry|explainer|analysis|trends?|annual report|in \d{4} report)/i;
 const overview=e=>!!TX&&OVERVIEW.test(TX[e.i][0]);
 function trend(list){
- const w=Math.floor(LAST/7)+1,a=Array(w).fill(0),h=Array(w).fill(0);for(const e of list){const i=Math.floor(e.d/7);a[i]++;if(!e.band)h[i]++}
- const m=Math.max(1,...a),bw=600/w;
- return`<svg class="trend" viewBox="0 0 600 70" preserveAspectRatio="none" aria-label="Events per week">${a.map((n,i)=>`<g style="cursor:pointer" ${act(()=>{const l=list.filter(e=>Math.floor(e.d/7)===i);if(l.length){$('#drawer').classList.contains('open')?push({title:'Week of '+date(i*7),kind:'Weekly slice',list:l}):show('Week of '+date(i*7),l,'Weekly slice')}})}><rect x="${i*bw}" y="0" width="${bw}" height="70" fill="transparent"/><title>Week of ${date(i*7)}: ${n} events, ${h[i]} high</title><rect x="${i*bw+1}" y="${70-68*n/m}" width="${bw-2}" height="${68*n/m}" rx="2" fill="#4f8cff" opacity=".65"/><rect x="${i*bw+1}" y="${70-68*h[i]/m}" width="${bw-2}" height="${68*h[i]/m}" fill="#ff4d6a"/></g>`).join('')}</svg><div class="note">Events per week (red = high). Tap a week to open it. The last week may be incomplete and collection has widened over time.</div>`}
-
-/* one event, expandable; body built on open */
+ const all=[];for(const e of EV){const i=Math.floor(e.d/7);all[i]=(all[i]||0)+1}
+ const peak=Math.max(0,...all.filter(Boolean)),first=Math.max(0,all.findIndex(n=>n>=peak*.3)),end=Math.floor((LAST+1)/7);
+ const W=[];for(let i=first;i<end;i++)W.push({i,l:[]});
+ for(const e of list){const w=W[Math.floor(e.d/7)-first];if(w&&!e.band)w.l.push(e)}
+ const m=Math.max(0,...W.map(w=>w.l.length));
+ if(!m)return'<p class="note">No high-risk reports in complete weeks of this selection.</p>';
+ let say='';
+ if(W.length>=8){const sum=x=>x.reduce((t,w)=>t+w.l.length,0),now=sum(W.slice(-4)),was=sum(W.slice(-8,-4)),c=was?Math.round((now-was)/was*100):0;
+  say=`<p class="verdict"><b>${!was?'New':c>=10?'▲ Up '+c+'%':c<=-10?'▼ Down '+-c+'%':'► About level'}</b> ${fmt(now)} high-risk reports in the last 4 full weeks, ${fmt(was)} in the 4 before.</p>`}
+ return say+`<div class="weeks">${W.map(w=>{const n=w.l.length,t=date(w.i*7).split(' ');return`<button type="button" aria-label="Week of ${date(w.i*7)}: ${n} high-risk reports" ${act(()=>{if(n)$('#drawer').classList.contains('open')?push({title:'High risk, week of '+date(w.i*7),kind:'Weekly slice',list:w.l}):show('High risk, week of '+date(w.i*7),w.l,'Weekly slice')})}><span><b>${n}</b><i style="height:${Math.round(110*n/m)}px"></i></span><small>${t[0]}<br>${t[1]}</small></button>`}).join('')}</div><p class="note">Week starting date. Tap a week to open its reports. This counts news coverage, not actual smuggling.</p>`
+}
 function evHTML(e){return`<details class="ev" data-i="${e.i}"><summary><span class="score ${BAND[e.band]}">${e.score}</span><span><span class="title">${esc(TX?TX[e.i][0]:e.drug+' seizure'+(e.seiz?' in '+e.seiz:''))}</span><span class="meta">${date(e.d)} · ${esc(e.seiz||'location not stated')} · ${esc(e.drug)}${e.kg?' · '+fmt(e.kg)+' kg':''}</span></span></summary><div class="body"></div></details>`}
 const DIMS=[['Method',30],['Network',30],['Route',20],['Scale',10],['Commodity',10]];
 document.addEventListener('toggle',ev=>{const el=ev.target;if(!el.classList?.contains('ev')||!el.open)return;const b=el.querySelector('.body');if(b.innerHTML)return;const e=EV[+el.dataset.i],t=TX?.[e.i];
