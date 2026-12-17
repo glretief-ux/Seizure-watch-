@@ -51,6 +51,12 @@ jobs:
           BULLETIN_FROM: ${{ secrets.BULLETIN_FROM }}
       - name: Build the seizure board for the web
         run: python scripts/build_board.py && python scripts/build_motion.py
+      - name: Rebuild the risk desk (docs/desk)
+        continue-on-error: true
+        run: |
+          git clone --depth 1 https://github.com/glretief-ux/Sanctions-seizure-watch.git "$RUNNER_TEMP/sanctions"
+          python desk/build.py docs/events.csv docs/desk "$RUNNER_TEMP/sanctions/docs/events.csv"
+          python desk/three.py docs/events.csv docs/desk
       - name: Build the weekly newsletter (with article photos)
         continue-on-error: true
         run: |
