@@ -244,6 +244,41 @@ sources:
     # `lang` is the language that site actually publishes in - it decides whether the
     # headline gets auto-translated to English, so it must be the SITE's language, not English,
     # even though the search itself always goes through the English Google News edition.
+    # site searches in the language of the site (used instead of the English-led query above)
+    queries_by_lang:
+      "it": 'site:{site} (sequestrati OR sequestrato OR sequestro droga OR cocaina OR sigarette OR contrabbando OR armi OR contraffatti)'
+      "pl": 'site:{site} (przejęli OR udaremnili OR zabezpieczyli narkotyki OR papierosy OR przemyt OR broń OR podróbki)'
+      "cs": 'site:{site} (zadrželi OR zajistili OR zabavili drogy OR cigarety OR pašování OR zbraně OR padělky)'
+      "ro": 'site:{site} (confiscat OR capturat OR indisponibilizat droguri OR țigări OR contrabandă OR arme OR contrafăcute)'
+      "bg": 'site:{site} (задържаха OR иззеха наркотици OR цигари OR контрабанда OR оръжие)'
+      "hr": 'site:{site} (zaplijenili OR zaplijenjeno droga OR cigarete OR krijumčarenje OR oružje)'
+      "sl": 'site:{site} (zasegli OR zaseg droga OR cigarete OR tihotapljenje OR orožje)'
+      "sr": 'site:{site} (zaplenili OR запленили droga OR cigarete OR krijumčarenje OR oružje OR дрога)'
+      "hu": 'site:{site} (lefoglaltak OR lefoglalt kábítószer OR cigaretta OR csempészet OR fegyver OR hamisított)'
+      "lt": 'site:{site} (sulaikė OR konfiskavo narkotikų OR cigarečių OR kontrabanda OR ginklų)'
+      "lv": 'site:{site} (izņēma OR aizturēja narkotikas OR cigaretes OR kontrabanda OR ieročus)'
+      "fi": 'site:{site} (takavarikoi OR takavarikko huumeita OR savukkeita OR salakuljetus OR aseita)'
+      "el": 'site:{site} (κατασχέθηκαν OR κατάσχεση ναρκωτικά OR τσιγάρα OR λαθρεμπόριο OR όπλα)'
+      "tr": 'site:{site} (ele geçirildi OR yakalandı uyuşturucu OR kaçakçılık OR sigara OR silah)'
+      "uk": 'site:{site} (вилучили OR виявили наркотики OR контрабанда OR сигарети OR зброю)'
+      "ru": 'site:{site} (изъяли OR пресекли наркотики OR контрабанда OR сигареты OR оружие)'
+      "ja": 'site:{site} (押収 OR 摘発 OR 密輸 覚醒剤 OR 大麻 OR コカイン OR 金塊)'
+      "ko": 'site:{site} (적발 OR 압수 OR 밀수 마약 OR 담배 OR 필로폰)'
+      "zh": 'site:{site} (查获 OR 查扣 OR 走私 毒品 OR 香烟 OR 象牙 OR 固体废物)'
+      "th": 'site:{site} (ยึด OR จับกุม ยาเสพติด OR บุหรี่ OR ลักลอบ)'
+      "id": 'site:{site} (disita OR menggagalkan OR penyelundupan narkoba OR rokok ilegal OR sabu)'
+      "ms": 'site:{site} (dirampas OR rampasan OR seludup dadah OR rokok OR penyeludupan)'
+      "vi": 'site:{site} (bắt giữ OR thu giữ OR buôn lậu ma túy OR thuốc lá OR ngà voi)'
+      "ar": 'site:{site} (ضبط OR إحباط OR تهريب مخدرات OR سجائر OR أسلحة)'
+      "he": 'site:{site} (תפסו OR נתפסו סמים OR הברחה OR סיגריות OR נשק)'
+    # a second search for cigarettes, counterfeits, cash, gold, fuel, alcohol, waste and similar
+    goods_query_by_lang:
+      "en": 'site:{site} (seized OR seizure OR intercepted) (cigarettes OR tobacco OR counterfeit OR "undeclared cash" OR gold OR "smuggled fuel" OR alcohol OR "illegal fishing" OR refrigerants OR waste OR "migrant smuggling" OR precursors)'
+      "fr": 'site:{site} (saisie OR saisis) (cigarettes OR tabac OR contrefaçon OR argent OR or OR carburant OR alcool OR déchets)'
+      "es": 'site:{site} (incautan OR decomisan) (cigarrillos OR falsificados OR dinero OR oro OR combustible OR licor OR precursores)'
+      "pt": 'site:{site} (apreende OR apreensão) (cigarros OR contrafeitos OR dinheiro OR ouro OR combustível OR bebidas)'
+      "de": 'site:{site} (sichergestellt OR beschlagnahmt) (Zigaretten OR Tabak OR Fälschungen OR Bargeld OR Gold OR Kraftstoff OR Abfall)'
+      "nl": 'site:{site} (onderschept OR "in beslag genomen") (sigaretten OR tabak OR namaak OR contant OR goud OR brandstof OR afval)'
     sites:
       - {site: cbp.gov,               lang: en}  # US Customs and Border Protection
       - {site: dea.gov,               lang: en}  # US Drug Enforcement Administration
@@ -298,6 +333,117 @@ sources:
       - {site: gob.pe,                lang: es}  # Peru government (police, customs)
       - {site: gob.mx,                lang: es}  # Mexican government (navy, army, customs)
       - {site: gov.br,                lang: pt}  # Brazil government (federal police, Receita Federal)
+      # More customs, police and border agencies worldwide
+      - {site: fbi.gov,                 lang: "en"}
+      - {site: atf.gov,                 lang: "en"}
+      - {site: fws.gov,                 lang: "en"}
+      - {site: cbsa-asfc.gc.ca,         lang: "en"}
+      - {site: rcmp.ca,                 lang: "en"}
+      - {site: nationalcrimeagency.gov.uk, lang: "en"}
+      - {site: police.uk,               lang: "en"}
+      - {site: revenue.ie,              lang: "en"}
+      - {site: garda.ie,                lang: "en"}
+      - {site: police.nsw.gov.au,       lang: "en"}
+      - {site: police.vic.gov.au,       lang: "en"}
+      - {site: police.qld.gov.au,       lang: "en"}
+      - {site: customs.govt.nz,         lang: "en"}
+      - {site: police.govt.nz,          lang: "en"}
+      - {site: frontex.europa.eu,       lang: "en"}
+      - {site: anti-fraud.ec.europa.eu, lang: "en"}
+      - {site: eppo.europa.eu,          lang: "en"}
+      - {site: eurojust.europa.eu,      lang: "en"}
+      - {site: maoc.eu,                 lang: "en"}
+      - {site: gdf.gov.it,              lang: "it"}
+      - {site: carabinieri.it,          lang: "it"}
+      - {site: poliziadistato.it,       lang: "it"}
+      - {site: adm.gov.it,              lang: "it"}
+      - {site: policiajudiciaria.pt,    lang: "pt"}
+      - {site: gnr.pt,                  lang: "pt"}
+      - {site: interieur.gouv.fr,       lang: "fr"}
+      - {site: bka.de,                  lang: "de"}
+      - {site: bundespolizei.de,        lang: "de"}
+      - {site: presseportal.de,         lang: "de"}
+      - {site: bazg.admin.ch,           lang: "de"}
+      - {site: fedpol.admin.ch,         lang: "de"}
+      - {site: policja.pl,              lang: "pl"}
+      - {site: strazgraniczna.pl,       lang: "pl"}
+      - {site: celnisprava.gov.cz,      lang: "cs"}
+      - {site: policie.gov.cz,          lang: "cs"}
+      - {site: politiaromana.ro,        lang: "ro"}
+      - {site: politiadefrontiera.ro,   lang: "ro"}
+      - {site: customs.bg,              lang: "bg"}
+      - {site: mvr.bg,                  lang: "bg"}
+      - {site: carina.gov.hr,           lang: "hr"}
+      - {site: mup.gov.hr,              lang: "hr"}
+      - {site: policija.si,             lang: "sl"}
+      - {site: police.hu,               lang: "hu"}
+      - {site: nav.gov.hu,              lang: "hu"}
+      - {site: lrmuitine.lt,            lang: "lt"}
+      - {site: vid.gov.lv,              lang: "lv"}
+      - {site: tulli.fi,                lang: "fi"}
+      - {site: poliisi.fi,              lang: "fi"}
+      - {site: astynomia.gr,            lang: "el"}
+      - {site: aade.gr,                 lang: "el"}
+      - {site: police.gov.cy,           lang: "el"}
+      - {site: police.public.lu,        lang: "fr"}
+      - {site: carina.rs,               lang: "sr"}
+      - {site: mup.gov.rs,              lang: "sr"}
+      - {site: egm.gov.tr,              lang: "tr"}
+      - {site: jandarma.gov.tr,         lang: "tr"}
+      - {site: ticaret.gov.tr,          lang: "tr"}
+      - {site: customs.gov.ua,          lang: "uk"}
+      - {site: npu.gov.ua,              lang: "uk"}
+      - {site: customs.gov.ru,          lang: "ru"}
+      - {site: customs.gov.hk,          lang: "en"}
+      - {site: police.gov.hk,           lang: "en"}
+      - {site: customs.go.jp,           lang: "ja"}
+      - {site: npa.go.jp,               lang: "ja"}
+      - {site: customs.go.kr,           lang: "ko"}
+      - {site: customs.gov.cn,          lang: "zh"}
+      - {site: web.customs.gov.tw,      lang: "zh"}
+      - {site: customs.go.th,           lang: "th"}
+      - {site: oncb.go.th,              lang: "th"}
+      - {site: beacukai.go.id,          lang: "id"}
+      - {site: bnn.go.id,               lang: "id"}
+      - {site: customs.gov.my,          lang: "ms"}
+      - {site: rmp.gov.my,              lang: "ms"}
+      - {site: customs.gov.vn,          lang: "vi"}
+      - {site: customs.gov.ph,          lang: "en"}
+      - {site: dri.nic.in,              lang: "en"}
+      - {site: cbic.gov.in,             lang: "en"}
+      - {site: anf.gov.pk,              lang: "en"}
+      - {site: dnc.gov.bd,              lang: "en"}
+      - {site: police.lk,               lang: "en"}
+      - {site: kra.go.ke,               lang: "en"}
+      - {site: dci.go.ke,               lang: "en"}
+      - {site: tra.go.tz,               lang: "en"}
+      - {site: ura.go.ug,               lang: "en"}
+      - {site: zimra.co.zw,             lang: "en"}
+      - {site: namra.org.na,            lang: "en"}
+      - {site: mra.mw,                  lang: "en"}
+      - {site: customs.gov.ng,          lang: "en"}
+      - {site: gra.gov.gh,              lang: "en"}
+      - {site: douanes.sn,              lang: "fr"}
+      - {site: douane.gov.ma,           lang: "fr"}
+      - {site: zatca.gov.sa,            lang: "ar"}
+      - {site: moi.gov.sa,              lang: "ar"}
+      - {site: dubaicustoms.gov.ae,     lang: "en"}
+      - {site: dubaipolice.gov.ae,      lang: "ar"}
+      - {site: moi.gov.kw,              lang: "ar"}
+      - {site: customs.gov.om,          lang: "ar"}
+      - {site: customs.gov.jo,          lang: "ar"}
+      - {site: police.gov.il,           lang: "he"}
+      - {site: argentina.gob.ar,        lang: "es"}
+      - {site: aduana.cl,               lang: "es"}
+      - {site: pdichile.cl,             lang: "es"}
+      - {site: aduana.gov.py,           lang: "es"}
+      - {site: senad.gov.py,            lang: "es"}
+      - {site: aduanas.gub.uy,          lang: "es"}
+      - {site: aduana.gob.do,           lang: "es"}
+      - {site: dncd.gob.do,             lang: "es"}
+      - {site: ana.gob.pa,              lang: "es"}
+      - {site: sat.gob.gt,              lang: "es"}
+      - {site: aduana.gob.bo,           lang: "es"}
 
   # Extra RSS feeds. Each shows up in the run log as "RSS <name>: N items"; N = 0 means the address is wrong or blocked.
   rss_feeds:

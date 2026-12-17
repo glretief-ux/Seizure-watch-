@@ -28,13 +28,16 @@ def log(*a):
     print(*a, flush=True)
 
 
+# languages the word lists cannot read
+TRANSLATE_FIRST = {"bg", "cs", "el", "fi", "he", "hr", "hu", "id", "it", "ja", "ko", "lt", "lv", "ms", "pl", "ro", "sl",
+                   "sr", "th", "uk"}
 START = time.monotonic()
-# The workflow gives the whole job 45 minutes. Stop extracting after this many minutes so analysis, the
+# The workflow gives the whole job 75 minutes. Stop extracting after this many minutes so analysis, the
 # board build and "Save results" still run; anything not reached is picked up again by the next run.
-INGEST_BUDGET_MIN = float(os.environ.get("INGEST_BUDGET_MIN", "28"))
+INGEST_BUDGET_MIN = float(os.environ.get("INGEST_BUDGET_MIN", "45"))
 # Reading the articles (the slow, network-bound step) must be finished by this minute of the run, so that
 # extraction (until INGEST_BUDGET_MIN) and the rest still fit. Articles not read keep headline + snippet.
-FETCH_DEADLINE_MIN = float(os.environ.get("FETCH_DEADLINE_MIN", "20"))
+FETCH_DEADLINE_MIN = float(os.environ.get("FETCH_DEADLINE_MIN", "33"))
 # Extraction always gets at least this many minutes from its own start, even when searching and reading ran long.
 # (On 2026-10-21..25 slow searching used the whole INGEST_BUDGET_MIN before extraction began, so 0 articles were stored.)
 INGEST_MIN_MIN = float(os.environ.get("INGEST_MIN_MIN", "8"))
@@ -95,7 +98,14 @@ def ingest(conn, items, is_demo=False):
         if n and n % 50 == 0:
             conn.commit()  # keep progress even if the job is cut off
         try:
-            rec = extract.extract(it["title"], it.get("text", ""), it.get("source_country") or LANG_COUNTRY.get(it.get("lang")))
+            # official-site headlines in a language the word lists cannot read are translated first,
+            # and the facts are read from the English headline
+            early = None
+            if it.get("official") and it.get("lang") in TRANSLATE_FIRST:
+                early = translate.to_english(it["title"], it.get("lang"))
+                early = early if early and early != it["title"] else None
+            rec = extract.extract(early or it["title"], "" if early else it.get("text", ""),
+                                  it.get("source_country") or LANG_COUNTRY.get(it.get("lang")))
         except Exception as exc:  # one bad article must never stop the whole run
             log(f"      skipped one article ({type(exc).__name__}: {exc}): {str(it.get('title'))[:80]}")
             continue
@@ -108,7 +118,7 @@ def ingest(conn, items, is_demo=False):
         if rec.get("relevant"):
             # Translate now, while the article is relevant and about to be stored -
             # irrelevant items are skipped to avoid wasting calls on noise.
-            rec["title_en"] = translate.to_english(rec["title"], rec.get("lang"))
+            rec["title_en"] = early or translate.to_english(rec["title"], rec.get("lang"))
 
             # NER runs only on the English translation (one lightweight model
             # for all 9 source languages) and only fills in what extract.py's

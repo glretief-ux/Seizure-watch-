@@ -273,15 +273,34 @@ def collect(cfg, days):
         # whether the headline gets auto-translated later, so that's tagged per site below.
         ed = (s.get("google_news", {}).get("editions") or [{"lang": "en", "hl": "en-US", "gl": "US", "ceid": "US:en"}])[0]
         n0 = len(official)
+        from .coverage import SITE_COUNTRY
+        eds = {}
+        for e_ in s.get("google_news", {}).get("editions") or []:
+            eds.setdefault(e_["lang"], e_)
+        silent = []
         for entry in o["sites"]:
             site, site_lang = (entry["site"], entry.get("lang", "en")) if isinstance(entry, dict) else (entry, "en")
-            got = google_news(o.get("query", "site:{site} (seized OR seizure)").format(site=site), ed, days)
+            # a site that publishes in another script or language is searched with that language's words,
+            # through that language's Google News edition where there is one
+            own = (o.get("queries_by_lang") or {}).get(site_lang)
+            ed_own = eds.get(site_lang, ed) if own else ed
+            got = google_news((own or o.get("query", "site:{site} (seized OR seizure)")).format(site=site), ed_own, days)
+            goods = (o.get("goods_query_by_lang") or {}).get(site_lang)
+            if goods:
+                time.sleep(s.get("google_news", {}).get("delay_seconds", 1.0))
+                got += google_news(goods.format(site=site), ed, days)
+            got = list({g_["url"]: g_ for g_ in got}.values())
+            if not got:
+                silent.append(site)
             for g_ in got:
                 g_["official"] = True
+                g_["source_country"] = SITE_COUNTRY.get(site)
                 g_["lang"] = site_lang
             official += got
             time.sleep(s.get("google_news", {}).get("delay_seconds", 1.0))
         log(f"   Official websites ({len(o['sites'])} searched): {len(official) - n0} headlines")
+        if silent:
+            log(f"      no headlines from {len(silent)} site(s): {', '.join(silent)}")
     # 2. general news
     if s.get("google_news", {}).get("enabled", True):
         g = s["google_news"]

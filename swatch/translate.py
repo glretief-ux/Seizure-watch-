@@ -71,6 +71,9 @@ _MYMEMORY_LOCALE = {
     "es": "es-ES", "fr": "fr-FR", "de": "de-DE", "pt": "pt-PT", "ar": "ar-SA",
     "tr": "tr-TR", "ru": "ru-RU", "zh": "zh-CN", "hi": "hi-IN", "vi": "vi-VN", "nl": "nl-NL",
     "da": "da-DK", "et": "et-EE", "am": "am-ET", "is": "is-IS", "mn": "mn-MN", "no": "no-NO", "sk": "sk-SK", "sv": "sv-SE",
+    "bg": "bg-BG", "cs": "cs-CZ", "el": "el-GR", "fi": "fi-FI", "he": "he-IL", "hr": "hr-HR", "hu": "hu-HU",
+    "id": "id-ID", "it": "it-IT", "ja": "ja-JP", "ko": "ko-KR", "lt": "lt-LT", "lv": "lv-LV", "ms": "ms-MY",
+    "pl": "pl-PL", "ro": "ro-RO", "sl": "sl-SI", "sr": "sr-Latn-RS", "th": "th-TH", "uk": "uk-UA",
 }
 
 
