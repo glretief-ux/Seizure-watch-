@@ -81,11 +81,13 @@ const info=name=>{const k=KNOW[name];if(k)return`<p>${k[0]}</p><b>Checks to cons
 const reg=[];
 const act=fn=>{reg.push(fn);return`data-a="${reg.length-1}"`};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)reg[+b.dataset.a]?.()});
+const hiPill=(h,n)=>{const p=n?Math.round(100*h/n):0;return`<em class="hp ${p>=30?'r':p>=15?'a':''}">${p}% high</em>`};
+const rankRow=(i,name,value,sub,bar,go)=>`<button class="rk" ${go}><i class="no">${i+1}</i><span class="nm">${esc(name)}</span>${value}<small>${sub}</small>${bar}</button>`;
 function bars(list,dim,base,{top=8,color='#4f8cff',more=true}={}){
  const t=tally(list,dim);if(!t.length)return'<p class="note">Not reported in these events.</p>';
- const max=t[0].n,row=r=>`<button class="row" style="--w:${100*r.n/max}%;--c:${color}" ${act(()=>drill(r.k,has(dim,r.k),base,DIM[dim].l))}><span>${esc(r.k)}</span><b>${fmt(r.n)}</b><small>${pct(r.h,r.n)} high · mean score ${Math.round(r.s/r.n)} ›</small></button>`;
+ const max=t[0].n,row=(r,i)=>rankRow(i,r.k,`<b>${fmt(r.n)}</b>`,`${hiPill(r.h,r.n)} mean score ${Math.round(r.s/r.n)}`,`<span class="tr"><u style="width:${Math.max(2,100*r.n/max)}%"></u></span>`,act(()=>drill(r.k,has(dim,r.k),base,DIM[dim].l)));
  let h=t.slice(0,top).map(row).join('');
- if(more&&t.length>top)h+=`<details><summary class="chip">Show ${Math.min(t.length-top,40)} more</summary>${t.slice(top,top+40).map(row).join('')}</details>`;
+ if(more&&t.length>top)h+=`<details><summary class="chip">Show ${Math.min(t.length-top,40)} more</summary>${t.slice(top,top+40).map((r,i)=>row(r,i+top)).join('')}</details>`;
  return h}
 const OVERVIEW=/\?|\b(what is|emerg(es|ing)|role of|how |why |understanding|investigation says|linked to|key entry|explainer|analysis|trends?|annual report|in \d{4} report)/i;
 const overview=e=>!!TX&&OVERVIEW.test(TX[e.i][0]);

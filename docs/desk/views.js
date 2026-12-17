@@ -52,8 +52,11 @@ function signals(dim,win=30){
  const now=base.filter(e=>e.d>LAST-win),was=base.filter(e=>e.d<=LAST-win&&e.d>LAST-2*win);
  const p=new Map(tally(was,dim).map(r=>[r.k,r.n]));
  return{now,list:tally(now,dim).filter(r=>r.n>=5).map(r=>{const o=p.get(r.k)||0;return{...r,o,x:o?(r.n/now.length)/(o/was.length):Infinity}}).filter(r=>r.x>=1.4).sort((a,b)=>b.x-a.x||b.n-a.n)}}
-function signalCard(title,dim){const s=signals(dim);
- return card_(title,s.list.slice(0,6).map(r=>`<button class="row" style="--w:${Math.min(100,r.x===Infinity?100:r.x*25)}%;--c:#ffa62b" ${act(()=>drill(r.k,has(dim,r.k),s.now,'Rising: '+DIM[dim].l+', last 30 days'))}><span>${esc(r.k)}</span><b>${r.x===Infinity?'NEW':'×'+r.x.toFixed(1)}</b><small>${r.n} events in last 30 days, ${r.o} in the 30 before ›</small></button>`).join('')||'<p class="note">Nothing rising with 5 or more events.</p>')}
+// a coloured panel with a title bar, used by the two Briefing sections
+const panel=(c,icon,title,note,body)=>`<div class="card panel" style="--c:${c}"><header><i>${icon}</i><div><h3>${title}</h3><p>${note}</p></div></header>${body}</div>`;
+function signalCard(c,icon,title,dim){const s=signals(dim),L=s.list.slice(0,6),max=Math.max(1,...L.map(r=>Math.max(r.n,r.o)));
+ const cmp=r=>`<span class="cmp"><span class="tr"><u style="width:${100*r.n/max}%"></u></span><span class="tr was"><u style="width:${100*r.o/max}%"></u></span></span>`;
+ return panel(c,icon,title,'Bright bar: last 30 days · grey: the 30 before',L.map((r,i)=>rankRow(i,r.k,r.x===Infinity?'<b class="up new">NEW</b>':`<b class="up">▲ ×${r.x.toFixed(1)}</b>`,`<strong>${fmt(r.n)}</strong> events now, ${fmt(r.o)} before`,cmp(r),act(()=>drill(r.k,has(dim,r.k),s.now,'Rising: '+DIM[dim].l+', last 30 days')))).join('')||'<p class="note">Nothing rising with 5 or more events.</p>')}
 
 const R={
 brief(){
@@ -64,8 +67,8 @@ brief(){
  return(FS.cat===WOODCAT?woodGuide():FS.cat===PCAT?precursorCard():'')+`<div class="kpis">${k('Events in view',F,'#4f8cff','open breakdown')}${k('High risk',h,'#ff4d6a',pct(h.length,F.length))}${k('Medium risk',m,'#ffb020',pct(m.length,F.length))}${k('Last 7 days',wk,'#38c6a3',date(LAST-6).slice(0,-5)+' onwards')}${k('Advanced concealment',adv,'#b983ff','method alerts')}${k('Insider indicators',ins,'#ff6b9d','integrity alerts')}${k('Full corridor known',routed,'#8fa3c4',pct(routed.length,F.length)+' of events')}</div>
  <h2>Look at these first <small>highest scores, last 7 days of data, with a quantity or arrest reported; overview articles left out · tap to expand</small></h2><div class="card">${pr.map(evHTML).join('')||'<p class="note">No report in the last 7 days of this selection gives a quantity or an arrest.</p>'}</div>
  <h2>What is rising <small>share of events, last 30 days against the 30 before (ignores date and band filters)</small></h2>
- <div class="grid">${signalCard('Corridors','corr')}${signalCard('Cover cargo','cover')}${signalCard('Commodities','drug')}</div>
- <h2>Where the risk sits</h2><div class="grid">${card_('Top corridors (origin → destination or seizure country)',bars(F,'corr',null,{color:'#2ec4b6'}))}${card_('Risk indicators',bars(F,'flag',null,{color:'#ff4d6a'}))}${card_('Commodities',bars(F,'drug',null,{color:'#ff9f43'}))}</div>
+ <div class="grid">${signalCard('#38d9c5','⇄','Corridors','corr')}${signalCard('#a98bff','▣','Cover cargo','cover')}${signalCard('#ffb340','◆','Commodities','drug')}</div>
+ <h2>Where the risk sits</h2><div class="grid">${panel('#38d9c5','⇄','Top corridors','Origin → destination or seizure country',bars(F,'corr'))}${panel('#ff5d7a','!','Risk indicators','What keeps showing up',bars(F,'flag'))}${panel('#ffb340','◆','Commodities','Most reported goods',bars(F,'drug'))}</div>
  <h2>Trend</h2><div class="card">${trend(F)}</div>
  ${watch.length?`<h2>Your watchlist <small>saved on this device only</small></h2><div class="card">${watch.map((w,i)=>`<button class="chip" ${act(()=>{const s=new Set(w.ids);show(w.t,EV.filter(e=>s.has(TXkey(e))),'Saved snapshot')})}>${esc(w.t)}</button><button class="chip" aria-label="Remove ${esc(w.t)}" ${act(()=>{watch.splice(i,1);store.set('watch',watch);render()})}>✕</button> `).join('')}</div>`:''}
  <p class="warn">Open-source, unverified news. It shows where to look, not who is guilty. Never act against a person or nationality on this data.</p>`},
