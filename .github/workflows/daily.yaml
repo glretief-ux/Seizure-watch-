@@ -56,7 +56,7 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/glretief-ux/Sanctions-seizure-watch.git "$RUNNER_TEMP/sanctions"
           python desk/build.py docs/events.csv docs/desk "$RUNNER_TEMP/sanctions/docs/events.csv"
-          python desk/three.py docs/events.csv docs/desk
+          python desk/three.py docs/desk
       - name: Build the weekly newsletter (with article photos)
         continue-on-error: true
         run: |
