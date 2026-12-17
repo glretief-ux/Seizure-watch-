@@ -19,7 +19,7 @@ repo=os.path.dirname(os.path.dirname(os.path.abspath(src)))
 sys.path.insert(0,repo)
 from swatch import lexicon as LX
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import heritage, chem
+import heritage, chem, precursor
 kinds={}
 for eid,t,n in sqlite3.connect(os.path.join(repo,'data','seizure_watch.db')).execute("select event_id,drug_type,count(*) c from articles where drug_type is not null and relevant=1 group by 1,2 order by c"):
     kinds[str(eid)]=t
@@ -42,6 +42,7 @@ for x in R:
     if x['Category']=='Drugs': x['Drug type']=drugname(x)
     if x['Category']=='Cultural heritage': x['Drug type']=heritage.kind(LX.norm(x['Headline (English)']+' | '+x['Headline']),x['Drug type'])
     if x['Category']=='Hazardous chemical': x['Drug type']=chem.kind(LX.norm(x['Headline (English)']+' | '+x['Headline'])+' | '+x['Headline (English)']+' | '+x['Headline'],x['Drug type'])
+    if x['Category']=='Precursor chemical': x['Drug type']=precursor.kind(x['Headline (English)']+' | '+x['Headline'])
     if x['Category']=='CITES protected timber':
         h=LX.norm(x['Headline (English)']+' '+x['Headline'])
         x['Drug type']=next((n for n,p in LX.TIMBER_PATTERNS.items() if p.search(h)),'Species not named' if x['Drug type'].startswith('Other') else x['Drug type'])
@@ -98,6 +99,6 @@ for x in sorted(R,key=lambda x:x['Date'],reverse=True):
     link=x['Link'] if x['Link'].startswith(('https://','http://')) else ''
     T.append([(x['Headline (English)'] or x['Headline'])[:220], link, ', '.join(x['Outlets'].split(', ')[:3])[:90], x['Language']])
 json.dump({'d0':d0.isoformat(),'dict':dicts,'ev':E},open(out+'/data.json','w'),separators=(',',':'),ensure_ascii=False)
-open(out+'/goodsh.js','w').write('window.TYPES='+json.dumps({'Cultural heritage':heritage.TYPES,'Hazardous chemical':chem.TYPES})+';\n')
+open(out+'/goodsh.js','w').write('window.TYPES='+json.dumps({'Cultural heritage':heritage.TYPES,'Hazardous chemical':chem.TYPES,'Precursor chemical':[c['name'] for c in precursor.L]+[precursor.NOT_NAMED]})+';\nwindow.PREC='+json.dumps(precursor.guide(),ensure_ascii=False)+';\n')
 json.dump(T,open(out+'/text.json','w'),separators=(',',':'),ensure_ascii=False)
 print(len(E),d0,{k:len(v) for k,v in dicts.items()})

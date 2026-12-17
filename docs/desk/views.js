@@ -9,6 +9,13 @@ const WOODCAT='CITES protected timber';
 const woodList=name=>EV.filter(e=>e.cat===WOODCAT&&e.drug===name);
 // categories with a fixed list: every type is shown, also those with no report yet
 const typeOptions=c=>TYPES[c].map(n=>[n,`${n} (${fmt(EV.filter(e=>e.cat===c&&e.drug===n).length)})`]);
+const PCAT='Precursor chemical';
+// chemicals grouped by how they are controlled
+function precursorSelect(){const g={};for(const n of TYPES[PCAT]){const r=PREC[n]?PREC[n].regime:'Other';(g[r]=g[r]||[]).push(n)}
+ const count=n=>EV.filter(e=>e.cat===PCAT&&e.drug===n).length;
+ return`<select data-f="drug" class="${FS.drug?'on':''}" aria-label="Precursor chemical"><option value="">All ${Object.keys(PREC).length} precursor chemicals</option>${Object.keys(g).sort((a,b)=>(a==='Other')-(b==='Other')||a.localeCompare(b)).map(r=>`<optgroup label="${esc(r)}">${g[r].sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${esc(n)}" ${FS.drug===n?'selected':''}>${esc(n)} (${count(n)})</option>`).join('')}</optgroup>`).join('')}</select>`}
+function precursorCard(){const r=PREC[FS.drug];if(!r)return'';const row=(k,v)=>v&&v.length?`<p><b>${k}:</b> ${esc([].concat(v).join(', '))}</p>`:'';
+ return`<div class="card"><h3>${esc(FS.drug)}</h3>${row('Control',r.regime)}${row('CAS',r.cas)}${row('UN number',r.un)}${row('HS code',r.hs)}${row('Drugs made with it',r.drugs)}${row('Role',r.role)}${row('Legitimate uses',r.legit)}<p><a href="https://glretief-ux.github.io/Precursor-Chemical-ID/" target="_blank" rel="noopener">Open your Precursor Chemical ID tool ↗</a></p></div>`}
 // every CITES-listed tree species; reports are usually written by trade name, so they attach to the species' trade group
 const spRow=n=>WOODSP.find(r=>r[0]===n), groupOf=r=>TIMBER.find(t=>t.id===r[5]);
 const spIn=e=>{const r=spRow(FS.sp);return!!r&&e.cat===WOODCAT&&(e.drug===groupOf(r).n||names(e,r[0]))};
@@ -25,7 +32,7 @@ function filterBar(){
  const sel=(k,label,opts)=>`<select data-f="${k}" class="${FS[k]?'on':''}" aria-label="${label}"><option value="">${label}</option>${opts.map(([v,t])=>`<option value="${esc(v)}" ${String(FS[k])===String(v)?'selected':''}>${esc(t)}</option>`).join('')}</select>`;
  const inCat=d=>d==='drug'&&FS.cat?EV.filter(e=>e.cat===FS.cat):EV;
  const names=d=>tally(inCat(d),d).map(r=>[r.k,r.k]),az=d=>names(d).sort((a,b)=>a[0].localeCompare(b[0]));
- $('#filters').innerHTML=sel('days','All dates',[[7,'Last 7 days'],[30,'Last 30 days'],[90,'Last 90 days']])+sel('cat','All categories',az('cat'))+(FS.cat===WOODCAT?speciesSelect():TYPES[FS.cat]?sel('drug',`All ${TYPES[FS.cat].length} types`,typeOptions(FS.cat)):sel('drug',FS.cat==='Drugs'?'All drug types':FS.cat?'All in this category':'All commodities',az('drug')))+sel('transport','All transport',az('transport'))+sel('country','All countries',az('country'))+sel('band','All risk bands',BAND.map(b=>[b,b]))+`<input id="q" type="search" placeholder="Search headlines" value="${esc(FS.q)}" aria-label="Search headlines"><button class="chip" id="reset">Reset</button><span class="count" id="count"></span>`;
+ $('#filters').innerHTML=sel('days','All dates',[[7,'Last 7 days'],[30,'Last 30 days'],[90,'Last 90 days']])+sel('cat','All categories',az('cat'))+(FS.cat===WOODCAT?speciesSelect():FS.cat===PCAT?precursorSelect():TYPES[FS.cat]?sel('drug',`All ${TYPES[FS.cat].length} types`,typeOptions(FS.cat)):sel('drug',FS.cat==='Drugs'?'All drug types':FS.cat?'All in this category':'All commodities',az('drug')))+sel('transport','All transport',az('transport'))+sel('country','All countries',az('country'))+sel('band','All risk bands',BAND.map(b=>[b,b]))+`<input id="q" type="search" placeholder="Search headlines" value="${esc(FS.q)}" aria-label="Search headlines"><button class="chip" id="reset">Reset</button><span class="count" id="count"></span>`;
  $$('#filters select').forEach(s=>s.onchange=()=>{FS[s.dataset.f]=s.dataset.f==='days'?+s.value||0:s.value;s.classList.toggle('on',!!s.value);
   if(s.dataset.f==='cat'){FS.sp='';if(s.value===WOODCAT)FS.drug='';if(FS.drug&&s.value!==WOODCAT&&!EV.some(e=>e.drug===FS.drug&&(!FS.cat||e.cat===FS.cat)))FS.drug='';filterBar()}
   render()});
@@ -36,7 +43,7 @@ function render(){
  $$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));
  cancelAnimationFrame(MAP.raf);reg.length=0;if(view!=='map')MAP.full=false;
  if($('#drawer').classList.contains('open'))close();
- $('#view').innerHTML=F.length||view==='playbook'||view==='screen'||view==='three'||view==='goods'?R[view]():'<div class="card">No events match. Press Reset.</div>';
+ $('#view').innerHTML=F.length||view==='playbook'||view==='screen'||view==='three'||view==='goods'?R[view]():(FS.cat===PCAT?precursorCard():'')+'<div class="card">No events match. Press Reset.</div>';
  if(view==='map')startMap();if(view==='goods')startGoods();if(view==='screen')runScreen()}
 
 /* change between two windows, compared as share so wider collection does not fake a rise */
@@ -54,7 +61,7 @@ brief(){
  const k=(l,list,c,sub)=>`<button class="kpi" style="--c:${c}" ${act(()=>show(l,list,'From your current filters'))}><span>${l}</span><b>${fmt(list.length)}</b><small>${sub} ›</small></button>`;
  const pr=(wk.length?wk:F).filter(e=>(e.kg||e.oq||e.arrests)&&!overview(e)).sort((a,b)=>b.score-a.score||b.d-a.d).slice(0,8);
  const watch=store.get('watch',[]);
- return(FS.cat===WOODCAT?woodGuide():'')+`<div class="kpis">${k('Events in view',F,'#4f8cff','open breakdown')}${k('High risk',h,'#ff4d6a',pct(h.length,F.length))}${k('Medium risk',m,'#ffb020',pct(m.length,F.length))}${k('Last 7 days',wk,'#38c6a3',date(LAST-6).slice(0,-5)+' onwards')}${k('Advanced concealment',adv,'#b983ff','method alerts')}${k('Insider indicators',ins,'#ff6b9d','integrity alerts')}${k('Full corridor known',routed,'#8fa3c4',pct(routed.length,F.length)+' of events')}</div>
+ return(FS.cat===WOODCAT?woodGuide():FS.cat===PCAT?precursorCard():'')+`<div class="kpis">${k('Events in view',F,'#4f8cff','open breakdown')}${k('High risk',h,'#ff4d6a',pct(h.length,F.length))}${k('Medium risk',m,'#ffb020',pct(m.length,F.length))}${k('Last 7 days',wk,'#38c6a3',date(LAST-6).slice(0,-5)+' onwards')}${k('Advanced concealment',adv,'#b983ff','method alerts')}${k('Insider indicators',ins,'#ff6b9d','integrity alerts')}${k('Full corridor known',routed,'#8fa3c4',pct(routed.length,F.length)+' of events')}</div>
  <h2>Look at these first <small>highest scores, last 7 days of data, with a quantity or arrest reported; overview articles left out · tap to expand</small></h2><div class="card">${pr.map(evHTML).join('')||'<p class="note">No report in the last 7 days of this selection gives a quantity or an arrest.</p>'}</div>
  <h2>What is rising <small>share of events, last 30 days against the 30 before (ignores date and band filters)</small></h2>
  <div class="grid">${signalCard('Corridors','corr')}${signalCard('Cover cargo','cover')}${signalCard('Commodities','drug')}</div>
