@@ -297,6 +297,38 @@ def add_topic_categories(conn, extract_fn, norm, classify):
     return n
 
 
+def name_timber_species(conn, extract_fn, norm, patterns):
+    """Run once after the full CITES timber list was added: give stored wood reports their species."""
+    if get_meta(conn, "timber_species"):
+        return 0
+    n = 0
+    cols = {c[1] for c in conn.execute("PRAGMA table_info(articles)")}
+    keep = {"id", "url", "title", "title_key", "source", "published", "fetched", "lang", "source_country", "text_mode",
+            "is_demo", "event_id", "title_en", "ner_places"}
+    rows = conn.execute("SELECT id, title, title_en, source_country, relevant, category, primary_drug FROM articles "
+                        "WHERE relevant=0 OR category='CITES protected timber'").fetchall()
+    for r in rows:
+        heads = [h for h in (r["title"], r["title_en"]) if h and any(p.search(norm(h)) for p in patterns.values())]
+        if not heads:
+            continue
+        rec = extract_fn(heads[0], "", r["source_country"])
+        if not rec.get("relevant") or rec.get("category") != "CITES protected timber":
+            continue
+        if r["relevant"]:
+            if rec["primary_drug"] == r["primary_drug"] or r["primary_drug"] in ("Kosso (Pterocarpus erinaceus)", "Mukula"):
+                continue
+            sets = {k: rec[k] for k in ("primary_drug", "drugs")}
+        else:
+            sets = {k: v for k, v in rec.items() if k in cols and k not in keep}
+        sets["event_id"] = None
+        conn.execute("UPDATE articles SET " + ", ".join(f"{k}=?" for k in sets) + " WHERE id=?", [*sets.values(), r["id"]])
+        assign_event(conn, r["id"])
+        n += 1
+    set_meta(conn, "timber_species", "1")
+    conn.commit()
+    return n
+
+
 def recategorise_tobacco(conn):
     """Cigarettes are their own category (Tobacco), not a drug: move articles stored under Drug."""
     n = conn.execute("UPDATE articles SET category='Tobacco' WHERE primary_drug='Cigarettes' "

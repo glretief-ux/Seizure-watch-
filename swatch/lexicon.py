@@ -9,6 +9,8 @@ All matching is done on accent-stripped, lower-case text, so write patterns
 without worrying about accents.
 """
 import re
+
+from .cites_timber import TAXA
 import unicodedata
 
 
@@ -235,6 +237,8 @@ TIMBER_PATTERNS = {
     "Afzelia (doussie)": rx(r"\bafzelia\b", r"\bdoussie\b", r"pod\s+mahogany", r"\blingue\b"),
     "Lignum vitae (Guaiacum)": rx(r"lignum\s+vitae", r"\bguaiacum\b", r"\bguayacan\b"),
 }
+# every entry of the CITES timber identification guide; the specific names come first so they win a tie
+TIMBER_PATTERNS = {label: rx(*parts) for label, _guide_id, parts in TAXA}
 # Only CITES / protected wording counts: ordinary illegal logging or lumber is not CITES wood.
 GENERIC_TIMBER = rx(r"cites[- ](?:protected|listed)\s+(?:timber|wood|trees?|logs?|species\s+of\s+(?:wood|timber))",
                     r"protected\s+(?:timber|wood|tree\s+species|hardwood)", r"cites\s+(?:timber|wood|logs?)",

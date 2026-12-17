@@ -239,11 +239,12 @@ def search_topics(conn, cfg, days, taken):
     seen_urls, seen_titles = db.known_urls(conn) | taken, db.known_title_keys(conn, days)
     by_cat = {}
     for i in items:
-        topic = newcats.classify(L.norm(i["title"]))
+        head = L.norm(i["title"])
+        topic = newcats.classify(head) or (("", "CITES protected timber") if L.ANY_TIMBER.search(head) else None)
         if topic and i["url"] not in seen_urls and db.title_key(i["title"], i.get("source")) not in seen_titles:
             i["text"], i["text_mode"] = i.get("snippet", ""), "snippet"
             by_cat.setdefault(topic[1], []).append(i)
-    cap = 420 if first else 140
+    cap = 520 if first else 170
     picked = []
     queues = list(by_cat.values())
     while queues and len(picked) < cap:
@@ -348,6 +349,9 @@ def main():
     n_tc = db.add_topic_categories(conn, extract.extract, L.norm, newcats.classify)
     if n_tc:
         log(f"      moved {n_tc} stored report(s) into the further categories")
+    n_tw = db.name_timber_species(conn, extract.extract, L.norm, L.TIMBER_PATTERNS)
+    if n_tw:
+        log(f"      named the CITES wood species on {n_tw} stored report(s)")
     n_loc = db.backfill_locations(conn, extract.locate)
     if n_loc:
         log(f"      found a country for {n_loc} earlier report(s) that had none")

@@ -182,6 +182,8 @@ def _classify(title_n, text_n):
     manufacture illegal drugs"), and that must not steal the story away
     from its real category. Returns (primary_item, items_list, category)
     or (None, [], None) if nothing matches."""
+    # a tree, not a primate
+    title_n, text_n = title_n.replace("monkey puzzle", "araucaria araucana"), text_n.replace("monkey puzzle", "araucaria araucana")
     blob = title_n + " " + text_n
 
     topic = newcats.classify(title_n)
