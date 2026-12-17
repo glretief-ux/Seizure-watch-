@@ -30,4 +30,5 @@
  try{i=Math.max(0,S.indexOf(+localStorage.getItem('zoom')))}catch(e){}
  const set=()=>{r.style.setProperty('--z',S[i]);B[0].disabled=!i;B[1].disabled=i===S.length-1;try{localStorage.setItem('zoom',S[i])}catch(e){}};
  B.forEach(b=>b.onclick=()=>{i=Math.min(S.length-1,Math.max(0,i+ +b.dataset.z));set()});set()})()</script>
+<script src="ask.js"></script><script src="byte.js"></script>
 </body></html>

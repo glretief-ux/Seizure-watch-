@@ -117,3 +117,6 @@ main{overflow-x:auto}
 .weeks{display:flex;gap:4px;align-items:flex-end}.weeks button{flex:1 1 0;min-width:0;text-align:center}
 .weeks span{display:flex;flex-direction:column;justify-content:flex-end;height:132px}.weeks b{font-size:13px}.weeks i{display:block;background:var(--hi);border-radius:4px 4px 0 0}.weeks small{display:block;color:var(--mut);font-size:13px;line-height:1.2;border-top:1px solid var(--line);padding-top:3px}
 @media(max-width:600px){.weeks{gap:2px}.weeks b,.weeks small{font-size:11px}}
+main{padding-bottom:150px}
+#drawer .dc{padding-bottom:140px}
+#byteQ{background:#fff;color:#14213d;color-scheme:light}
