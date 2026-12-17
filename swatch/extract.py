@@ -219,6 +219,9 @@ def _classify(title_n, text_n):
                                          ("CITES protected fauna", L.FAUNA_PATTERNS),
                                          ("CITES protected timber", L.TIMBER_PATTERNS))):
         sc = _scores(pats)
+        # one passing mention of ivory in an article about something else is not an ivory case
+        if cat == "CITES elephant ivory" and sc and max(sc.values()) < 3 and not any(x.search(title_n) for x in pats.values()):
+            sc = {}
         if sc:
             ordered = sorted(sc, key=sc.get, reverse=True)
             cites.append((-sc[ordered[0]], prio, cat, ordered))
@@ -723,6 +726,8 @@ def extract(title, text="", source_country=None):
     rec = {"relevant": 0}
     topic = category in newcats.CATEGORIES
     if not primary or not (topic or L.SEIZURE.search(t)) or L.EXCLUDE.search(title_n):
+        return rec
+    if L.NOT_EVENT.search(title_n) and not L.SEIZURE.search(title_n):
         return rec
     unspecified = UNSPECIFIED_LABEL.get(category)
     kg, units, unit_type = _quantities(t, primary, len(title_n) + 2, _english(t), category=category,

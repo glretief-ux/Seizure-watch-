@@ -240,37 +240,51 @@ sources:
   # releases are picked up even when no newspaper reports them. Add or remove websites freely.
   official_sites:
     enabled: true
-    query: "site:{site} (seized OR seizure OR seizes OR intercepted OR incautan OR decomisan OR saisie OR apreensao OR \"in beslag genomen\" OR onderschept OR inbeslagname OR sichergestellt OR beschlagnahmt OR beslaglagt OR beslag OR zaistili OR konfiskeeriti OR haldlagt OR \"lagði hald\") (cocaine OR heroin OR methamphetamine OR cannabis OR fentanyl OR captagon OR drugs OR cocaina OR droga OR cocaine OR drogue OR \"precursor chemicals\" OR \"hazardous chemicals\" OR \"toxic chemicals\" OR pesticides OR refrigerants OR mercury OR \"ammonium nitrate\" OR \"hazardous waste\" OR \"stolen vehicles\" OR \"protected timber\" OR antiquities OR \"cultural property\" OR \"archaeological artefacts\" OR rosewood OR \"illegal firearms\" OR \"weapons cache\" OR ammunition OR \"arms trafficking\" OR ivory OR \"rhino horn\" OR pangolin OR \"wildlife trafficking\" OR CITES OR hasj OR hennep OR xtc OR kwik OR ivoor OR vuurwapens OR munitie OR cocaïne OR heroïne OR Suchtgift OR Kokain OR kokaín OR narkotika OR kokaiin OR fíkniefni OR hasch OR hasj)"
+    # Google News reads only about 32 words of a query, so each search is kept short and in the site's language
+    query: "site:{site} (seized OR seizure OR seizes OR intercepted)"
+    days: 7                  # look back further than the general searches: many agencies publish rarely
+    plain_fallback: true     # nothing found: ask for anything from the site (also shows if Google News has it at all)
     # `lang` is the language that site actually publishes in - it decides whether the
     # headline gets auto-translated to English, so it must be the SITE's language, not English,
     # even though the search itself always goes through the English Google News edition.
     # site searches in the language of the site (used instead of the English-led query above)
     queries_by_lang:
-      "it": 'site:{site} (sequestrati OR sequestrato OR sequestro droga OR cocaina OR sigarette OR contrabbando OR armi OR contraffatti)'
-      "pl": 'site:{site} (przejęli OR udaremnili OR zabezpieczyli narkotyki OR papierosy OR przemyt OR broń OR podróbki)'
-      "cs": 'site:{site} (zadrželi OR zajistili OR zabavili drogy OR cigarety OR pašování OR zbraně OR padělky)'
-      "ro": 'site:{site} (confiscat OR capturat OR indisponibilizat droguri OR țigări OR contrabandă OR arme OR contrafăcute)'
-      "bg": 'site:{site} (задържаха OR иззеха наркотици OR цигари OR контрабанда OR оръжие)'
-      "hr": 'site:{site} (zaplijenili OR zaplijenjeno droga OR cigarete OR krijumčarenje OR oružje)'
-      "sl": 'site:{site} (zasegli OR zaseg droga OR cigarete OR tihotapljenje OR orožje)'
-      "sr": 'site:{site} (zaplenili OR запленили droga OR cigarete OR krijumčarenje OR oružje OR дрога)'
-      "hu": 'site:{site} (lefoglaltak OR lefoglalt kábítószer OR cigaretta OR csempészet OR fegyver OR hamisított)'
-      "lt": 'site:{site} (sulaikė OR konfiskavo narkotikų OR cigarečių OR kontrabanda OR ginklų)'
-      "lv": 'site:{site} (izņēma OR aizturēja narkotikas OR cigaretes OR kontrabanda OR ieročus)'
-      "fi": 'site:{site} (takavarikoi OR takavarikko huumeita OR savukkeita OR salakuljetus OR aseita)'
-      "el": 'site:{site} (κατασχέθηκαν OR κατάσχεση ναρκωτικά OR τσιγάρα OR λαθρεμπόριο OR όπλα)'
-      "tr": 'site:{site} (ele geçirildi OR yakalandı uyuşturucu OR kaçakçılık OR sigara OR silah)'
-      "uk": 'site:{site} (вилучили OR виявили наркотики OR контрабанда OR сигарети OR зброю)'
-      "ru": 'site:{site} (изъяли OR пресекли наркотики OR контрабанда OR сигареты OR оружие)'
-      "ja": 'site:{site} (押収 OR 摘発 OR 密輸 覚醒剤 OR 大麻 OR コカイン OR 金塊)'
-      "ko": 'site:{site} (적발 OR 압수 OR 밀수 마약 OR 담배 OR 필로폰)'
-      "zh": 'site:{site} (查获 OR 查扣 OR 走私 毒品 OR 香烟 OR 象牙 OR 固体废物)'
-      "th": 'site:{site} (ยึด OR จับกุม ยาเสพติด OR บุหรี่ OR ลักลอบ)'
-      "id": 'site:{site} (disita OR menggagalkan OR penyelundupan narkoba OR rokok ilegal OR sabu)'
-      "ms": 'site:{site} (dirampas OR rampasan OR seludup dadah OR rokok OR penyeludupan)'
-      "vi": 'site:{site} (bắt giữ OR thu giữ OR buôn lậu ma túy OR thuốc lá OR ngà voi)'
-      "ar": 'site:{site} (ضبط OR إحباط OR تهريب مخدرات OR سجائر OR أسلحة)'
-      "he": 'site:{site} (תפסו OR נתפסו סמים OR הברחה OR סיגריות OR נשק)'
+      "nl": 'site:{site} (onderschept OR "in beslag genomen" OR inbeslagname OR drugsvangst)'
+      "de": 'site:{site} (sichergestellt OR beschlagnahmt OR Suchtgift OR Schmuggel)'
+      "fr": 'site:{site} (saisie OR saisis OR douaniers OR trafic)'
+      "es": 'site:{site} (incautan OR decomisan OR incautados OR contrabando)'
+      "pt": 'site:{site} (apreende OR apreensão OR apreendidos OR contrabando)'
+      "da": 'site:{site} (beslaglagt OR beslaglægger OR smugling OR narkotika)'
+      "no": 'site:{site} (beslag OR beslaglagt OR smugling OR narkotika)'
+      "sv": 'site:{site} (beslag OR beslagtog OR smuggling OR narkotika)'
+      "sk": 'site:{site} (zaistili OR zhabali OR drogy OR pašovanie)'
+      "et": 'site:{site} (konfiskeeris OR avastas OR narkootikumid OR salakaubavedu)'
+      "is": 'site:{site} (haldlagt OR "lagði hald" OR fíkniefni OR smygl)'
+      "it": 'site:{site} (sequestrati OR sequestrato OR sequestro OR droga OR cocaina OR sigarette OR contrabbando OR armi OR contraffatti)'
+      "pl": 'site:{site} (przejęli OR udaremnili OR zabezpieczyli OR narkotyki OR papierosy OR przemyt OR broń OR podróbki)'
+      "cs": 'site:{site} (zadrželi OR zajistili OR zabavili OR drogy OR cigarety OR pašování OR zbraně OR padělky)'
+      "ro": 'site:{site} (confiscat OR capturat OR indisponibilizat OR droguri OR țigări OR contrabandă OR arme OR contrafăcute)'
+      "bg": 'site:{site} (задържаха OR иззеха OR наркотици OR цигари OR контрабанда OR оръжие)'
+      "hr": 'site:{site} (zaplijenili OR zaplijenjeno OR droga OR cigarete OR krijumčarenje OR oružje)'
+      "sl": 'site:{site} (zasegli OR zaseg OR droga OR cigarete OR tihotapljenje OR orožje)'
+      "sr": 'site:{site} (zaplenili OR запленили OR droga OR cigarete OR krijumčarenje OR oružje OR дрога)'
+      "hu": 'site:{site} (lefoglaltak OR lefoglalt OR kábítószer OR cigaretta OR csempészet OR fegyver OR hamisított)'
+      "lt": 'site:{site} (sulaikė OR konfiskavo OR narkotikų OR cigarečių OR kontrabanda OR ginklų)'
+      "lv": 'site:{site} (izņēma OR aizturēja OR narkotikas OR cigaretes OR kontrabanda OR ieročus)'
+      "fi": 'site:{site} (takavarikoi OR takavarikko OR huumeita OR savukkeita OR salakuljetus OR aseita)'
+      "el": 'site:{site} (κατασχέθηκαν OR κατάσχεση OR ναρκωτικά OR τσιγάρα OR λαθρεμπόριο OR όπλα)'
+      "tr": 'site:{site} (ele OR geçirildi OR yakalandı OR uyuşturucu OR kaçakçılık OR sigara OR silah)'
+      "uk": 'site:{site} (вилучили OR виявили OR наркотики OR контрабанда OR сигарети OR зброю)'
+      "ru": 'site:{site} (изъяли OR пресекли OR наркотики OR контрабанда OR сигареты OR оружие)'
+      "ja": 'site:{site} (押収 OR 摘発 OR 密輸 OR 覚醒剤 OR 大麻 OR コカイン OR 金塊)'
+      "ko": 'site:{site} (적발 OR 압수 OR 밀수 OR 마약 OR 담배 OR 필로폰)'
+      "zh": 'site:{site} (查获 OR 查扣 OR 走私 OR 毒品 OR 香烟 OR 象牙 OR 固体废物)'
+      "th": 'site:{site} (ยึด OR จับกุม OR ยาเสพติด OR บุหรี่ OR ลักลอบ)'
+      "id": 'site:{site} (disita OR menggagalkan OR penyelundupan OR narkoba OR rokok OR sabu)'
+      "ms": 'site:{site} (dirampas OR rampasan OR seludup OR dadah OR rokok OR penyeludupan)'
+      "vi": 'site:{site} ("bắt giữ" OR "thu giữ" OR "buôn lậu ma túy" OR "thuốc lá" OR "ngà voi")'
+      "ar": 'site:{site} (ضبط OR إحباط OR تهريب OR مخدرات OR سجائر OR أسلحة)'
+      "he": 'site:{site} (תפסו OR נתפסו OR סמים OR הברחה OR סיגריות OR נשק)'
     # a second search for cigarettes, counterfeits, cash, gold, fuel, alcohol, waste and similar
     goods_query_by_lang:
       "en": 'site:{site} (seized OR seizure OR intercepted) (cigarettes OR tobacco OR counterfeit OR "undeclared cash" OR gold OR "smuggled fuel" OR alcohol OR "illegal fishing" OR refrigerants OR waste OR "migrant smuggling" OR precursors)'

@@ -335,3 +335,25 @@ def recategorise_tobacco(conn):
                      "AND (category IS NULL OR category='Drug')").rowcount
     conn.commit()
     return n
+
+
+def tighten_filters(conn, norm, lex):
+    """Run once: drop stored reports the stricter rules reject. Nothing is deleted; the rows stay."""
+    if get_meta(conn, "tighten_filters"):
+        return 0
+    n = 0
+    rows = conn.execute("SELECT id, title, title_en, category, primary_drug FROM articles WHERE relevant=1").fetchall()
+    for r in rows:
+        heads = [norm(h) for h in (r["title"], r["title_en"]) if h]
+        said = any(lex.SEIZURE.search(h) for h in heads)
+        drop = not said and any(lex.NOT_EVENT.search(h) for h in heads)
+        if r["primary_drug"] == "Ozone-depleting refrigerants":
+            drop = drop or not any(p.search(h) for p in (lex.CHEMICAL_PATTERNS[r["primary_drug"]],) for h in heads)
+        if r["category"] == "CITES elephant ivory" and not said:
+            drop = drop or not any(p.search(h) for p in lex.IVORY_PATTERNS.values() for h in heads)
+        if drop:
+            conn.execute("UPDATE articles SET relevant=0, event_id=NULL WHERE id=?", (r["id"],))
+            n += 1
+    set_meta(conn, "tighten_filters", "1")
+    conn.commit()
+    return n

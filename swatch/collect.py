@@ -277,19 +277,25 @@ def collect(cfg, days):
         eds = {}
         for e_ in s.get("google_news", {}).get("editions") or []:
             eds.setdefault(e_["lang"], e_)
-        silent = []
+        silent, plain = [], []
+        window = max(days, int(o.get("days", days)))
         for entry in o["sites"]:
             site, site_lang = (entry["site"], entry.get("lang", "en")) if isinstance(entry, dict) else (entry, "en")
             # a site that publishes in another script or language is searched with that language's words,
             # through that language's Google News edition where there is one
             own = (o.get("queries_by_lang") or {}).get(site_lang)
             ed_own = eds.get(site_lang, ed) if own else ed
-            got = google_news((own or o.get("query", "site:{site} (seized OR seizure)")).format(site=site), ed_own, days)
+            got = google_news((own or o.get("query", "site:{site} (seized OR seizure)")).format(site=site), ed_own, window)
             goods = (o.get("goods_query_by_lang") or {}).get(site_lang)
             if goods:
                 time.sleep(s.get("google_news", {}).get("delay_seconds", 1.0))
-                got += google_news(goods.format(site=site), ed, days)
+                got += google_news(goods.format(site=site), ed, window)
             got = list({g_["url"]: g_ for g_ in got}.values())
+            if not got and o.get("plain_fallback", False):
+                time.sleep(s.get("google_news", {}).get("delay_seconds", 1.0))
+                got = google_news(f"site:{site}", ed_own, window)[:30]
+                if got:
+                    plain.append(site)
             if not got:
                 silent.append(site)
             for g_ in got:
@@ -299,6 +305,8 @@ def collect(cfg, days):
             official += got
             time.sleep(s.get("google_news", {}).get("delay_seconds", 1.0))
         log(f"   Official websites ({len(o['sites'])} searched): {len(official) - n0} headlines")
+        if plain:
+            log(f"      found only by a plain search (search words missed) for {len(plain)} site(s): {', '.join(plain)}")
         if silent:
             log(f"      no headlines from {len(silent)} site(s): {', '.join(silent)}")
     # 2. general news

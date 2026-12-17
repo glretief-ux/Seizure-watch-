@@ -359,6 +359,9 @@ def main():
     n_tc = db.add_topic_categories(conn, extract.extract, L.norm, newcats.classify)
     if n_tc:
         log(f"      moved {n_tc} stored report(s) into the further categories")
+    n_tf = db.tighten_filters(conn, L.norm, L)
+    if n_tf:
+        log(f"      dropped {n_tf} stored report(s) under the stricter filters")
     n_tw = db.name_timber_species(conn, extract.extract, L.norm, L.TIMBER_PATTERNS)
     if n_tw:
         log(f"      named the CITES wood species on {n_tw} stored report(s)")

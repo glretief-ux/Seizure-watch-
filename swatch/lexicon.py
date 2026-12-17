@@ -183,7 +183,7 @@ GENERIC_PRECURSOR = rx(r"precursor\s+chemicals?", r"quimicos?\s+precursores?", r
 # hazardous / toxic waste (Basel Convention). "Mercury" is also a planet, a car
 # brand and a surname, so it only counts next to a quantity or smuggling word.
 CHEMICAL_PATTERNS = {
-    "Ozone-depleting refrigerants": rx(r"\bhfcs?\b", r"\bcfcs?\b", r"\bhcfcs?\b", r"hydrofluorocarbons?",
+    "Ozone-depleting refrigerants": rx(r"\b(?:h?cfcs?|hfcs?)[- ](?:gas(?:es)?|refrigerants?|cylinders?)", r"(?:smuggl\w+|illegal|illicit)\s+(?:h?cfcs?|hfcs?)\b", r"hydrofluorocarbons?",
                                        r"chlorofluorocarbons?", r"ozone[- ]depleting", r"refrigerant\s+gas(?:es)?",
                                        r"refrigerants?", r"\bfreon\b", r"\br-?22\b", r"\br-?134a\b", r"\br-?404a\b",
                                        r"gases?\s+refrigerantes?", r"gaz\s+refrigerants?", r"gases?\s+refrigerantes?"),
@@ -269,6 +269,10 @@ GENERIC_ARMS = rx(r"illegal\s+(?:weapons?|arms)", r"illicit\s+(?:weapons?|arms)"
 # deliberately specific - bare words such as "tiger", "shark", "tusk" or
 # "ivory" also mean sports teams, loan sharks, a politician's surname or the
 # country Ivory Coast / Cote d'Ivoire, so they only count in a wildlife context.
+# features, exhibitions and meetings: not seizures, unless the headline itself says something was seized
+NOT_EVENT = rx(r"\bexhibitions?\b", r"\bon display\b", r"\bshowcas\w+", r"^\d+ things\b", r"\bwant you to know\b",
+               r"\bworking group\b", r"going through .{0,30}withdrawal", r"\breviews? (?:the )?(?:latest )?progress\b", r"\bexplainer\b", r"\bwebinar\b")
+
 IVORY_PATTERNS = {
     "Elephant ivory": rx(r"\bivory\b(?!\s+coast)(?!\s+tower)", r"elephant\s+tusks?", r"\btusks\b",
                          r"\bmarfil\b", r"(?<!d')(?<!d )\bivoire\b", r"\bmarfim\b", r"mammoth\s+ivory",
