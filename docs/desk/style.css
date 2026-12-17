@@ -120,3 +120,9 @@ main{overflow-x:auto}
 main{padding-bottom:150px}
 #drawer .dc{padding-bottom:140px}
 #byteQ{background:#fff;color:#14213d;color-scheme:light}
+/* larger Byte text */
+html #byteBox{font-size:18px;max-width:720px}html #byteBox h3{font-size:20px}html #byteBox h3 button{font-size:30px}
+html #byteLog{max-height:52vh}html #byteLog .bm .bb{max-width:94%}html #byteBox small{font-size:15.5px}
+html .bacts button,html #byteChips button,html #byteVidTog,html #byteSpk{font-size:16px}
+html #byteQ{font-size:18px}html #byteForm button{font-size:17px}
+html #byteVoiceRow,html #byteBox .bnote{font-size:15px}html #byteNudge{font-size:16px}

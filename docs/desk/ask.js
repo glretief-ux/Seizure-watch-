@@ -15,7 +15,7 @@ let VOC;
 function vocab(){if(VOC)return VOC;VOC={};for(const d of['country','drug','cat','transport','cover','place'])VOC[d]=[...new Set(D.dict[d])].filter(v=>v&&v.length>2&&!/^(Unknown|Unspecified|Other|Air)$/i.test(v));return VOC}
 
 function parse(text){
- const q=low(text),f={words:q,pick:[],labels:[]};
+ const q=low(text).replace(/ timer /g,' timber '),f={words:q,pick:[],labels:[]};
  const add=(dim,vals,label,pred)=>{f.pick.push({dim,vals,pred:pred||(e=>DIM[dim].v(e).some(v=>vals.includes(v)))});f.labels.push(label)};
  const roles={};
  const countries=new Map();
@@ -33,7 +33,7 @@ function parse(text){
   if(cats.size)add('cat',[...cats],[...cats].join(', '))}
  const tr=new Set();for(const[a,v]of Object.entries(ALIAS.transport))if(has_(q,a))tr.add(v);
  if(tr.size)add('transport',[...tr],'by '+[...tr].join(' or '));
- const cov=vocab().cover.filter(v=>!drugs.size&&q.includes(low(v))||q.includes(low('in '+v))||q.includes(low('with '+v)));
+ const cov=vocab().cover.filter(v=>['in','with','among','inside'].some(w=>q.includes(low(w+' '+v)))||['cover','load','cargo','shipment'].some(w=>q.includes(low(v+' '+w))));
  if(cov.length)add('cover',cov,'cover cargo '+cov.join(', '));
  const pl=vocab().place.filter(v=>v.length>3&&!countries.has(v)&&!vocab().cover.includes(v.toLowerCase())&&q.includes(low(v))).slice(0,3);
  if(pl.length&&!countries.size)add('place',pl,'at '+pl.join(' or '));
@@ -104,7 +104,7 @@ async function smart(text){
  msgs[0]={role:msgs[0].role,content:rules+'\n\n'+msgs[0].content};
  const r=await s(msgs,{tools,cache:false});
  turns.push({role:'user',content:text},{role:'assistant',content:r.text});
- return{html:'<p>'+esc(r.text).replace(/\*\*/g,'').replace(/\n+/g,'</p><p>')+'</p>'};
+ return{html:'<p>'+esc(r.text).replace(/\*/g,'').replace(/\n+/g,'</p><p>')+'</p>'};
 }
 
 window.BYTE_CONFIG={name:'the Risk Desk',placeholder:'e.g. cocaine to Belgium last month',nudge:'Need help? Ask me about the seizures.',
