@@ -1,11 +1,11 @@
-SEIZURE WATCH - weekly bulletin, 11 Dec - 17 Dec 2026
+SEIZURE WATCH - weekly bulletin, 12 Dec - 18 Dec 2026
 
-1887 seizure reports this week (previous week 1922); 73 high risk; 807.9 t reported.
-Main drugs: Cocaine (436), Cannabis (397), NSA (217)
-Main countries: Brazil (263), India (243), United States (216), Turkey (139)
+1893 seizure reports this week (previous week 1956); 77 high risk; 748.4 t reported.
+Main drugs: Cocaine (448), Cannabis (388), NSA (204)
+Main countries: Brazil (263), India (255), United States (217), Turkey (131)
 
 NEW AND SURGING CORRIDORS
-- Lebanon -> Syria: SURGING (13 this period, 6 before; mainly NSA)
+- Lebanon -> Syria: SURGING (14 this period, 6 before; mainly NSA)
 - United States -> Mexico: SURGING (11 this period, 5 before; mainly NSA)
 - China -> United States: SURGING (9 this period, 3 before; mainly Methamphetamine)
 - Brazil -> South Africa: SURGING (9 this period, 3 before; mainly Cocaine)
@@ -13,21 +13,21 @@ NEW AND SURGING CORRIDORS
 - Colombia -> United States: SURGING (7 this period, 2 before; mainly Cocaine)
 
 UNUSUAL EVENTS (highest risk first)
-- [High 85] 11 Dec | Cocaine | 7.5 t | Washington | Ecuador -> Belgium | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: banana
-  https://orinocotribune.com/the-cocaine-leaves-in-banana-containers-the-missiles-fall-on-fishermen/
+- [High 85] 17 Dec | Methamphetamine | 817 kg | Auckland | Thailand -> New Zealand | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: steel; cosmetics
+  https://www.nzherald.co.nz/nz/police-and-customs-investigation-operation-stella-seizes-nearly-782kg-of-methamphetamine-in-biggest-new-zealand-bust/WP2RDFIEIFE5TGBZ7SZY4GWZSI/
 - [High 80] 16 Dec | Stolen truck/heavy vehicle | California | Brazil -> United States | Legitimate cargo (industrial/goods); Vehicle compartment | cargo: scrap metal | vessel: Theft Task Force
   https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over
 - [High 75] 16 Dec | Cigarettes | 10.0 t | Hong Kong | Container structure / false compartment; Legitimate cargo (industrial/goods); Postal / parcel | cargo: furniture | vessel: Examination Unit
   https://www.info.gov.hk/gia/general/202612/16/P2026121600495.htm
 - [High 73] 14 Dec | Methamphetamine | 15.0 t | Manzanillo | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Luggage / passenger goods | cargo: marble & granite
   https://www.zocalo.com.mx/decomisan-15-toneladas-de-metanfetamina-en-contenedor-con-marmol-en-aduana-de-manzanillo/
-- [High 70] 12 Dec | Cocaine | 3.4 t | Colombia | Legitimate cargo (industrial/goods); Vessel hull / underwater | cargo: machinery
-  https://www.hindustantimes.com/videos/news/colombian-navy-seizes-3-4-tonnes-of-cocaine-from-semi-submersible-in-pacific-101797401757767.html
-- [High 70] 17 Dec | Rhino horn | 670 kg | Mongolia | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: timber
-  https://t.co/E3EWeiBie1
+- [High 70] 17 Dec | Cocaine | 15.7 t | Santo Domingo | Impregnation / liquid / disguised; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: coffee; cosmetics | vessel: Control Programme
+  https://www.unodc.org/unodc/en/pccp/Webstories/five-latin-american-countries-join-forces-to-disrupt-cocaine-trafficking-through-maritime-supply-chains.html
+- [High 70] 16 Dec | Cocaine | 6.3 t | Paramaribo | Colombia -> Suriname | Vessel hull / underwater | vessel: RSS Barracuda
+  https://www.marineinsight.com/suriname-cocaine-seizure-semi-submersible/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (369), Legitimate cargo (food/produce) (149), Postal / parcel (97)
-Cover cargo named: cocoa (14), machinery (12), fruit (10), banana (9), coffee (8)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (387), Legitimate cargo (food/produce) (155), Postal / parcel (116)
+Cover cargo named: fruit (15), cocoa (15), machinery (13), furniture (10), banana (8)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
