@@ -4,7 +4,7 @@
 The dashboard builds the checklist for any event in the browser: it takes the indicators that fired
 (risk flags), how the goods were hidden, the transport mode and the category, and lists the matching
 prompts below. The wording is general good-practice guidance written for this tool, in the style of
-risk-indicator cards. It is NOT official PCCP, WCO or UNODC material, and it is a starting point for
+risk-indicator cards. It is NOT official agency material, and it is a starting point for
 a trained officer's judgement, never a substitute for it or for local procedures and the law.
 """
 
@@ -151,5 +151,5 @@ CATEGORY = {
 def model():
     """The checklist rules the dashboard uses (sent once as part of the page data)."""
     return {"flags": FLAGS, "conceal": CONCEAL, "transport": TRANSPORT, "category": CATEGORY,
-            "note": "General guidance written for this tool. It is not official PCCP, WCO or UNODC material and does not replace "
+            "note": "General guidance written for this tool. It is not official agency material and does not replace "
                     "local procedures, training or the law."}

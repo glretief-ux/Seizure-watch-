@@ -137,7 +137,7 @@ table.mini{border-collapse:collapse;font-size:13px;margin-top:6px}table.mini td{
 </head>
 <body>
 <div class="wrap">
-<div class="toplogo"><img src="__LOGO__" alt="Retief Sentinel - Gert Retief Consultancy"></div>
+<div class="toplogo"><img src="__LOGO__" alt="Sentinel"></div>
 <header>
   <h1>Seizure Watch</h1>
   <div class="sub" id="sub"></div>
@@ -240,7 +240,7 @@ table.mini{border-collapse:collapse;font-size:13px;margin-top:6px}table.mini td{
 </div>
 
 <div class="card" id="lookCard"><h2>What to look for <span class="small">(indicator cards)</span></h2>
-  <div class="small" style="line-height:1.45">Practical starting points in the style of PCCP risk indicators. They are general guidance compiled from common customs practice and from the reports in this tool. They are <b>not official PCCP or WCO material</b>, so check them against your training and local procedures. An indicator is a reason to look closer, never proof. Use several together, base checks on cargo, documents and route (not on a person's nationality or appearance), and follow your agency's legal powers and safety rules.</div>
+  <div class="small" style="line-height:1.45">Practical starting points in the style of customs risk indicators. They are general guidance compiled from common customs practice and from the reports in this tool. They are <b>not official PCCP or WCO material</b>, so check them against your training and local procedures. An indicator is a reason to look closer, never proof. Use several together, base checks on cargo, documents and route (not on a person's nationality or appearance), and follow your agency's legal powers and safety rules.</div>
   <div class="tabs"><button type="button" data-tab="c" class="on">Concealment methods</button><button type="button" data-tab="r">Route patterns</button></div>
   <div id="lookList"></div>
 </div>
@@ -1006,7 +1006,7 @@ let lookTab = 'c';
 
 function cardText(c, kind) {
   return c.t + '\n' + c.s + '\n\nLook for:\n- ' + c.look.join('\n- ') + '\n\nCheck:\n- ' + c.check.join('\n- ') + '\n\nNote: ' + c.note +
-    '\n\n(Seizure Watch indicator card - general guidance, not official PCCP or WCO material.)';
+    '\n\n(Seizure Watch indicator card - general guidance, not official agency material.)';
 }
 function renderLook() {
   document.querySelectorAll('#lookCard .tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === lookTab));

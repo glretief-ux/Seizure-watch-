@@ -152,10 +152,10 @@ def render_text(c):
 
 
 def _logo_uri():
-    """The AIRCOP / Container Control Programme logo as an inline image (empty if the file is missing)."""
+    """The Sentinel logo as an inline image (empty if the file is missing)."""
     import base64
     try:
-        with open(os.path.join(os.path.dirname(__file__), "..", "assets", "pccp", "aircop-ccp-logo.png"), "rb") as f:
+        with open(os.path.join(os.path.dirname(__file__), "..", "assets", "sentinel", "sentinel-logo.png"), "rb") as f:
             return "data:image/png;base64," + base64.b64encode(f.read()).decode()
     except OSError:
         return ""
@@ -315,7 +315,7 @@ def render_html(c):
     if c.get("url"):
         web = f'<div class="web">Charts show best in a browser: <a href="{esc(c["url"])}bulletin.html">open the online version</a>.</div>'
     logo = _logo_uri()
-    logo_html = f'<div class="lg0"><img src="{logo}" alt="Retief Sentinel - Gert Retief Consultancy"></div>' if logo else ""
+    logo_html = f'<div class="lg0"><img src="{logo}" alt="Sentinel"></div>' if logo else ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seizure Watch weekly bulletin {esc(c['period'])}</title>
 <style>

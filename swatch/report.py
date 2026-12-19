@@ -169,7 +169,7 @@ def build_dashboard(path, payload):
     geo_json = json.dumps(geo.payload(lexicon.PLACE_ALIAS), ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(os.path.dirname(__file__), "dashboard.html"), encoding="utf-8") as f:
         html = f.read()
-    logo = os.path.join(os.path.dirname(__file__), "..", "assets", "pccp", "aircop-ccp-logo.png")
+    logo = os.path.join(os.path.dirname(__file__), "..", "assets", "sentinel", "sentinel-logo.png")
     try:
         import base64
         with open(logo, "rb") as lf:
