@@ -1,16 +1,16 @@
-SEIZURE WATCH - weekly bulletin, 12 Dec - 18 Dec 2026
+SEIZURE WATCH - weekly bulletin, 13 Dec - 19 Dec 2026
 
-1893 seizure reports this week (previous week 1956); 77 high risk; 748.4 t reported.
-Main drugs: Cocaine (448), Cannabis (388), NSA (204)
-Main countries: Brazil (263), India (255), United States (217), Turkey (131)
+1997 seizure reports this week (previous week 1949); 87 high risk; 782.3 t reported.
+Main drugs: Cocaine (457), Cannabis (405), NSA (215)
+Main countries: India (270), Brazil (256), United States (225), Turkey (154)
 
 NEW AND SURGING CORRIDORS
 - Lebanon -> Syria: SURGING (14 this period, 6 before; mainly NSA)
-- United States -> Mexico: SURGING (11 this period, 5 before; mainly NSA)
-- China -> United States: SURGING (9 this period, 3 before; mainly Methamphetamine)
-- Brazil -> South Africa: SURGING (9 this period, 3 before; mainly Cocaine)
+- United States -> Mexico: SURGING (12 this period, 6 before; mainly NSA)
+- China -> United States: SURGING (11 this period, 2 before; mainly Methamphetamine)
+- Brazil -> South Africa: SURGING (10 this period, 3 before; mainly Cocaine)
 - China -> Mexico: NEW (8 this period, 0 before; mainly Methamphetamine)
-- Colombia -> United States: SURGING (7 this period, 2 before; mainly Cocaine)
+- Mexico -> Hong Kong: NEW (7 this period, 0 before; mainly Reptiles and turtles)
 
 UNUSUAL EVENTS (highest risk first)
 - [High 85] 17 Dec | Methamphetamine | 817 kg | Auckland | Thailand -> New Zealand | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: steel; cosmetics
@@ -26,8 +26,8 @@ UNUSUAL EVENTS (highest risk first)
 - [High 70] 16 Dec | Cocaine | 6.3 t | Paramaribo | Colombia -> Suriname | Vessel hull / underwater | vessel: RSS Barracuda
   https://www.marineinsight.com/suriname-cocaine-seizure-semi-submersible/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (387), Legitimate cargo (food/produce) (155), Postal / parcel (116)
-Cover cargo named: fruit (15), cocoa (15), machinery (13), furniture (10), banana (8)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (407), Legitimate cargo (food/produce) (155), Postal / parcel (123)
+Cover cargo named: fruit (16), machinery (12), cocoa (12), furniture (9), meat (9)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
