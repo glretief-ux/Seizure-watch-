@@ -126,3 +126,5 @@ html #byteLog{max-height:52vh}html #byteLog .bm .bb{max-width:94%}html #byteBox 
 html .bacts button,html #byteChips button,html #byteVidTog,html #byteSpk{font-size:16px}
 html #byteQ{font-size:18px}html #byteForm button{font-size:17px}
 html #byteVoiceRow,html #byteBox .bnote{font-size:15px}html #byteNudge{font-size:16px}
+
+.guide p,.guide li{font-size:17px;line-height:1.55}.guide details.info>summary{font-size:18px;font-weight:600}.guide h2{font-size:20px}.guide .btn{margin-top:6px}
