@@ -1,103 +1,200 @@
-[1/4] Searching the web (last 2 day(s))...
-   RSS Hong Kong government press releases (includes Customs): 100 items
-   RSS UK National Crime Agency: 20 items
-   RSS UK Border Force: 20 items
-   ! https://ndlea.gov.ng/feed/... HTTPError
-   RSS NDLEA Nigeria: 0 items
+   ! https://news.google.com/rss/search?q=site%3Adnc.gov.bd%20when%3A7d&hl=en-US&gl=US&ceid=US:... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apolice.lk%20%28seized%20OR%20seizure%20OR%20se... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apolice.lk%20%28seized%20OR%20seizure%20OR%20in... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apolice.lk%20when%3A7d&hl=en-US&gl=US&ceid=US:e... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Akra.go.ke%20%28seized%20OR%20seizure%20OR%20se... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Akra.go.ke%20%28seized%20OR%20seizure%20OR%20in... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Akra.go.ke%20when%3A7d&hl=en-US&gl=US&ceid=US:e... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adci.go.ke%20%28seized%20OR%20seizure%20OR%20se... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adci.go.ke%20%28seized%20OR%20seizure%20OR%20in... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adci.go.ke%20when%3A7d&hl=en-US&gl=US&ceid=US:e... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Atra.go.tz%20%28seized%20OR%20seizure%20OR%20se... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Atra.go.tz%20%28seized%20OR%20seizure%20OR%20in... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Atra.go.tz%20when%3A7d&hl=en-US&gl=US&ceid=US:e... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aura.go.ug%20%28seized%20OR%20seizure%20OR%20se... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aura.go.ug%20%28seized%20OR%20seizure%20OR%20in... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aura.go.ug%20when%3A7d&hl=en-US&gl=US&ceid=US:e... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Azimra.co.zw%20%28seized%20OR%20seizure%20OR%20... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Azimra.co.zw%20%28seized%20OR%20seizure%20OR%20... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Azimra.co.zw%20when%3A7d&hl=en-US&gl=US&ceid=US... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Anamra.org.na%20%28seized%20OR%20seizure%20OR%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Anamra.org.na%20%28seized%20OR%20seizure%20OR%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Anamra.org.na%20when%3A7d&hl=en-US&gl=US&ceid=U... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Amra.mw%20%28seized%20OR%20seizure%20OR%20seize... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Amra.mw%20%28seized%20OR%20seizure%20OR%20inter... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Amra.mw%20when%3A7d&hl=en-US&gl=US&ceid=US:en... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Acustoms.gov.ng%20%28seized%20OR%20seizure%20OR... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Acustoms.gov.ng%20%28seized%20OR%20seizure%20OR... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Acustoms.gov.ng%20when%3A7d&hl=en-US&gl=US&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Agra.gov.gh%20%28seized%20OR%20seizure%20OR%20s... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Agra.gov.gh%20%28seized%20OR%20seizure%20OR%20i... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Agra.gov.gh%20when%3A7d&hl=en-US&gl=US&ceid=US:... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adouanes.sn%20%28saisie%20OR%20saisis%20OR%20do... HTTPError
    ! https://news.google.com/rss/search?q=site%3Adouanes.sn%20%28saisie%20OR%20saisis%29%20%28c... HTTPError
-   Official websites (162 searched): 5243 headlines
-      found only by a plain search (search words missed) for 35 site(s): fiod.nl, belastingdienst.nl, financien.belgium.be, customs.gov.mn, financnasprava.sk, agenciatributaria.es, aduana.gob.ec, adm.gov.it, bka.de, bundespolizei.de, bazg.admin.ch, fedpol.admin.ch, politiaromana.ro, politiadefrontiera.ro, customs.bg, mvr.bg, police.hu, nav.gov.hu, tulli.fi, poliisi.fi, astynomia.gr, aade.gr, mup.gov.rs, customs.go.jp, customs.go.kr, customs.go.th, customs.gov.my, rmp.gov.my, customs.gov.vn, customs.gov.om, customs.gov.jo, pdichile.cl, aduana.gov.py, sat.gob.gt, aduana.gob.bo
-      no headlines from 34 site(s): nacoc.gov.gh, pdea.gov.ph, kmar.nl, federaalparket.be, politi.dk, skat.dk, tollur.is, logreglan.is, ecc.gov.et, gdf.gov.it, carabinieri.it, poliziadistato.it, celnisprava.gov.cz, policie.gov.cz, carina.gov.hr, mup.gov.hr, policija.si, lrmuitine.lt, vid.gov.lv, police.gov.cy, carina.rs, customs.gov.ua, npu.gov.ua, npa.go.jp, web.customs.gov.tw, oncb.go.th, beacukai.go.id, bnn.go.id, dnc.gov.bd, douanes.sn, douane.gov.ma, dubaipolice.gov.ae, police.gov.il, aduana.gob.do
+   ! https://news.google.com/rss/search?q=site%3Adouanes.sn%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adouane.gov.ma%20%28saisie%20OR%20saisis%20OR%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adouane.gov.ma%20%28saisie%20OR%20saisis%29%20%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adouane.gov.ma%20when%3A7d&hl=fr&gl=FR&ceid=FR:... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Azatca.gov.sa%20%28%D8%B6%D8%A8%D8%B7%20OR%20%D... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Azatca.gov.sa%20when%3A7d&hl=ar&gl=SA&ceid=SA:a... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Amoi.gov.sa%20%28%D8%B6%D8%A8%D8%B7%20OR%20%D8%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Amoi.gov.sa%20when%3A7d&hl=ar&gl=SA&ceid=SA:ar... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adubaicustoms.gov.ae%20%28seized%20OR%20seizure... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adubaicustoms.gov.ae%20%28seized%20OR%20seizure... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adubaicustoms.gov.ae%20when%3A7d&hl=en-US&gl=US... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adubaipolice.gov.ae%20%28%D8%B6%D8%A8%D8%B7%20O... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adubaipolice.gov.ae%20when%3A7d&hl=ar&gl=SA&cei... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Amoi.gov.kw%20%28%D8%B6%D8%A8%D8%B7%20OR%20%D8%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Amoi.gov.kw%20when%3A7d&hl=ar&gl=SA&ceid=SA:ar... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Acustoms.gov.om%20%28%D8%B6%D8%A8%D8%B7%20OR%20... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Acustoms.gov.om%20when%3A7d&hl=ar&gl=SA&ceid=SA... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Acustoms.gov.jo%20%28%D8%B6%D8%A8%D8%B7%20OR%20... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Acustoms.gov.jo%20when%3A7d&hl=ar&gl=SA&ceid=SA... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apolice.gov.il%20%28%D7%AA%D7%A4%D7%A1%D7%95%20... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apolice.gov.il%20when%3A7d&hl=en-US&gl=US&ceid=... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aargentina.gob.ar%20%28incautan%20OR%20decomisa... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aargentina.gob.ar%20%28incautan%20OR%20decomisa... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aargentina.gob.ar%20when%3A7d&hl=es-419&gl=MX&c... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.cl%20%28incautan%20OR%20decomisan%20OR%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.cl%20%28incautan%20OR%20decomisan%29%20... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.cl%20when%3A7d&hl=es-419&gl=MX&ceid=MX:... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apdichile.cl%20%28incautan%20OR%20decomisan%20O... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apdichile.cl%20%28incautan%20OR%20decomisan%29%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apdichile.cl%20when%3A7d&hl=es-419&gl=MX&ceid=M... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gov.py%20%28incautan%20OR%20decomisan%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gov.py%20%28incautan%20OR%20decomisan%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gov.py%20when%3A7d&hl=es-419&gl=MX&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Asenad.gov.py%20%28incautan%20OR%20decomisan%20... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Asenad.gov.py%20%28incautan%20OR%20decomisan%29... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Asenad.gov.py%20when%3A7d&hl=es-419&gl=MX&ceid=... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduanas.gub.uy%20%28incautan%20OR%20decomisan%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduanas.gub.uy%20%28incautan%20OR%20decomisan%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduanas.gub.uy%20when%3A7d&hl=es-419&gl=MX&cei... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gob.do%20%28incautan%20OR%20decomisan%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gob.do%20%28incautan%20OR%20decomisan%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gob.do%20when%3A7d&hl=es-419&gl=MX&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adncd.gob.do%20%28incautan%20OR%20decomisan%20O... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adncd.gob.do%20%28incautan%20OR%20decomisan%29%... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Adncd.gob.do%20when%3A7d&hl=es-419&gl=MX&ceid=M... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aana.gob.pa%20%28incautan%20OR%20decomisan%20OR... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aana.gob.pa%20%28incautan%20OR%20decomisan%29%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aana.gob.pa%20when%3A7d&hl=es-419&gl=MX&ceid=MX... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Asat.gob.gt%20%28incautan%20OR%20decomisan%20OR... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Asat.gob.gt%20%28incautan%20OR%20decomisan%29%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Asat.gob.gt%20when%3A7d&hl=es-419&gl=MX&ceid=MX... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gob.bo%20%28incautan%20OR%20decomisan%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gob.bo%20%28incautan%20OR%20decomisan%2... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduana.gob.bo%20when%3A7d&hl=es-419&gl=MX&ceid... HTTPError
+   Official websites (162 searched): 0 headlines
+      no headlines from 162 site(s): cbp.gov, dea.gov, justice.gov, ice.gov, uscg.mil, gov.uk, afp.gov.au, abf.gov.au, europol.europa.eu, unodc.org, wcoomd.org, interpol.int, sars.gov.za, saps.gov.za, ndlea.gov.ng, nacoc.gov.gh, pib.gov.in, pdea.gov.ph, cnb.gov.sg, douane.gouv.fr, zoll.de, politie.nl, om.nl, fiod.nl, kmar.nl, belastingdienst.nl, politie.be, financien.belgium.be, federaalparket.be, bmi.gv.at, bmf.gv.at, politi.dk, skat.dk, politsei.ee, emta.ee, customs.gov.mn, tollur.is, logreglan.is, toll.no, politiet.no, financnasprava.sk, minv.sk, tullverket.se, polisen.se, ecc.gov.et, guardiacivil.es, agenciatributaria.es, policia.gov.co, aduana.gob.ec, gob.pe, gob.mx, gov.br, fbi.gov, atf.gov, fws.gov, cbsa-asfc.gc.ca, rcmp.ca, nationalcrimeagency.gov.uk, police.uk, revenue.ie, garda.ie, police.nsw.gov.au, police.vic.gov.au, police.qld.gov.au, customs.govt.nz, police.govt.nz, frontex.europa.eu, anti-fraud.ec.europa.eu, eppo.europa.eu, eurojust.europa.eu, maoc.eu, gdf.gov.it, carabinieri.it, poliziadistato.it, adm.gov.it, policiajudiciaria.pt, gnr.pt, interieur.gouv.fr, bka.de, bundespolizei.de, presseportal.de, bazg.admin.ch, fedpol.admin.ch, policja.pl, strazgraniczna.pl, celnisprava.gov.cz, policie.gov.cz, politiaromana.ro, politiadefrontiera.ro, customs.bg, mvr.bg, carina.gov.hr, mup.gov.hr, policija.si, police.hu, nav.gov.hu, lrmuitine.lt, vid.gov.lv, tulli.fi, poliisi.fi, astynomia.gr, aade.gr, police.gov.cy, police.public.lu, carina.rs, mup.gov.rs, egm.gov.tr, jandarma.gov.tr, ticaret.gov.tr, customs.gov.ua, npu.gov.ua, customs.gov.ru, customs.gov.hk, police.gov.hk, customs.go.jp, npa.go.jp, customs.go.kr, customs.gov.cn, web.customs.gov.tw, customs.go.th, oncb.go.th, beacukai.go.id, bnn.go.id, customs.gov.my, rmp.gov.my, customs.gov.vn, customs.gov.ph, dri.nic.in, cbic.gov.in, anf.gov.pk, dnc.gov.bd, police.lk, kra.go.ke, dci.go.ke, tra.go.tz, ura.go.ug, zimra.co.zw, namra.org.na, mra.mw, customs.gov.ng, gra.gov.gh, douanes.sn, douane.gov.ma, zatca.gov.sa, moi.gov.sa, dubaicustoms.gov.ae, dubaipolice.gov.ae, moi.gov.kw, customs.gov.om, customs.gov.jo, police.gov.il, argentina.gob.ar, aduana.cl, pdichile.cl, aduana.gov.py, senad.gov.py, aduanas.gub.uy, aduana.gob.do, dncd.gob.do, ana.gob.pa, sat.gob.gt, aduana.gob.bo
+   ! https://news.google.com/rss/search?q=drug%20seizure%20when%3A2d&hl=en-US&gl=US&ceid=US:en... HTTPError
+   ! https://news.google.com/rss/search?q=cocaine%20seized%20when%3A2d&hl=en-US&gl=US&ceid=US:e... HTTPError
+   ! https://news.google.com/rss/search?q=heroin%20seized%20when%3A2d&hl=en-US&gl=US&ceid=US:en... HTTPError
    ! https://news.google.com/rss/search?q=methamphetamine%20seized%20when%3A2d&hl=en-US&gl=US&c... HTTPError
+   ! https://news.google.com/rss/search?q=cannabis%20seized%20customs%20when%3A2d&hl=en-US&gl=U... HTTPError
+   ! https://news.google.com/rss/search?q=captagon%20seized%20when%3A2d&hl=en-US&gl=US&ceid=US:... HTTPError
    ! https://news.google.com/rss/search?q=fentanyl%20seized%20when%3A2d&hl=en-US&gl=US&ceid=US:... HTTPError
+   ! https://news.google.com/rss/search?q=MDMA%20ecstasy%20seized%20when%3A2d&hl=en-US&gl=US&ce... HTTPError
+   ! https://news.google.com/rss/search?q=cigarettes%20seized%20customs%20when%3A2d&hl=en-US&gl... HTTPError
+   ! https://news.google.com/rss/search?q=drugs%20seized%20container%20port%20when%3A2d&hl=en-U... HTTPError
+   ! https://news.google.com/rss/search?q=drugs%20seized%20airport%20when%3A2d&hl=en-US&gl=US&c... HTTPError
+   ! https://news.google.com/rss/search?q=precursor%20chemicals%20seized%20when%3A2d&hl=en-US&g... HTTPError
+   ! https://news.google.com/rss/search?q=clandestine%20drug%20lab%20chemicals%20seized%20when%... HTTPError
+   ! https://news.google.com/rss/search?q=hazardous%20chemicals%20seized%20customs%20when%3A2d&... HTTPError
+   ! https://news.google.com/rss/search?q=toxic%20chemicals%20smuggling%20seized%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=ozone-depleting%20refrigerant%20gas%20smuggling%20sei... HTTPError
+   ! https://news.google.com/rss/search?q=HFC%20refrigerants%20seized%20customs%20when%3A2d&hl=... HTTPError
+   ! https://news.google.com/rss/search?q=illegal%20pesticides%20seized%20when%3A2d&hl=en-US&gl... HTTPError
+   ! https://news.google.com/rss/search?q=counterfeit%20pesticides%20seized%20when%3A2d&hl=en-U... HTTPError
+   ! https://news.google.com/rss/search?q=mercury%20smuggling%20seized%20when%3A2d&hl=en-US&gl=... HTTPError
+   ! https://news.google.com/rss/search?q=ammonium%20nitrate%20seized%20when%3A2d&hl=en-US&gl=U... HTTPError
+   ! https://news.google.com/rss/search?q=hazardous%20waste%20shipment%20seized%20when%3A2d&hl=... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20vehicles%20recovered%20smuggling%20when%3A2d... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20cars%20seized%20border%20when%3A2d&hl=en-US&... HTTPError
+   ! https://news.google.com/rss/search?q=CITES%20protected%20timber%20seized%20when%3A2d&hl=en... HTTPError
+   ! https://news.google.com/rss/search?q=rosewood%20seized%20trafficking%20when%3A2d&hl=en-US&... HTTPError
+   ! https://news.google.com/rss/search?q=red%20sanders%20seized%20smuggling%20when%3A2d&hl=en-... HTTPError
+   ! https://news.google.com/rss/search?q=kosso%20timber%20seized%20when%3A2d&hl=en-US&gl=US&ce... HTTPError
+   ! https://news.google.com/rss/search?q=mukula%20logs%20seized%20when%3A2d&hl=en-US&gl=US&cei... HTTPError
+   ! https://news.google.com/rss/search?q=CITES%20timber%20seized%20port%20when%3A2d&hl=en-US&g... HTTPError
+   ! https://news.google.com/rss/search?q=elephant%20ivory%20seized%20when%3A2d&hl=en-US&gl=US&... HTTPError
+   ! https://news.google.com/rss/search?q=ivory%20tusks%20seized%20customs%20when%3A2d&hl=en-US... HTTPError
+   ! https://news.google.com/rss/search?q=rhino%20horn%20seized%20when%3A2d&hl=en-US&gl=US&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=pangolin%20scales%20seized%20when%3A2d&hl=en-US&gl=US... HTTPError
+   ! https://news.google.com/rss/search?q=wildlife%20trafficking%20seized%20when%3A2d&hl=en-US&... HTTPError
+   ! https://news.google.com/rss/search?q=CITES%20protected%20species%20seized%20when%3A2d&hl=e... HTTPError
+   ! https://news.google.com/rss/search?q=live%20reptiles%20smuggling%20seized%20when%3A2d&hl=e... HTTPError
+   ! https://news.google.com/rss/search?q=protected%20birds%20smuggling%20seized%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=shark%20fins%20seized%20when%3A2d&hl=en-US&gl=US&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=glass%20eels%20trafficking%20seized%20when%3A2d&hl=en... HTTPError
+   ! https://news.google.com/rss/search?q=tiger%20skin%20bones%20seized%20when%3A2d&hl=en-US&gl... HTTPError
+   ! https://news.google.com/rss/search?q=exotic%20animals%20smuggling%20airport%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=illegal%20firearms%20seized%20when%3A2d&hl=en-US&gl=U... HTTPError
    ! https://news.google.com/rss/search?q=weapons%20cache%20seized%20when%3A2d&hl=en-US&gl=US&c... HTTPError
-   ! https://news.google.com/rss/search?q=mukula%20logs%20seized%20when%3A2d&hl=en-IN&gl=IN&cei... HTTPError
-   ! https://news.google.com/rss/search?q=incautan%20marihuana%20when%3A2d&hl=es-419&gl=MX&ceid... HTTPError
-      edition MX/es: 96 headlines
-      edition ES/es: 109 headlines
-      edition CO/es: 114 headlines
-      edition FR/fr: 63 headlines
-      edition BR/pt: 171 headlines
-      edition PT/pt: 160 headlines
-      edition SA/ar: 246 headlines
-      edition EG/ar: 247 headlines
-      edition AE/ar: 248 headlines
-      edition TR/tr: 336 headlines
-      edition RU/ru: 178 headlines
-   ! https://news.google.com/rss/search?q=%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%B1%D0%B0%D0%B... HTTPError
-      edition UA/ru: 174 headlines
-      edition CN/zh: 22 headlines
-      edition HK/zh: 29 headlines
-      edition TW/zh: 29 headlines
-      edition IN/hi: 301 headlines
-      edition VN/vi: 217 headlines
-   ! https://news.google.com/rss/search?q=synthetische%20drugs%20in%20beslag%20genomen%20when%3... HTTPError
-      edition NL/nl: 123 headlines
-      edition BE/nl: 130 headlines
-      edition AT/de: 34 headlines
-      edition DK/da: 5 headlines
-      edition EE/et: 0 headlines
-      edition ET/am: 0 headlines
-      edition IS/is: 0 headlines
-      edition MN/mn: 0 headlines
-      edition NO/no: 0 headlines
-      edition SK/sk: 2 headlines
-   ! https://news.google.com/rss/search?q=narkotika%20beslag%20tullen%20when%3A2d&hl=sv&gl=SE&c... HTTPError
-      edition SE/sv: 5 headlines
-   Google News: 6202 headlines
-   ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28cocaine%20OR%20heroin%20OR%20metha... ReadTimeout
-   ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28precursor%20chemicals%20OR%20cland... ReadTimeout
-   ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28%22hazardous%20chemicals%22%20OR%2... ReadTimeout
-   ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28mercury%29%20%28smuggling%20OR%20s... ReadTimeout
-   ! GDELT failed 4 times in a row; skipping GDELT for the rest of this run
-      GDELT es: 0 headlines
-      GDELT fr: 0 headlines
-      GDELT pt: 0 headlines
-      GDELT ar: 0 headlines
-      GDELT tr: 0 headlines
-      GDELT ru: 0 headlines
-      GDELT zh: 0 headlines
-      GDELT hi: 0 headlines
-      GDELT vi: 0 headlines
-      GDELT nl: 0 headlines
-      GDELT de: 0 headlines
-      GDELT da: 0 headlines
-      GDELT et: 0 headlines
-      GDELT am: 0 headlines
-      GDELT is: 0 headlines
-      GDELT mn: 0 headlines
-      GDELT no: 0 headlines
-      GDELT sk: 0 headlines
-      GDELT sv: 0 headlines
-   GDELT: 0 headlines
-      1437 candidate headlines, 615 new
-   Further categories: 337 headlines
-      NER supplemented 2 article(s) (unrecognised place names logged to ner_places for review)
-      further categories: stored 17, of which 17 are reports
-[2/4] Reading articles...
-      link resolving stopped at its time limit after 471 of 614; the rest are read from headline + snippet
-      links resolved: 471 of 614
-   ! 4 links failed: Failed to fetch data attributes from Google News.
-      read in full: 381; headline + snippet only: 234
-      download problems: HTTPError x70, ConnectionError x6, ReadTimeout x5, TooManyRedirects x1
-[3/4] Extracting facts and storing...
-      NER supplemented 124 article(s) (unrecognised place names logged to ner_places for review)
-      stored 610, of which 490 are seizure reports
-[4/4] Analysing and building report...
-      attempted 150 older headline(s) that predate this feature (181 translated, 8 failed and kept as-is; last error: _via_google: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-      links resolved: 38 of 38
-      read in full: 39; headline + snippet only: 21
-      download problems: HTTPError x19
-      re-read 39 of 60 earlier headline-only report(s) in full
-Done. 23380 events in report, 415 alerts.
-Weekly bulletin written (/home/runner/work/Seizure-watch-/Seizure-watch-/docs/bulletin.html).
-Open: /home/runner/work/Seizure-watch-/Seizure-watch-/docs/index.html
-  [High  ] HIGH-RISK EVENT: Cannabis - Enugu (score 90)
-  [High  ] HIGH-RISK EVENT: Cannabis - California (score 70)
-  [High  ] HIGH-RISK EVENT: Methamphetamine - Tauranga (score 70)
-  [High  ] HIGH-RISK EVENT: Methamphetamine - Busan (score 70)
-  [High  ] HIGH-RISK EVENT: Cocaine - Paris (score 65)
-  [High  ] HIGH-RISK EVENT: Heroin/Opium - Delhi (score 65)
-  [High  ] HIGH-RISK EVENT: Methamphetamine - Sinaloa (score 65)
-  [High  ] HIGH-RISK EVENT: Cannabis - Athens (score 63)
-run_daily.py exit code: 0
+   ! https://news.google.com/rss/search?q=ammunition%20seized%20smuggling%20when%3A2d&hl=en-US&... HTTPError
+   ! https://news.google.com/rss/search?q=arms%20trafficking%20seized%20when%3A2d&hl=en-US&gl=U... HTTPError
+   ! https://news.google.com/rss/search?q=antiquities%20seized%20customs%20when%3A2d&hl=en-US&g... HTTPError
+   ! https://news.google.com/rss/search?q=looted%20artefacts%20seized%20when%3A2d&hl=en-US&gl=U... HTTPError
+   ! https://news.google.com/rss/search?q=cultural%20property%20trafficking%20seized%20when%3A2... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20idols%20recovered%20when%3A2d&hl=en-US&gl=US... HTTPError
+   ! https://news.google.com/rss/search?q=ancient%20coins%20seized%20smuggling%20when%3A2d&hl=e... HTTPError
+   ! https://news.google.com/rss/search?q=archaeological%20artifacts%20smuggling%20seized%20whe... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20paintings%20recovered%20police%20when%3A2d&h... HTTPError
+   ! https://news.google.com/rss/search?q=dinosaur%20fossils%20smuggling%20seized%20when%3A2d&h... HTTPError
+   ! https://news.google.com/rss/search?q=drug%20seizure%20when%3A2d&hl=en-GB&gl=GB&ceid=GB:en... HTTPError
+   ! https://news.google.com/rss/search?q=cocaine%20seized%20when%3A2d&hl=en-GB&gl=GB&ceid=GB:e... HTTPError
+   ! https://news.google.com/rss/search?q=heroin%20seized%20when%3A2d&hl=en-GB&gl=GB&ceid=GB:en... HTTPError
+   ! https://news.google.com/rss/search?q=methamphetamine%20seized%20when%3A2d&hl=en-GB&gl=GB&c... HTTPError
+   ! https://news.google.com/rss/search?q=cannabis%20seized%20customs%20when%3A2d&hl=en-GB&gl=G... HTTPError
+   ! https://news.google.com/rss/search?q=captagon%20seized%20when%3A2d&hl=en-GB&gl=GB&ceid=GB:... HTTPError
+   ! https://news.google.com/rss/search?q=fentanyl%20seized%20when%3A2d&hl=en-GB&gl=GB&ceid=GB:... HTTPError
+   ! https://news.google.com/rss/search?q=MDMA%20ecstasy%20seized%20when%3A2d&hl=en-GB&gl=GB&ce... HTTPError
+   ! https://news.google.com/rss/search?q=cigarettes%20seized%20customs%20when%3A2d&hl=en-GB&gl... HTTPError
+   ! https://news.google.com/rss/search?q=drugs%20seized%20container%20port%20when%3A2d&hl=en-G... HTTPError
+   ! https://news.google.com/rss/search?q=drugs%20seized%20airport%20when%3A2d&hl=en-GB&gl=GB&c... HTTPError
+   ! https://news.google.com/rss/search?q=precursor%20chemicals%20seized%20when%3A2d&hl=en-GB&g... HTTPError
+   ! https://news.google.com/rss/search?q=clandestine%20drug%20lab%20chemicals%20seized%20when%... HTTPError
+   ! https://news.google.com/rss/search?q=hazardous%20chemicals%20seized%20customs%20when%3A2d&... HTTPError
+   ! https://news.google.com/rss/search?q=toxic%20chemicals%20smuggling%20seized%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=ozone-depleting%20refrigerant%20gas%20smuggling%20sei... HTTPError
+   ! https://news.google.com/rss/search?q=HFC%20refrigerants%20seized%20customs%20when%3A2d&hl=... HTTPError
+   ! https://news.google.com/rss/search?q=illegal%20pesticides%20seized%20when%3A2d&hl=en-GB&gl... HTTPError
+   ! https://news.google.com/rss/search?q=counterfeit%20pesticides%20seized%20when%3A2d&hl=en-G... HTTPError
+   ! https://news.google.com/rss/search?q=mercury%20smuggling%20seized%20when%3A2d&hl=en-GB&gl=... HTTPError
+   ! https://news.google.com/rss/search?q=ammonium%20nitrate%20seized%20when%3A2d&hl=en-GB&gl=G... HTTPError
+   ! https://news.google.com/rss/search?q=hazardous%20waste%20shipment%20seized%20when%3A2d&hl=... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20vehicles%20recovered%20smuggling%20when%3A2d... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20cars%20seized%20border%20when%3A2d&hl=en-GB&... HTTPError
+   ! https://news.google.com/rss/search?q=CITES%20protected%20timber%20seized%20when%3A2d&hl=en... HTTPError
+   ! https://news.google.com/rss/search?q=rosewood%20seized%20trafficking%20when%3A2d&hl=en-GB&... HTTPError
+   ! https://news.google.com/rss/search?q=red%20sanders%20seized%20smuggling%20when%3A2d&hl=en-... HTTPError
+   ! https://news.google.com/rss/search?q=kosso%20timber%20seized%20when%3A2d&hl=en-GB&gl=GB&ce... HTTPError
+   ! https://news.google.com/rss/search?q=mukula%20logs%20seized%20when%3A2d&hl=en-GB&gl=GB&cei... HTTPError
+   ! https://news.google.com/rss/search?q=CITES%20timber%20seized%20port%20when%3A2d&hl=en-GB&g... HTTPError
+   ! https://news.google.com/rss/search?q=elephant%20ivory%20seized%20when%3A2d&hl=en-GB&gl=GB&... HTTPError
+   ! https://news.google.com/rss/search?q=ivory%20tusks%20seized%20customs%20when%3A2d&hl=en-GB... HTTPError
+   ! https://news.google.com/rss/search?q=rhino%20horn%20seized%20when%3A2d&hl=en-GB&gl=GB&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=pangolin%20scales%20seized%20when%3A2d&hl=en-GB&gl=GB... HTTPError
+   ! https://news.google.com/rss/search?q=wildlife%20trafficking%20seized%20when%3A2d&hl=en-GB&... HTTPError
+   ! https://news.google.com/rss/search?q=CITES%20protected%20species%20seized%20when%3A2d&hl=e... HTTPError
+   ! https://news.google.com/rss/search?q=live%20reptiles%20smuggling%20seized%20when%3A2d&hl=e... HTTPError
+   ! https://news.google.com/rss/search?q=protected%20birds%20smuggling%20seized%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=shark%20fins%20seized%20when%3A2d&hl=en-GB&gl=GB&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=glass%20eels%20trafficking%20seized%20when%3A2d&hl=en... HTTPError
+   ! https://news.google.com/rss/search?q=tiger%20skin%20bones%20seized%20when%3A2d&hl=en-GB&gl... HTTPError
+   ! https://news.google.com/rss/search?q=exotic%20animals%20smuggling%20airport%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=illegal%20firearms%20seized%20when%3A2d&hl=en-GB&gl=G... HTTPError
+   ! https://news.google.com/rss/search?q=weapons%20cache%20seized%20when%3A2d&hl=en-GB&gl=GB&c... HTTPError
+   ! https://news.google.com/rss/search?q=ammunition%20seized%20smuggling%20when%3A2d&hl=en-GB&... HTTPError
+   ! https://news.google.com/rss/search?q=arms%20trafficking%20seized%20when%3A2d&hl=en-GB&gl=G... HTTPError
+   ! https://news.google.com/rss/search?q=antiquities%20seized%20customs%20when%3A2d&hl=en-GB&g... HTTPError
+   ! https://news.google.com/rss/search?q=looted%20artefacts%20seized%20when%3A2d&hl=en-GB&gl=G... HTTPError
+   ! https://news.google.com/rss/search?q=cultural%20property%20trafficking%20seized%20when%3A2... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20idols%20recovered%20when%3A2d&hl=en-GB&gl=GB... HTTPError
+   ! https://news.google.com/rss/search?q=ancient%20coins%20seized%20smuggling%20when%3A2d&hl=e... HTTPError
+   ! https://news.google.com/rss/search?q=archaeological%20artifacts%20smuggling%20seized%20whe... HTTPError
+   ! https://news.google.com/rss/search?q=stolen%20paintings%20recovered%20police%20when%3A2d&h... HTTPError
+   ! https://news.google.com/rss/search?q=dinosaur%20fossils%20smuggling%20seized%20when%3A2d&h... HTTPError
+   ! https://news.google.com/rss/search?q=drug%20seizure%20when%3A2d&hl=en-AU&gl=AU&ceid=AU:en... HTTPError
+   ! https://news.google.com/rss/search?q=cocaine%20seized%20when%3A2d&hl=en-AU&gl=AU&ceid=AU:e... HTTPError
+   ! https://news.google.com/rss/search?q=heroin%20seized%20when%3A2d&hl=en-AU&gl=AU&ceid=AU:en... HTTPError
