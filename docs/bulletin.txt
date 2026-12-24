@@ -1,15 +1,15 @@
-SEIZURE WATCH - weekly bulletin, 17 Dec - 23 Dec 2026
+SEIZURE WATCH - weekly bulletin, 18 Dec - 24 Dec 2026
 
-1898 seizure reports this week (previous week 2025); 86 high risk; 719.7 t reported.
-Main drugs: Cocaine (457), Cannabis (389), NSA (186)
-Main countries: India (260), Brazil (243), United States (214), Turkey (138)
+1792 seizure reports this week (previous week 2079); 79 high risk; 640.6 t reported.
+Main drugs: Cocaine (433), Cannabis (399), NSA (164)
+Main countries: India (267), Brazil (236), United States (199), Turkey (125)
 
 NEW AND SURGING CORRIDORS
 - Lebanon -> Syria: SURGING (14 this period, 6 before; mainly NSA)
-- Brazil -> South Africa: SURGING (11 this period, 2 before; mainly Cocaine)
+- Brazil -> South Africa: SURGING (11 this period, 1 before; mainly Cocaine)
 - China -> United States: SURGING (9 this period, 4 before; mainly Methamphetamine)
 - China -> Mexico: NEW (9 this period, 0 before; mainly Methamphetamine)
-- India -> United States: SURGING (7 this period, 1 before; mainly Firearms)
+- Canada -> United Kingdom: SURGING (8 this period, 4 before; mainly Cocaine)
 - United States -> United Kingdom: SURGING (7 this period, 0 before; mainly Cannabis)
 
 UNUSUAL EVENTS (highest risk first)
@@ -19,15 +19,15 @@ UNUSUAL EVENTS (highest risk first)
   https://www.rediff.com/news/report/north-east-is-indias-drug-trafficking-corridor/20261222.htm
 - [High 85] 21 Dec | Cocaine | 2.5 t | Puerto Limon | United Arab Emirates -> Costa Rica | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel
   https://www.elheraldo.co/mundo/2026/12/21/incautan-en-espana-25-toneladas-de-cocaina-procedente-de-sudamerica-un-colombiano-fue-arrestado/
-- [High 85] 17 Dec | Methamphetamine | 817 kg | Auckland | Thailand -> New Zealand | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: steel; cosmetics
-  https://www.nzherald.co.nz/nz/police-and-customs-investigation-operation-stella-seizes-nearly-782kg-of-methamphetamine-in-biggest-new-zealand-bust/WP2RDFIEIFE5TGBZ7SZY4GWZSI/
 - [High 85] 22 Dec | Cocaine | Puerto Limon | Colombia -> United States | Container structure / false compartment; Legitimate cargo (food/produce) | cargo: pineapple
   https://www.latintimes.com/costa-rica-record-drug-seizures-europe-route-603264
 - [High 83] 21 Dec | Methamphetamine | 188 kg | Johannesburg | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: vehicle parts | vessel: Consignment
   https://www.sars.gov.za/latest-news/media-release-sars-strikes-again-with-r56-4-million-in-suspected-crystal-meth-intercepted-in-188kg-cargo-consignment-destined-for-nigeria/
+- [High 80] 18 Dec | Cocaine | 1.4 t | Johannesburg | Brazil -> South Africa | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: toys
+  https://www.moroccoworldnews.com/2026/12/352200/morocco-joins-global-effort-to-disrupt-drug-trafficking-through-airports/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (387), Legitimate cargo (food/produce) (153), Postal / parcel (108)
-Cover cargo named: cocoa (14), meat (11), sugar (9), machinery (9), furniture (8)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (375), Legitimate cargo (food/produce) (143), Postal / parcel (104)
+Cover cargo named: cocoa (13), meat (12), timber (8), fruit (7), machinery (7)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
