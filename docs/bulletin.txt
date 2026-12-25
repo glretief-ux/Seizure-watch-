@@ -1,20 +1,22 @@
-SEIZURE WATCH - weekly bulletin, 18 Dec - 24 Dec 2026
+SEIZURE WATCH - weekly bulletin, 19 Dec - 25 Dec 2026
 
-1792 seizure reports this week (previous week 2079); 79 high risk; 640.6 t reported.
-Main drugs: Cocaine (433), Cannabis (399), NSA (164)
-Main countries: India (267), Brazil (236), United States (199), Turkey (125)
+1688 seizure reports this week (previous week 2105); 63 high risk; 640.1 t reported.
+Main drugs: Cannabis (397), Cocaine (396), NSA (149)
+Main countries: India (259), Brazil (239), United States (186), Turkey (127)
 
 NEW AND SURGING CORRIDORS
-- Lebanon -> Syria: SURGING (14 this period, 6 before; mainly NSA)
-- Brazil -> South Africa: SURGING (11 this period, 1 before; mainly Cocaine)
+- Brazil -> South Africa: SURGING (10 this period, 1 before; mainly Cocaine)
 - China -> United States: SURGING (9 this period, 4 before; mainly Methamphetamine)
-- China -> Mexico: NEW (9 this period, 0 before; mainly Methamphetamine)
+- China -> Mexico: SURGING (8 this period, 1 before; mainly Methamphetamine)
 - Canada -> United Kingdom: SURGING (8 this period, 4 before; mainly Cocaine)
 - United States -> United Kingdom: SURGING (7 this period, 0 before; mainly Cannabis)
+- India -> Sri Lanka: SURGING (6 this period, 3 before; mainly Heroin/Opium)
 
 UNUSUAL EVENTS (highest risk first)
 - [High 90] 20 Dec | Cannabis | 3.4 t | Enugu | Ethiopia -> Laos | Body concealment; Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: cosmetics
   https://ndlea.gov.ng/blog/asia-bound-businessman-excretes-67-wraps-of-cocaine-at-enugu-airport
+- [High 90] 25 Dec | Methamphetamine | 615 kg | Mumbai | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods) | cargo: tiles & ceramics; chemicals
+  https://odishabytes.com/huge-quantities-of-meth-precursor-seized-by-dri-was-to-be-sent-to-australia-as-tile-adhesive/
 - [High 85] 22 Dec | Methamphetamine | 4.6 t | Shan State | India -> Myanmar | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel; Vehicle compartment
   https://www.rediff.com/news/report/north-east-is-indias-drug-trafficking-corridor/20261222.htm
 - [High 85] 21 Dec | Cocaine | 2.5 t | Puerto Limon | United Arab Emirates -> Costa Rica | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel
@@ -23,11 +25,9 @@ UNUSUAL EVENTS (highest risk first)
   https://www.latintimes.com/costa-rica-record-drug-seizures-europe-route-603264
 - [High 83] 21 Dec | Methamphetamine | 188 kg | Johannesburg | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: vehicle parts | vessel: Consignment
   https://www.sars.gov.za/latest-news/media-release-sars-strikes-again-with-r56-4-million-in-suspected-crystal-meth-intercepted-in-188kg-cargo-consignment-destined-for-nigeria/
-- [High 80] 18 Dec | Cocaine | 1.4 t | Johannesburg | Brazil -> South Africa | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: toys
-  https://www.moroccoworldnews.com/2026/12/352200/morocco-joins-global-effort-to-disrupt-drug-trafficking-through-airports/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (375), Legitimate cargo (food/produce) (143), Postal / parcel (104)
-Cover cargo named: cocoa (13), meat (12), timber (8), fruit (7), machinery (7)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (370), Legitimate cargo (food/produce) (143), Postal / parcel (87)
+Cover cargo named: cocoa (17), meat (9), machinery (8), tiles & ceramics (7), fish (6)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
