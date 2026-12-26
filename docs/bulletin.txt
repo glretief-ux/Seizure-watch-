@@ -1,16 +1,16 @@
-SEIZURE WATCH - weekly bulletin, 19 Dec - 25 Dec 2026
+SEIZURE WATCH - weekly bulletin, 20 Dec - 26 Dec 2026
 
-1688 seizure reports this week (previous week 2105); 63 high risk; 640.1 t reported.
-Main drugs: Cannabis (397), Cocaine (396), NSA (149)
-Main countries: India (259), Brazil (239), United States (186), Turkey (127)
+1613 seizure reports this week (previous week 2165); 62 high risk; 690.3 t reported.
+Main drugs: Cannabis (380), Cocaine (378), NSA (152)
+Main countries: India (245), Brazil (228), United States (170), Turkey (110)
 
 NEW AND SURGING CORRIDORS
+- Pakistan -> India: SURGING (22 this period, 11 before; mainly Heroin/Opium)
 - Brazil -> South Africa: SURGING (10 this period, 1 before; mainly Cocaine)
 - China -> United States: SURGING (9 this period, 4 before; mainly Methamphetamine)
 - China -> Mexico: SURGING (8 this period, 1 before; mainly Methamphetamine)
-- Canada -> United Kingdom: SURGING (8 this period, 4 before; mainly Cocaine)
-- United States -> United Kingdom: SURGING (7 this period, 0 before; mainly Cannabis)
-- India -> Sri Lanka: SURGING (6 this period, 3 before; mainly Heroin/Opium)
+- Canada -> United Kingdom: SURGING (8 this period, 3 before; mainly Cocaine)
+- India -> United States: SURGING (7 this period, 1 before; mainly NSA)
 
 UNUSUAL EVENTS (highest risk first)
 - [High 90] 20 Dec | Cannabis | 3.4 t | Enugu | Ethiopia -> Laos | Body concealment; Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods; Postal / parcel | cargo: cosmetics
@@ -26,8 +26,8 @@ UNUSUAL EVENTS (highest risk first)
 - [High 83] 21 Dec | Methamphetamine | 188 kg | Johannesburg | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: vehicle parts | vessel: Consignment
   https://www.sars.gov.za/latest-news/media-release-sars-strikes-again-with-r56-4-million-in-suspected-crystal-meth-intercepted-in-188kg-cargo-consignment-destined-for-nigeria/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (370), Legitimate cargo (food/produce) (143), Postal / parcel (87)
-Cover cargo named: cocoa (17), meat (9), machinery (8), tiles & ceramics (7), fish (6)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (376), Legitimate cargo (food/produce) (155), Postal / parcel (100)
+Cover cargo named: cocoa (20), toys (10), fish (9), machinery (9), tiles & ceramics (8)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
