@@ -1,33 +1,33 @@
-SEIZURE WATCH - weekly bulletin, 21 Dec - 27 Dec 2026
+SEIZURE WATCH - weekly bulletin, 22 Dec - 28 Dec 2026
 
-1687 seizure reports this week (previous week 2136); 67 high risk; 725.2 t reported.
-Main drugs: Cannabis (422), Cocaine (381), NSA (165)
-Main countries: India (259), Brazil (236), United States (170), Turkey (123)
+1724 seizure reports this week (previous week 2127); 69 high risk; 749.7 t reported.
+Main drugs: Cannabis (452), Cocaine (371), NSA (173)
+Main countries: India (264), Brazil (247), United States (156), Turkey (139)
 
 NEW AND SURGING CORRIDORS
-- Brazil -> South Africa: SURGING (10 this period, 1 before; mainly Cocaine)
+- Pakistan -> India: SURGING (23 this period, 10 before; mainly Heroin/Opium)
 - China -> United States: SURGING (9 this period, 4 before; mainly Methamphetamine)
+- Brazil -> South Africa: SURGING (9 this period, 2 before; mainly Cocaine)
 - United States -> Canada: SURGING (9 this period, 4 before; mainly Cocaine)
 - China -> Mexico: SURGING (8 this period, 1 before; mainly Methamphetamine)
 - Canada -> United Kingdom: SURGING (8 this period, 3 before; mainly Cocaine)
-- United States -> United Kingdom: SURGING (7 this period, 0 before; mainly Cannabis)
 
 UNUSUAL EVENTS (highest risk first)
+- [High 100] 27 Dec | Cocaine | 4.6 t | Tauranga | Chile -> Peru -> New Zealand | Legitimate cargo (industrial/goods); Postal / parcel; Vessel hull / underwater
+  https://b2bnews.co.nz/news/cartels-exploit-nz-supply-chains-as-drug-seizures-soar/
+- [High 90] 24 Dec | Cocaine | 1.2 t | Mexico | United States -> Mexico | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel; Vessel hull / underwater | vessel: Chiapas
+  https://www.vietnam.vn/ar/mexico-thu-giu-1-2-tan-chat-nghi-la-cocaine-tren-thai-binh-duong
 - [High 90] 25 Dec | Methamphetamine | 615 kg | Mumbai | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods) | cargo: tiles & ceramics; chemicals
   https://odishabytes.com/huge-quantities-of-meth-precursor-seized-by-dri-was-to-be-sent-to-australia-as-tile-adhesive/
 - [High 85] 22 Dec | Methamphetamine | 4.6 t | Shan State | India -> Myanmar | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Postal / parcel; Vehicle compartment
   https://www.rediff.com/news/report/north-east-is-indias-drug-trafficking-corridor/20261222.htm
-- [High 85] 21 Dec | Cocaine | 2.5 t | Puerto Limon | United Arab Emirates -> Costa Rica | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Postal / parcel
-  https://www.elheraldo.co/mundo/2026/12/21/incautan-en-espana-25-toneladas-de-cocaina-procedente-de-sudamerica-un-colombiano-fue-arrestado/
+- [High 85] 28 Dec | Cocaine | 721 kg | San Juan | Costa Rica -> Guatemala | Hidden compartment (unspecified); Legitimate cargo (food/produce)
+  https://nuevaya.com.ni/sucesos/nicaragua-incauta-mas-de-media-tonelada-de-cocaina-procedente-de-costa-rica/
 - [High 85] 22 Dec | Cocaine | Puerto Limon | Colombia -> United States | Container structure / false compartment; Legitimate cargo (food/produce) | cargo: pineapple
   https://www.latintimes.com/costa-rica-record-drug-seizures-europe-route-603264
-- [High 83] 21 Dec | Methamphetamine | 188 kg | Johannesburg | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: vehicle parts | vessel: Consignment
-  https://www.sars.gov.za/latest-news/media-release-sars-strikes-again-with-r56-4-million-in-suspected-crystal-meth-intercepted-in-188kg-cargo-consignment-destined-for-nigeria/
-- [High 75] 22 Dec | Cocaine | 2.0 t | Quito | Legitimate cargo (food/produce); Vessel hull / underwater
-  https://www.latimes.com/world-nation/story/2026-12-22/ecuador-seizes-fishing-boat-with-tons-of-cocaine-off-galapagos-islands
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (394), Legitimate cargo (food/produce) (164), Postal / parcel (104)
-Cover cargo named: cocoa (21), toys (14), fish (13), machinery (10), aluminium (7)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (424), Legitimate cargo (food/produce) (196), Postal / parcel (102)
+Cover cargo named: cocoa (24), fish (19), toys (13), machinery (11), steel (7)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
