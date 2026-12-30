@@ -1,16 +1,16 @@
-SEIZURE WATCH - weekly bulletin, 23 Dec - 29 Dec 2026
+SEIZURE WATCH - weekly bulletin, 24 Dec - 30 Dec 2026
 
-1685 seizure reports this week (previous week 2064); 69 high risk; 709.0 t reported.
-Main drugs: Cannabis (428), Cocaine (351), NSA (171)
-Main countries: India (263), Brazil (241), Turkey (152), United States (148)
+1677 seizure reports this week (previous week 2065); 66 high risk; 645.0 t reported.
+Main drugs: Cannabis (427), Cocaine (326), NSA (184)
+Main countries: India (264), Brazil (192), Turkey (192), United States (144)
 
 NEW AND SURGING CORRIDORS
 - Pakistan -> India: SURGING (24 this period, 10 before; mainly Heroin/Opium)
-- Myanmar -> India: SURGING (14 this period, 6 before; mainly Methamphetamine)
+- Myanmar -> India: SURGING (15 this period, 6 before; mainly Methamphetamine)
 - China -> United States: SURGING (9 this period, 4 before; mainly Methamphetamine)
 - Brazil -> South Africa: SURGING (9 this period, 2 before; mainly Cocaine)
-- United States -> Canada: SURGING (9 this period, 4 before; mainly Cocaine)
 - China -> Mexico: SURGING (8 this period, 1 before; mainly Methamphetamine)
+- Canada -> United Kingdom: SURGING (8 this period, 1 before; mainly Cocaine)
 
 UNUSUAL EVENTS (highest risk first)
 - [High 100] 27 Dec | Cocaine | 4.6 t | Tauranga | Chile -> Peru -> New Zealand | Legitimate cargo (industrial/goods); Postal / parcel; Vessel hull / underwater
@@ -21,13 +21,13 @@ UNUSUAL EVENTS (highest risk first)
   https://odishabytes.com/huge-quantities-of-meth-precursor-seized-by-dri-was-to-be-sent-to-australia-as-tile-adhesive/
 - [High 85] 28 Dec | Cocaine | 721 kg | San Juan | Costa Rica -> Guatemala | Hidden compartment (unspecified); Legitimate cargo (food/produce)
   https://nuevaya.com.ni/sucesos/nicaragua-incauta-mas-de-media-tonelada-de-cocaina-procedente-de-costa-rica/
-- [High 75] 23 Dec | NSA | 48 kg | Seoul | United Kingdom -> South Korea | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods | cargo: tiles & ceramics
-  https://www.mk.co.kr/en/society/12241320
-- [High 75] 27 Dec | Cocaine | 21 kg | Lagos | Qatar -> South Africa | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods); Luggage / passenger goods; Vehicle compartment | cargo: fish
-  https://von.gov.ng/ndlea-seizes-cocaine-opioids-cannabis-in-nationwide-operations/
+- [High 80] 29 Dec | Reptiles and turtles | 1,207 animals | Paris | Madagascar -> Hong Kong | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods
+  https://www.nicematin.com/societe/c-est-un-trafic-qui-est-en-expansion-28-geckos-caches-dans-des-chaussettes-a-orly-23-perroquets-saisis-a-calais-les-douanes-face-au-trafic-d-especes-sauvages-10783524
+- [High 75] 25 Dec | NSA | 659 kg | Maharashtra | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods) | cargo: tiles & ceramics
+  https://www.lokmattimes.com/mumbai/drug-bust-dri-recovers-615-kg-of-pseudoephedrineephedrine-probes-suspected-hawala-transactions-a525/
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (413), Legitimate cargo (food/produce) (184), Postal / parcel (95)
-Cover cargo named: cocoa (20), fish (20), toys (13), machinery (11), tiles & ceramics (8)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (404), Legitimate cargo (food/produce) (174), Postal / parcel (80)
+Cover cargo named: fish (16), cocoa (16), toys (12), fruit (8), tiles & ceramics (6)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
