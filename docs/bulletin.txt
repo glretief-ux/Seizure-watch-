@@ -1,16 +1,16 @@
-SEIZURE WATCH - weekly bulletin, 26 Dec - 01 Jan 2027
+SEIZURE WATCH - weekly bulletin, 27 Dec - 02 Jan 2027
 
-1772 seizure reports this week (previous week 1801); 79 high risk; 692.1 t reported.
-Main drugs: Cannabis (407), Cocaine (378), NSA (204)
-Main countries: India (256), Brazil (213), United States (205), Turkey (194)
+1782 seizure reports this week (previous week 1706); 72 high risk; 701.6 t reported.
+Main drugs: Cannabis (399), Cocaine (397), NSA (201)
+Main countries: India (260), Brazil (227), United States (215), Turkey (199)
 
 NEW AND SURGING CORRIDORS
-- Myanmar -> India: SURGING (18 this period, 5 before; mainly Methamphetamine)
+- Myanmar -> India: SURGING (18 this period, 4 before; mainly Methamphetamine)
+- Thailand -> Hong Kong: SURGING (12 this period, 5 before; mainly Cannabis)
 - China -> United States: SURGING (9 this period, 4 before; mainly Methamphetamine)
 - Brazil -> South Africa: SURGING (9 this period, 3 before; mainly Cocaine)
 - China -> Mexico: SURGING (8 this period, 1 before; mainly Methamphetamine)
 - Canada -> United Kingdom: SURGING (8 this period, 1 before; mainly Cocaine)
-- India -> United States: SURGING (7 this period, 2 before; mainly NSA)
 
 UNUSUAL EVENTS (highest risk first)
 - [High 100] 27 Dec | Cocaine | 4.6 t | Tauranga | Chile -> Peru -> New Zealand | Legitimate cargo (industrial/goods); Postal / parcel; Vessel hull / underwater
@@ -19,15 +19,15 @@ UNUSUAL EVENTS (highest risk first)
   https://nuevaya.com.ni/sucesos/nicaragua-incauta-mas-de-media-tonelada-de-cocaina-procedente-de-costa-rica/
 - [High 80] 29 Dec | Reptiles and turtles | 1,207 animals | Paris | Madagascar -> Hong Kong | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods); Luggage / passenger goods
   https://www.nicematin.com/societe/c-est-un-trafic-qui-est-en-expansion-28-geckos-caches-dans-des-chaussettes-a-orly-23-perroquets-saisis-a-calais-les-douanes-face-au-trafic-d-especes-sauvages-10783524
+- [High 75] 30 Dec | NSA | 15.0 t | Syria | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods)
+  https://syrianobserver.com/news/syria-anti-narcotics-directorate-says-more-than-800000-captagon-pills-seized-in-eastern-daraa-countryside.html
 - [High 75] 01 Jan | Cocaine | 11.7 t | OR Tambo / Johannesburg | India -> Nigeria | Impregnation / liquid / disguised; Legitimate cargo (industrial/goods) | cargo: general goods
   https://iol.co.za/mercury/news/2027-01-01-r50m-medicine-bust-at-or-tambo-117-tons-of-unregistered-drugs-intercepted-before-entering-sa/
 - [High 75] 30 Dec | Cocaine | 1.0 t | Malaga | Colombia -> Spain | Impregnation / liquid / disguised; Legitimate cargo (food/produce); Legitimate cargo (industrial/goods) | cargo: banana; fruit
   https://web.guardiacivil.es/va/destacados/noticias/Aprehendidas-en-el-puerto-de-Malaga-1.029-kilos-de-cocaina-oculta-en-cajas-de-bananas-procedentes-de-Latinoamerica/
-- [High 75] 29 Dec | Cocaine | 183 kg | Le Havre | Morocco -> France | Legitimate cargo (food/produce); Legitimate cargo (industrial/goods)
-  https://actu.fr/normandie/le-havre_76351/cocaine-cannabis-un-important-trafic-international-de-drogue-passant-par-le-havre-et-marseille-demantele-a-rouen_65228846.html
 
-HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (406), Legitimate cargo (food/produce) (192), Postal / parcel (90)
-Cover cargo named: cocoa (20), fish (16), fruit (10), toys (6), banana (6)
+HOW IT WAS HIDDEN: Legitimate cargo (industrial/goods) (406), Legitimate cargo (food/produce) (202), Postal / parcel (83)
+Cover cargo named: cocoa (21), fish (14), fruit (12), banana (7), steel (5)
 
 Coverage: searching 20 languages (Amharic, Arabic, Danish, German, English, Spanish, Estonian, French, Hindi, Icelandic, Mongolian, Dutch, Norwegian, Portuguese, Russian, Slovak, Swedish, Turkish, Vietnamese, Chinese). 35 countries have no main language searched (e.g. Afghanistan, Albania, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina).
 Leads from open sources, not confirmed facts. Verify before acting.
