@@ -4,56 +4,76 @@
    RSS UK Border Force: 20 items
    ! https://ndlea.gov.ng/feed/... HTTPError
    RSS NDLEA Nigeria: 0 items
-   ! https://news.google.com/rss/search?q=site%3Alrmuitine.lt%20when%3A7d&hl=en-US&gl=US&ceid=U... HTTPError
-   ! https://news.google.com/rss/search?q=site%3Avid.gov.lv%20%28iz%C5%86%C4%93ma%20OR%20aiztur... HTTPError
-   ! https://news.google.com/rss/search?q=site%3Atulli.fi%20%28takavarikoi%20OR%20takavarikko%2... HTTPError
-   ! https://news.google.com/rss/search?q=site%3Atulli.fi%20when%3A7d&hl=en-US&gl=US&ceid=US:en... HTTPError
-   ! https://news.google.com/rss/search?q=site%3Aaade.gr%20%28%CE%BA%CE%B1%CF%84%CE%B1%CF%83%CF... HTTPError
-   ! https://news.google.com/rss/search?q=site%3Aweb.customs.gov.tw%20%28%E6%9F%A5%E8%8E%B7%20O... HTTPError
-   Official websites (162 searched): 4907 headlines
-      found only by a plain search (search words missed) for 37 site(s): pdea.gov.ph, om.nl, belastingdienst.nl, financien.belgium.be, emta.ee, customs.gov.mn, toll.no, financnasprava.sk, guardiacivil.es, agenciatributaria.es, aduana.gob.ec, adm.gov.it, bka.de, bundespolizei.de, bazg.admin.ch, politiadefrontiera.ro, mvr.bg, policija.si, police.hu, nav.gov.hu, vid.gov.lv, poliisi.fi, astynomia.gr, aade.gr, mup.gov.rs, customs.gov.ua, npu.gov.ua, customs.go.jp, customs.go.kr, customs.gov.my, customs.gov.vn, police.lk, douane.gov.ma, dubaipolice.gov.ae, customs.gov.om, customs.gov.jo, sat.gob.gt
-      no headlines from 37 site(s): nacoc.gov.gh, fiod.nl, kmar.nl, federaalparket.be, politi.dk, skat.dk, tollur.is, logreglan.is, ecc.gov.et, gdf.gov.it, carabinieri.it, poliziadistato.it, fedpol.admin.ch, strazgraniczna.pl, celnisprava.gov.cz, policie.gov.cz, politiaromana.ro, customs.bg, carina.gov.hr, mup.gov.hr, lrmuitine.lt, tulli.fi, police.gov.cy, carina.rs, npa.go.jp, web.customs.gov.tw, customs.go.th, oncb.go.th, beacukai.go.id, bnn.go.id, dnc.gov.bd, douanes.sn, police.gov.il, pdichile.cl, aduana.gov.py, senad.gov.py, aduana.gob.do
-   ! https://news.google.com/rss/search?q=hazardous%20chemicals%20seized%20customs%20when%3A2d&... HTTPError
-   ! https://news.google.com/rss/search?q=heroin%20seized%20when%3A2d&hl=en-AU&gl=AU&ceid=AU:en... HTTPError
-      edition MX/es: 78 headlines
-   ! https://news.google.com/rss/search?q=incautan%20productos%20qu%C3%ADmicos%20when%3A2d&hl=e... HTTPError
-   ! https://news.google.com/rss/search?q=incautan%20mercurio%20when%3A2d&hl=es&gl=ES&ceid=ES:e... HTTPError
-   ! https://news.google.com/rss/search?q=incautan%20armas%20de%20fuego%20when%3A2d&hl=es&gl=ES... HTTPError
-   ! https://news.google.com/rss/search?q=incautan%20arsenal%20when%3A2d&hl=es&gl=ES&ceid=ES:es... HTTPError
-      edition ES/es: 65 headlines
-      edition CO/es: 76 headlines
-   ! https://news.google.com/rss/search?q=saisie%20antiquit%C3%A9s%20trafic%20when%3A2d&hl=fr&g... HTTPError
-      edition FR/fr: 84 headlines
-   ! https://news.google.com/rss/search?q=apreendem%20maconha%20when%3A2d&hl=pt-BR&gl=BR&ceid=B... HTTPError
-      edition BR/pt: 166 headlines
-      edition PT/pt: 219 headlines
-      edition SA/ar: 303 headlines
-      edition EG/ar: 302 headlines
-      edition AE/ar: 304 headlines
-      edition TR/tr: 320 headlines
-      edition RU/ru: 190 headlines
-      edition UA/ru: 191 headlines
-      edition CN/zh: 24 headlines
-      edition HK/zh: 20 headlines
-      edition TW/zh: 21 headlines
-      edition IN/hi: 280 headlines
-   ! https://news.google.com/rss/search?q=thu%20gi%E1%BB%AF%20th%E1%BB%A7y%20ng%C3%A2n%20when%3... HTTPError
-   ! https://news.google.com/rss/search?q=thu%20gi%E1%BB%AF%20c%E1%BB%95%20v%E1%BA%ADt%20when%3... HTTPError
-      edition VN/vi: 183 headlines
-   ! https://news.google.com/rss/search?q=douane%20onderschept%20drugs%20container%20when%3A2d&... HTTPError
-   ! https://news.google.com/rss/search?q=beschermd%20hout%20CITES%20in%20beslag%20genomen%20wh... HTTPError
-      edition NL/nl: 91 headlines
-      edition BE/nl: 91 headlines
-      edition AT/de: 17 headlines
-      edition DK/da: 2 headlines
+   ! https://news.google.com/rss/search?q=site%3Atoll.no%20%28beslag%20OR%20beslaglagt%20OR%20s... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Afedpol.admin.ch%20when%3A7d&hl=de&gl=AT&ceid=A... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Apolicie.gov.cz%20when%3A7d&hl=en-US&gl=US&ceid... HTTPError
+   ! https://news.google.com/rss/search?q=site%3Aaduanas.gub.uy%20%28incautan%20OR%20decomisan%... HTTPError
+   Official websites (162 searched): 5076 headlines
+      found only by a plain search (search words missed) for 37 site(s): pdea.gov.ph, om.nl, belastingdienst.nl, financien.belgium.be, emta.ee, customs.gov.mn, toll.no, financnasprava.sk, ecc.gov.et, guardiacivil.es, agenciatributaria.es, aduana.gob.ec, adm.gov.it, bka.de, bundespolizei.de, bazg.admin.ch, politiadefrontiera.ro, mvr.bg, police.hu, nav.gov.hu, vid.gov.lv, tulli.fi, poliisi.fi, astynomia.gr, aade.gr, mup.gov.rs, customs.gov.ua, npu.gov.ua, customs.go.jp, customs.go.kr, customs.gov.my, customs.gov.vn, police.lk, customs.gov.om, customs.gov.jo, aduanas.gub.uy, sat.gob.gt
+      no headlines from 35 site(s): nacoc.gov.gh, fiod.nl, kmar.nl, federaalparket.be, politi.dk, skat.dk, tollur.is, logreglan.is, gdf.gov.it, carabinieri.it, fedpol.admin.ch, strazgraniczna.pl, celnisprava.gov.cz, policie.gov.cz, politiaromana.ro, customs.bg, carina.gov.hr, mup.gov.hr, policija.si, lrmuitine.lt, police.gov.cy, carina.rs, npa.go.jp, web.customs.gov.tw, customs.go.th, oncb.go.th, beacukai.go.id, bnn.go.id, dnc.gov.bd, douanes.sn, police.gov.il, pdichile.cl, aduana.gov.py, senad.gov.py, aduana.gob.do
+   ! https://news.google.com/rss/search?q=cigarettes%20seized%20customs%20when%3A2d&hl=en-ZA&gl... HTTPError
+   ! https://news.google.com/rss/search?q=toxic%20chemicals%20smuggling%20seized%20when%3A2d&hl... HTTPError
+   ! https://news.google.com/rss/search?q=ozone-depleting%20refrigerant%20gas%20smuggling%20sei... HTTPError
+   ! https://news.google.com/rss/search?q=illegal%20pesticides%20seized%20when%3A2d&hl=en-ZA&gl... HTTPError
+   ! https://news.google.com/rss/search?q=incautan%20marihuana%20when%3A2d&hl=es-419&gl=MX&ceid... HTTPError
+      edition MX/es: 37 headlines
+      edition ES/es: 43 headlines
+      edition CO/es: 44 headlines
+      edition FR/fr: 63 headlines
+      edition BR/pt: 172 headlines
+   ! https://news.google.com/rss/search?q=apreens%C3%A3o%20de%20agrot%C3%B3xicos%20ilegais%20wh... HTTPError
+   ! https://news.google.com/rss/search?q=tr%C3%A1fico%20de%20animais%20silvestres%20apreens%C3... HTTPError
+      edition PT/pt: 169 headlines
+      edition SA/ar: 226 headlines
+   ! https://news.google.com/rss/search?q=%D8%B6%D8%A8%D8%B7%20%D8%AD%D8%B4%D9%8A%D8%B4%20when%... HTTPError
+      edition EG/ar: 185 headlines
+      edition AE/ar: 227 headlines
+   ! https://news.google.com/rss/search?q=tarihi%20eser%20ka%C3%A7ak%C3%A7%C4%B1l%C4%B1%C4%9F%C... HTTPError
+      edition TR/tr: 313 headlines
+      edition RU/ru: 89 headlines
+   ! https://news.google.com/rss/search?q=%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%B1%D0%B0%D0%B... HTTPError
+      edition UA/ru: 89 headlines
+   ! https://news.google.com/rss/search?q=%E7%BC%B4%E8%8E%B7%E6%AF%92%E5%93%81%20when%3A2d&hl=z... HTTPError
+      edition CN/zh: 10 headlines
+   ! https://news.google.com/rss/search?q=%E7%B7%9D%E7%8D%B2%20%E5%86%B0%E6%AF%92%20when%3A2d&h... HTTPError
+   ! https://news.google.com/rss/search?q=%E6%9F%A5%E8%8E%B7%20%E8%B5%B0%E7%A7%81%E5%86%9C%E8%8... HTTPError
+      edition HK/zh: 13 headlines
+      edition TW/zh: 13 headlines
+      edition IN/hi: 267 headlines
+      edition VN/vi: 225 headlines
+      edition NL/nl: 78 headlines
+      edition BE/nl: 76 headlines
+   ! https://news.google.com/rss/search?q=Kulturg%C3%BCter%20Schmuggel%20sichergestellt%20when%... HTTPError
+      edition AT/de: 16 headlines
+   ! https://news.google.com/rss/search?q=kokain%20beslaglagt%20when%3A2d&hl=da&gl=DK&ceid=DK:d... HTTPError
+   ! https://news.google.com/rss/search?q=narkotika%20beslaglagt%20when%3A2d&hl=da&gl=DK&ceid=D... HTTPError
+   ! https://news.google.com/rss/search?q=amfetamin%20beslaglagt%20when%3A2d&hl=da&gl=DK&ceid=D... HTTPError
+   ! https://news.google.com/rss/search?q=heroin%20beslaglagt%20when%3A2d&hl=da&gl=DK&ceid=DK:d... HTTPError
+   ! https://news.google.com/rss/search?q=stoffer%20beslaglagt%20lufthavn%20when%3A2d&hl=da&gl=... HTTPError
+   ! https://news.google.com/rss/search?q=elfenben%20beslaglagt%20when%3A2d&hl=da&gl=DK&ceid=DK... HTTPError
+   ! https://news.google.com/rss/search?q=v%C3%A5ben%20beslaglagt%20smugling%20when%3A2d&hl=da&... HTTPError
+      edition DK/da: 0 headlines
+   ! https://news.google.com/rss/search?q=amfetamiin%20konfiskeeriti%20when%3A2d&hl=et&gl=EE&ce... HTTPError
+   ! https://news.google.com/rss/search?q=narkolabor%20avastati%20when%3A2d&hl=et&gl=EE&ceid=EE... HTTPError
+   ! https://news.google.com/rss/search?q=maksu-%20ja%20tolliamet%20narkootikumid%20when%3A2d&h... HTTPError
+   ! https://news.google.com/rss/search?q=elevandiluu%20konfiskeeriti%20when%3A2d&hl=et&gl=EE&c... HTTPError
+   ! https://news.google.com/rss/search?q=varastatud%20autod%20avastati%20when%3A2d&hl=et&gl=EE... HTTPError
       edition EE/et: 0 headlines
+   ! https://news.google.com/rss/search?q=%E1%88%84%E1%88%AE%E1%8B%AD%E1%8A%95%20%E1%89%B0%E1%8... HTTPError
+   ! https://news.google.com/rss/search?q=%E1%8A%AE%E1%8A%95%E1%89%B5%E1%88%AE%E1%89%A3%E1%8A%9... HTTPError
+   ! https://news.google.com/rss/search?q=%E1%8B%A8%E1%8B%9D%E1%88%86%E1%8A%95%20%E1%8C%A5%E1%8... HTTPError
+   ! https://news.google.com/rss/search?q=%E1%88%85%E1%8C%88%20%E1%8B%88%E1%8C%A5%20%E1%8B%A8%E... HTTPError
       edition ET/am: 0 headlines
+   ! https://news.google.com/rss/search?q=lag%C3%B0i%20hald%20%C3%A1%20k%C3%B3ka%C3%ADn%20when%... HTTPError
+   ! https://news.google.com/rss/search?q=lag%C3%B0i%20hald%20%C3%A1%20f%C3%ADkniefni%20when%3A... HTTPError
       edition IS/is: 0 headlines
+   ! https://news.google.com/rss/search?q=%D1%85%D0%B0%D1%80%20%D1%82%D0%B0%D0%BC%D1%85%D0%B8%2... HTTPError
+   ! https://news.google.com/rss/search?q=%D0%B3%D0%B0%D1%80%20%D0%B1%D1%83%D1%83%20%D1%85%D1%8... HTTPError
       edition MN/mn: 0 headlines
       edition NO/no: 1 headlines
       edition SK/sk: 1 headlines
-      edition SE/sv: 6 headlines
-   Google News: 6350 headlines
+      edition SE/sv: 3 headlines
+   Google News: 5049 headlines
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28cocaine%20OR%20heroin%20OR%20metha... ReadTimeout
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28precursor%20chemicals%20OR%20cland... ReadTimeout
    ! https://api.gdeltproject.org/api/v2/doc/doc?query=%28%28%22hazardous%20chemicals%22%20OR%2... ReadTimeout
@@ -79,36 +99,36 @@
       GDELT sk: 0 headlines
       GDELT sv: 0 headlines
    GDELT: 0 headlines
-      1251 candidate headlines, 501 new
-   ! https://news.google.com/rss/search?q=agarwood%20seized%20airport%20when%3A2d&hl=en-US&gl=U... HTTPError
-   ! https://news.google.com/rss/search?q=decomisan%20madera%20ilegal%20guayac%C3%A1n%20palo%20... HTTPError
-   Further categories: 388 headlines
-      NER supplemented 5 article(s) (unrecognised place names logged to ner_places for review)
-      further categories: stored 25, of which 25 are reports
+      1031 candidate headlines, 535 new
+   ! https://news.google.com/rss/search?q=%E6%9F%A5%E8%8E%B7%20%E8%B5%B0%E7%A7%81%20%E6%9C%A8%E... HTTPError
+   ! https://news.google.com/rss/search?q=%E6%B5%B7%E5%8F%82%20%E8%B5%B0%E7%A7%81%20%E6%9F%A5%E... HTTPError
+   Further categories: 321 headlines
+      NER supplemented 2 article(s) (unrecognised place names logged to ner_places for review)
+      further categories: stored 26, of which 26 are reports
 [2/4] Reading articles...
-      link resolving stopped at its time limit after 444 of 499; the rest are read from headline + snippet
-      links resolved: 444 of 499
-   ! 6 links failed: Failed to fetch data attributes from Google News.
-      read in full: 362; headline + snippet only: 139
-      download problems: HTTPError x62, skipped (site kept failing) x4, SSLError x3
+      link resolving stopped at its time limit after 364 of 534; the rest are read from headline + snippet
+      links resolved: 364 of 534
+   ! 11 links failed: Failed to fetch data attributes from Google News.
+      read in full: 293; headline + snippet only: 242
+      download problems: HTTPError x62, ReadTimeout x3, SSLError x1, ConnectionError x1
 [3/4] Extracting facts and storing...
-      NER supplemented 86 article(s) (unrecognised place names logged to ner_places for review)
-      stored 495, of which 410 are seizure reports
+      NER supplemented 91 article(s) (unrecognised place names logged to ner_places for review)
+      stored 528, of which 373 are seizure reports
 [4/4] Analysing and building report...
-      attempted 150 older headline(s) that predate this feature (196 translated, 8 failed and kept as-is; last error: _via_google: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-      links resolved: 45 of 45
-      read in full: 30; headline + snippet only: 30
-      download problems: HTTPError x23, skipped (site kept failing) x3, SSLError x1
-      re-read 30 of 60 earlier headline-only report(s) in full
-Done. 26587 events in report, 413 alerts.
+      attempted 150 older headline(s) that predate this feature (203 translated, 8 failed and kept as-is; last error: _via_google: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
+      links resolved: 37 of 37
+      read in full: 34; headline + snippet only: 26
+      download problems: HTTPError x23, ReadTimeout x1
+      re-read 34 of 60 earlier headline-only report(s) in full
+Done. 26772 events in report, 413 alerts.
 Weekly bulletin written (/home/runner/work/Seizure-watch-/Seizure-watch-/docs/bulletin.html).
 Open: /home/runner/work/Seizure-watch-/Seizure-watch-/docs/index.html
-  [High  ] HIGH-RISK EVENT: Cocaine - Malaga (score 75)
   [High  ] HIGH-RISK EVENT: Cocaine - OR Tambo / Johannesburg (score 75)
-  [High  ] HIGH-RISK EVENT: Cocaine - Santa Catarina (score 70)
+  [High  ] HIGH-RISK EVENT: Cocaine - Southampton (score 70)
   [High  ] HIGH-RISK EVENT: Methamphetamine - Dubai (score 68)
-  [High  ] HIGH-RISK EVENT: Methamphetamine - United States (score 65)
-  [High  ] HIGH-RISK EVENT: Cocaine - Hong Kong (score 60)
-  [High  ] HIGH-RISK EVENT: NSA - Kenya (score 60)
+  [High  ] HIGH-RISK EVENT: Cocaine - Freetown (score 60)
+  [High  ] HIGH-RISK EVENT: Methamphetamine - Chiang Mai (score 60)
   [High  ] HIGH-RISK EVENT: Cocaine - Malaga (score 60)
+  [High  ] HIGH-RISK EVENT: NSA - Kenya (score 60)
+  [High  ] HIGH-RISK EVENT: Cocaine - Beirut (score 60)
 run_daily.py exit code: 0
